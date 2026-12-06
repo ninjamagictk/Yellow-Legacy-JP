@@ -1,278 +1,276 @@
 _FuchsiaGymKogaBeforeBattleText::
-	text "KOGA: Fwahahaha!"
+	text "キョウ『ファファファ！"
 
-	para "A mere child like"
-	line "you dares to"
-	cont "challenge me?"
+	para "おまえの　ような"
+	line "こどもが　わたしに"
+	cont "いどむと　いうのか？"
 
-	para "Very well, I"
-	line "shall show you"
-	cont "true terror as a"
-	cont "ninja master!"
+	para "よかろう！"
+	line "にんじゃの　たつじんの"
+	cont "ほんとうの　おそろしさを"
+	cont "みせて　やろう！"
 
-	para "You shall feel"
-	line "the despair of"
-	cont "poison and sleep"
-	cont "techniques!"
+	para "どくと　ねむりの"
+	line "わざで　ぜつぼうを"
+	cont "あじわうが　よい！』"
 	done
 
 _FuchsiaGymKogaReceivedSoulBadgeText::
-	text "Humph!"
-	line "You have proven"
-	cont "your worth!"
+	text "ふむ！"
+	line "おまえの　ちから"
+	cont "みとめよう！"
 
-	para "Here! Take the"
-	line "SOULBADGE!"
+	para "さあ！"
+	line "ピンクバッジを　うけとれ！"
 	prompt
 
 _FuchsiaGymKogaPostBattleAdviceText::
-	text "When afflicted by"
-	line "TOXIC, #MON"
-	cont "suffer more and"
-	cont "more as battle"
-	cont "progresses!"
+	text "どくどくを　うけた"
+	line "ポケモンは"
+	cont "たたかいが　ながびくほど"
+	cont "くるしみが　ます！"
 
-	para "It will surely"
-	line "terrorize foes!"
+	para "あいてを　かならずや"
+	line "きょうふに"
+	cont "おとしいれるだろう！"
 	done
 
 _FuchsiaGymRematchPreBattle1Text::
-	text "Fwahahaha!"
+	text "ファファファ！"
 
-    para "CHAMPION, huh?"
-	
-    para "I commend your"
-    line "strength."
+	para "チャンピオン　だと？"
 
-    para "But as a ninja"
-    line "master, I've"
-    cont "grown stronger."
+	para "その　ちからは"
+	line "みとめよう。"
 
-    para "Dare face me"
-	line "again, with all"
-	cont "my power?"
+	para "だが　わたしも"
+	line "にんじゃの　たつじんとして"
+	cont "さらに　つよく　なった。"
+
+	para "わたしの　ぜんりょくと"
+	line "もういちど"
+	cont "たたかう　ゆうきは"
+	cont "あるか？"
 	done
 
 _FuchsiaGymPreRematchBattle2Text::
-	text "Let us see if"
-	line "the CHAMPION"
-	
-	para "can survive the"
-	line "ultimate poison"
-	cont "technique!"
-    done
+	text "チャンピオンが"
+	line "きゅうきょくの"
+	cont "どくの　わざに"
+	cont "たえられるか"
+	cont "みせて　もらおう！"
+	done
 
 _FuchsiaGymRematchPostBattleText::
-	text "You've withstood"
-	line "the deadliest"
-	cont "of poisons and"
-	cont "emerged stronger."
+	text "もっとも　おそろしい"
+	line "どくにも　たえぬき"
+	cont "さらに　つよく"
+	cont "なったな。"
 
-	para "Truly, you are"
-	line "worthy of the"
-	cont "title CHAMPION."
+	para "まさしく"
+	line "チャンピオンの　なに"
+	cont "ふさわしい。"
 
-	para "Continue to hone"
-	line "your skills, for"
-	cont "the path of a"
-	cont "ninja never ends."
+	para "うでを　みがき"
+	line "つづけよ。"
+	cont "にんじゃの　みちに"
+	cont "おわりは　ないのだ。"
 	done
 
 _FuchsiaGymKogaSoulBadgeInfoText::
-	text "Now that you have"
-	line "the SOULBADGE,"
-	cont "the SPEED of"
-	cont "your #MON"
-	cont "increases!"
+	text "ピンクバッジを"
+	line "もっていれば"
+	cont "ポケモンの　すばやさが"
+	cont "あがる！"
 
-	para "It also lets you"
-	line "SURF outside of"
-	cont "battle!"
+	para "それに　なみのりが"
+	line "せんとう　いがいでも"
+	cont "つかえるように　なる！"
 
-	para "Ah! Take this"
-	line "too!"
+	para "おお！　これも"
+	line "もっていけ！"
 	done
 
 _FuchsiaGymKogaReceivedTM06Text::
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _FuchsiaGymKogaTM06ExplanationText::
 	text_start
-	para "TM06 contains"
-	line "TOXIC!"
+	para "わざマシン06は"
+	line "どくどく！"
 
-	para "It is a secret"
-	line "technique over"
-	cont "400 years old!"
+	para "400ねん　いじょう"
+	line "つたわる"
+	cont "ひでんの　わざだ！"
 	done
 
 _FuchsiaGymKogaTM06NoRoomText::
-	text "Make space for"
-	line "this, child!"
+	text "にもつを"
+	line "かたづけて　こい！"
 	done
 
 _FuchsiaGymRocker1BattleText::
-	text "Strength isn't"
-	line "the key for"
-	cont "#MON!"
+	text "ポケモンは"
+	line "ちからじゃない！"
 
-	para "It's strategy!"
+	para "さくせんだ！"
 
-	para "I'll show you how"
-	line "strategy can beat"
-	cont "brute strength!"
+	para "さくせんが"
+	line "ちからに　かつ　ことを"
+	cont "みせて　やる！"
 	done
 
 _FuchsiaGymRocker1EndBattleText::
-	text "What?"
-	line "Extraordinary!"
+	text "なに？"
+	line "おみごと！"
 	prompt
 
 _FuchsiaGymRocker1AfterBattleText::
-	text "So, you mix brawn"
-	line "with brains?"
-	cont "Good strategy!"
+	text "ちからと　あたまを"
+	line "くみあわせたのか？"
+	cont "いい　さくせんだ！"
 	done
 
 _FuchsiaGymRocker2BattleText::
-	text "I wanted to become"
-	line "a ninja, so I"
-	cont "joined this GYM!"
+	text "にんじゃに"
+	line "なりたくて"
+	cont "この　ジムに"
+	cont "はいったんだ！"
 	done
 
 _FuchsiaGymRocker2EndBattleText::
-	text "I'm done"
-	line "for!"
+	text "もう"
+	line "だめだ！"
 	prompt
 
 _FuchsiaGymRocker2AfterBattleText::
-	text "I will keep on"
-	line "training under"
-	cont "KOGA, my ninja"
-	cont "master!"
+	text "これからも"
+	line "キョウししょうの　もとで"
+	cont "しゅぎょう　するぞ！"
 	done
 
 _FuchsiaGymJanineBattleText::
-	text "Fufufu..."
-	
-	para "Caught off guard?"
+	text "ふふふ⋯"
 
-	para "I'm JANINE, a"
-	line "ninja of KOGA's"
-	cont "GYM."
+	para "ゆだん　したわね？"
 
-	para "Prepare to face"
-	line "my poison!"
+	para "わたしは　アンズ。"
+	line "キョウの　ジムの"
+	cont "にんじゃよ。"
+
+	para "わたしの　どくを"
+	line "うけて　みなさい！"
 	done
 
 _FuchsiaGymJanineEndBattleText::
-	text "You're a"
-	line "tough one. You"
-	cont "definitely won…"
+	text "つよいのね。"
+	line "あなたの　かちよ⋯"
 	prompt
 
 _FuchsiaGymJanineAfterBattleText::
-	text "I'm going to"
-	line "really apply"
+	text "もっと"
+	line "しゅぎょう　して"
 
-	para "myself and improve"
-	line "my skills."
+	para "うでを"
+	line "みがくわ。"
 
-	para "I want to become"
-	line "better than both"
-	cont "Father and you!"
+	para "ちちうえにも"
+	line "あなたにも"
+	cont "まけない　くらい"
+	cont "つよく　なるの！"
 	done
 
 _FuchsiaGymRocker4BattleText::
-	text "Stop right there!"
+	text "そこまでだ！"
 
-	para "Our invisible"
-	line "walls have you"
-	cont "frustrated?"
+	para "みえない　かべに"
+	line "てこずってる"
+	cont "みたいだな？"
 	done
 
 _FuchsiaGymRocker4EndBattleText::
-	text "Whoa!"
-	line "He's got it!"
+	text "うおっ！"
+	line "みぬかれた！"
 	prompt
 
 _FuchsiaGymRocker4AfterBattleText::
-	text "You impressed me!"
-	line "Here's a hint!"
+	text "かんしん　したぞ！"
+	line "ヒントを　やろう！"
 
-	para "Look very closely"
-	line "for gaps in the"
-	cont "invisible walls!"
+	para "みえない　かべの"
+	line "すきまを"
+	cont "よく　さがすんだ！"
 	done
 
 _FuchsiaGymRocker5BattleText::
-	text "I also study the"
-	line "way of the ninja"
-	cont "with master KOGA!"
+	text "わたしも　キョウさまの"
+	line "もとで　にんじゃの"
+	cont "みちを　まなんでいる！"
 
-	para "Ninja have a long"
-	line "history of using"
-	cont "animals!"
+	para "にんじゃは　むかしから"
+	line "どうぶつを"
+	cont "つかって　きたのだ！"
 	done
 
 _FuchsiaGymRocker5EndBattleText::
-	text "Awoo!"
+	text "アオーン！"
 	prompt
 
 _FuchsiaGymRocker5AfterBattleText::
-	text "I still have much"
-	line "to learn!"
+	text "まだまだ"
+	line "まなぶ　ことが　ある！"
 	done
 
 _FuchsiaGymRocker6BattleText::
-	text "Master KOGA comes"
-	line "from a long line"
-	cont "of ninjas!"
+	text "キョウさまは"
+	line "だいだい　つづく"
+	cont "にんじゃの　いえがら！"
 
-	para "What did you"
-	line "descend from?"
+	para "おまえの　せんぞは"
+	line "なにものだ？"
 	done
 
 _FuchsiaGymRocker6EndBattleText::
-	text "Dropped"
-	line "my balls!"
+	text "ボールを"
+	line "おとした！"
 	prompt
 
 _FuchsiaGymRocker6AfterBattleText::
-	text "Where there is"
-	line "light, there is"
-	cont "shadow!"
+	text "ひかり　あるところに"
+	line "かげ　あり！"
 
-	para "Light and shadow!"
-	line "Which do you"
-	cont "choose?"
+	para "ひかりと　かげ！"
+	line "おまえは"
+	cont "どちらを　えらぶ？"
 	done
 
 _FuchsiaGymGymGuideChampInMakingText::
-	text "Yo! CHAMP in"
-	line "making!"
+	text "よっ！　みらいの"
+	line "チャンピオン！"
 
-	para "FUCHSIA GYM is"
-	line "riddled with"
-	cont "poison-types!"
+	para "セキチクジムは"
+	line "どくタイプ"
+	cont "だらけだ！"
 
-	para "That might appear"
-	line "easy, but KOGA"
-	cont "does well to"
-	cont "cover his ground-"
-	cont "type weakness."
+	para "かんたんそうに"
+	line "みえるけど"
+	cont "キョウは　じめんタイプへの"
+	cont "じゃくてんを"
+	cont "うまく　おぎなってる。"
 
-	para "Psychic-type"
-	line "#MON should"
-	cont "do well here!"
+	para "ここでは"
+	line "エスパータイプの"
+	cont "ポケモンが"
+	cont "かつやく　するはずだ！"
 	done
 
 _FuchsiaGymGymGuideBeatKogaText::
-	text "It's amazing how"
-	line "ninja can terrify"
-	cont "even now!"
+	text "いまの　じだいでも"
+	line "にんじゃは"
+	cont "おそろしいもんだな！"
 	done
