@@ -1,14 +1,15 @@
 _FuchsiaMartMiddleAgedManText::
-	text "Do you have a"
-	line "SAFARI ZONE flag?"
+	text "サファリゾーンの"
+	line "はたは　ある？"
 
-	para "What about cards"
-	line "or calendars?"
+	para "カードや"
+	line "カレンダーは？"
 	done
 
 _FuchsiaMartCooltrainerFText::
-	text "Did you try X"
-	line "SPEED? It speeds"
-	cont "up a #MON in"
-	cont "battle!"
+	text "スピーダーって"
+	line "つかった　ことある？"
+	cont "せんとうちゅう"
+	cont "ポケモンが"
+	cont "すばやく　なるのよ！"
 	done

@@ -1,26 +1,27 @@
 _FuchsiaMeetingRoomSafariZoneWorker1::
-	text "We nicknamed the"
-	line "WARDEN SLOWPOKE."
+	text "えんちょうの"
+	line "あだなは　ヤドン。"
 
-	para "He and SLOWPOKE"
-	line "both look vacant!"
+	para "えんちょうも　ヤドンも"
+	line "ぼーっと　してるから！"
 	done
 
 _FuchsiaMeetingRoomSafariZoneWorker2::
-	text "SLOWPOKE is very"
-	line "knowledgeable"
-	cont "about #MON!"
+	text "ヤドンさんは"
+	line "ポケモンに"
+	cont "とても　くわしいんだ！"
 
-	para "He even has some"
-	line "fossils of rare,"
-	cont "extinct #MON!"
+	para "ぜつめつした"
+	line "めずらしい　ポケモンの"
+	cont "かせきも　もってるよ！"
 	done
 
 _FuchsiaMeetingRoomSafariZoneWorker3::
-	text "SLOWPOKE came in,"
-	line "but I couldn't"
-	cont "understand him."
+	text "ヤドンさんが"
+	line "きたけど　なにを"
+	cont "いってるのか"
+	cont "わからなかった。"
 
-	para "I think he's got"
-	line "a speech problem!"
+	para "うまく"
+	line "はなせないみたい！"
 	done

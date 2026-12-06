@@ -1,95 +1,93 @@
 _FuchsiaPokecenterRockerText::
-	text "You can't win"
-	line "with just one"
-	cont "strong #MON."
+	text "つよい　ポケモンが"
+	line "1ぴき　だけじゃ"
+	cont "かてないよ。"
 
-	para "It's tough, but"
-	line "you have to raise"
-	cont "them evenly."
+	para "たいへんだけど"
+	line "まんべんなく"
+	cont "そだてないとね。"
 	done
 
 _FuchsiaPokecenterCooltrainerFText::
-	text "There's a narrow"
-	line "trail west of"
-	cont "VIRIDIAN CITY."
+	text "トキワシティの"
+	line "にしに"
+	cont "ほそい　みちが　あるの。"
 
-	para "It goes to #MON"
-	line "LEAGUE HQ."
-	cont "The HQ governs"
-	cont "all trainers."
+	para "ポケモンリーグの"
+	line "ほんぶに　つづいてるわ。"
+	cont "ほんぶは　すべての"
+	cont "トレーナーを"
+	cont "とりしまっているの。"
 	done
 
 _NurseJoyBattleText::
-	text "Actually..."
-    line "Before you go,"
+	text "あの⋯"
+	line "おでかけの　まえに。"
 
-    para "I've always"
-    line "dreamed of"
+	para "わたし　ずっと"
+	line "ポケモンマスターに"
+	cont "なるのが"
+	cont "ゆめ　だったんです。"
 
-    para "becoming a"
-    line "#MON MASTER,"
+	para "でも　ここの"
+	line "しごとが　あるから"
+	cont "たびに　でて"
+	cont "バッジを　あつめるのは"
+	cont "むずかしくて。"
 
-    para "but my duties"
-    line "here make it"
-    
-	para "hard to travel"
-    line "and collect"
-    cont "badges."
+	para "あたらしい"
+	line "チャンピオンと"
+	cont "うでを　くらべられたら"
+	cont "こうえいです。"
 
-	para "It would be a"
-    line "great honor to"
-    cont "test my skills"
-
-    para "against the new"
-    line "CHAMPION."
-
-    para "Could I ask for"
-    line "a battle?"
+	para "しょうぶ　して"
+	line "いただけますか？"
 	done
 
 _NurseJoyBattleText2::
-    text "Actually..."
-    line "Before you go,"
+	text "あの⋯"
+	line "おでかけの　まえに。"
 
-    para "Could I ask for"
-    line "another battle?"
+	para "もういちど"
+	line "しょうぶ　して"
+	cont "いただけますか？"
 	done
 
 _NurseJoyRefusedText::
-	text "I understand."
-	line "Duty calls, and"
-	cont "so does yours."
+	text "わかりました。"
+	line "おたがい"
+	cont "やることが"
+	cont "ありますものね。"
 
-	para "Maybe another"
-	line "time, then."
+	para "また　こんど。"
 	done
 
 _NurseJoyAcceptedText::
-	text "Thank you!"
+	text "ありがとう！"
 
-	para "This means"
-	line "a lot to me."
-	
-	para "Let's give it"
-    line "our best shot!"
+	para "とても"
+	line "うれしいです。"
+
+	para "おたがい"
+	line "ぜんりょくで"
+	cont "がんばりましょう！"
 	done
 
 _NurseJoyAfterBattleText::
-    text "That was amazing!"
+	text "すばらしかったです！"
 
-    para "Your strength and"
-    line "bond with your"
-    cont "#MON is"
-	cont "inspiring."
+	para "あなたの　つよさと"
+	line "ポケモンとの　きずなに"
+	cont "かんどう　しました。"
 
-    para "This battle has"
-    line "taught me so"
-	cont "much."
+	para "この　しょうぶで"
+	line "たくさんの　ことを"
+	cont "まなびました。"
 
-	para "Thank you for"
-    line "this opportunity!"
+	para "ありがとう"
+	line "ございました！"
 
-	para "I hope we can"
-    line "battle again"
-    cont "sometime!"
-    done
+	para "また　いつか"
+	line "しょうぶ　して"
+	cont "くださいね！"
+	done

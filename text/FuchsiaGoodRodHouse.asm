@@ -1,44 +1,43 @@
 _FuchsiaGoodRodHouseFishingGuruText::
-	text "I'm the FISHING"
-	line "GURU's brother!"
+	text "わしは"
+	line "つりめいじんの"
+	cont "おとうとじゃ！"
 
-	para "I simply Looove"
-	line "fishing!"
+	para "わしは　とにかく"
+	line "つりが　だいすきじゃ！"
 
-	para "Do you like to"
-	line "fish?"
+	para "おまえさんは"
+	line "つりは　すきか？"
 	done
 
 _FuchsiaGoodRodHouseFishingGuruReceivedGiftText::
-	text "Grand! I like"
-	line "your style!"
+	text "そうか！"
+	line "きにいった！"
 
-	para "I don't have a"
-	line "spare rod to give"
-	cont "you,"
+	para "あげられる"
+	line "つりざおは　ないが"
 
-	para "but I did fish"
-	line "myself up one of"
-	cont "these in the"
-	cont "SEAFOAM ISLANDS!"
+	para "ふたごじまで"
+	line "こんな　ものを"
+	cont "つりあげたんじゃ！"
 	text_end
 
 _FuchsiaGoodRodHouseFishingGuruThatsSoDisappointingText::
-	text "Oh... That's so"
-	line "disappointing..."
+	text "そうか⋯"
+	line "ざんねんじゃのう⋯"
 	done
 
 _FuchsiaGoodRodHouseFishingGuruHowAreTheFishText::
-	text "Hello there,"
-	line "<PLAYER>!"
+	text "おお"
+	line "<PLAYER>！"
 
-	para "How are the fish"
-	line "biting?"
+	para "さかなは"
+	line "つれとるか？"
 	done
 
 _FuchsiaGoodRodHouseFishingGuruNoRoomText::
-	text "Oh no!"
+	text "なんと！"
 
-	para "You have no room"
-	line "for my gift!"
+	para "わしの　プレゼントが"
+	line "はいらんでは　ないか！"
 	done

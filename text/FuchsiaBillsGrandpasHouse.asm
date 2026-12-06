@@ -1,27 +1,30 @@
 _FuchsiaBillsGrandpasHouseMiddleAgedWomanText::
-	text "SAFARI ZONE's"
-	line "WARDEN is old,"
-	cont "but still active!"
+	text "サファリゾーンの"
+	line "えんちょうは"
+	cont "としよりだけど"
+	cont "まだまだ　げんきよ！"
 
-	para "All his teeth are"
-	line "false, though."
+	para "はは　ぜんぶ"
+	line "いればだけどね。"
 	done
 
 _FuchsiaBillsGrandpasHouseBillsGrandpaText::
-	text "Hmm? You've met"
-	line "BILL?"
+	text "ん？　マサキに"
+	line "あったのか？"
 
-	para "He's my grandson!"
+	para "あれは　わしの"
+	line "まごじゃ！"
 
-	para "He always liked"
-	line "collecting things"
-	cont "even as a child!"
+	para "こどもの　ころから"
+	line "ものを　あつめるのが"
+	cont "すきでなあ！"
 	done
 
 _FuchsiaBillsGrandpasHouseYoungsterText::
-	text "BILL files his"
-	line "own #MON data"
-	cont "on his PC!"
+	text "マサキは　じぶんの"
+	line "ポケモンの　データを"
+	cont "パソコンで"
+	cont "せいり　してるんだ！"
 
-	para "Did he show you?"
+	para "みせて　もらった？"
 	done

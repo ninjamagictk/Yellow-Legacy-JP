@@ -1,86 +1,89 @@
 _WardensHouseWardenGibberish1Text::
-	text "WARDEN: Hif fuff"
-	line "hefifoo!"
+	text "えんちょう『フガ"
+	line "フガフガ！"
 
-	para "Ha lof ha feef ee"
-	line "hafahi ho. Heff"
-	cont "hee fwee!"
+	para "ファフォ　ファフィ"
+	line "フォフォ　フガ。"
+	cont "フェフェ　フー！』"
 	done
 
 _WardensHouseWardenGibberish2Text::
-	text "Ah howhee ho hoo!"
-	line "Eef ee hafahi ho!"
+	text "ファフォ　フォフォー！"
+	line "フィー　ファファ　フォ！"
 	done
 
 _WardensHouseWardenGibberish3Text::
-	text "Ha? He ohay heh"
-	line "ha hoo ee haheh!"
+	text "ファ？　フェ　フォフェ"
+	line "ファ　フー　フィ　ファフェ！"
 	done
 
 _WardensHouseWardenGaveTheGoldTeethText::
-	text "<PLAYER> gave the"
-	line "GOLD TEETH to the"
-	cont "WARDEN!@"
+	text "<PLAYER>は"
+	line "えんちょうに"
+	cont "きんのいればを"
+	cont "わたした！@"
 	text_end
 
 _WardensHouseWardenTeethPoppedInHisTeethText::
 	text_start
 
-	para "The WARDEN popped"
-	line "in his teeth!"
+	para "えんちょうは"
+	line "いればを　はめた！"
 	prompt
 
 _WardensHouseWardenThanksText::
-	text "WARDEN: Thanks,"
-	line "kid! No one could"
-	cont "understand a word"
-	cont "that I said."
+	text "えんちょう『ありがとう！"
+	line "だれも　わしの"
+	cont "いうことが"
+	cont "わからなくてのう。"
 
-	para "I couldn't work"
-	line "that way."
-	cont "Let me give you"
-	cont "something for"
-	cont "your trouble."
+	para "あれでは"
+	line "しごとに　ならん。"
+	cont "おれいに　これを"
+	cont "あげよう。』"
 	prompt
 
 _WardensHouseWardenReceivedHM04Text::
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _WardensHouseWardenHM04ExplanationText::
-	text "WARDEN: HM04"
-	line "teaches STRENGTH!"
+	text "えんちょう『ひでんマシン04は"
+	line "かいりき！"
 
-	para "It lets #MON"
-	line "move boulders"
-	cont "when you're out-"
-	cont "side of battle."
+	para "せんとう　いがいで"
+	line "ポケモンが　おおきな"
+	cont "いわを　うごかせる。"
 
-	para "Oh yes, did you"
-	line "find SECRET HOUSE"
-	cont "in SAFARI ZONE?"
+	para "そうそう"
+	line "サファリゾーンの"
+	cont "ひみつの　いえは"
+	cont "みつけたかね？"
 
-	para "If you do, you"
-	line "win an HM!"
+	para "みつければ"
+	line "ひでんマシンが"
+	cont "もらえるぞ！"
 
-	para "I hear it's the"
-	line "rare SURF HM."
+	para "めずらしい"
+	line "なみのりの　ひでんマシン"
+	cont "らしいのう。』"
 	done
 
 _WardensHouseWardenHM04NoRoomText::
-	text "Your pack is"
-	line "stuffed full!"
+	text "にもつが"
+	line "いっぱいじゃのう！"
 	done
 
 _WardensHouseDisplayPhotosAndFossilsText::
-	text "#MON photos"
-	line "and fossils."
+	text "ポケモンの　しゃしんと"
+	line "かせきだ。"
 	done
 
 _WardensHouseDisplayMerchandiseText::
-	text "Old #MON"
-	line "merchandise."
+	text "むかしの　ポケモン"
+	line "グッズだ。"
 	done

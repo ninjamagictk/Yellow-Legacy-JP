@@ -1,0 +1,435 @@
+# セキチクシティ
+@@ text/FuchsiaCity.asm
+_FuchsiaCityYoungster1Text::
+	text "サファリゲームは"
+	line "やってみた？"
+	cont "あそこでしか"
+	cont "つかまらない"
+	cont "ポケモンも　いるよ。"
+	done
+
+_FuchsiaCityGamblerText::
+	text "サファリゾーンの"
+	line "いりぐちの　まえは"
+	cont "どうぶつえんに"
+	cont "なってるんだ。"
+
+	para "おくでは　ポケモンを"
+	line "つかまえる"
+	cont "サファリゲームが"
+	cont "できるぞ。"
+	done
+
+_FuchsiaCityErikText::
+	text "エリック『サラは"
+	line "どこだろう？"
+	cont "ここで　まちあわせ"
+	cont "なのに。』"
+	done
+
+_FuchsiaCityYoungster2Text::
+	text "あそこの　どうぐの"
+	line "ボールは"
+	cont "ほんとは　ポケモン"
+	cont "なんだ。"
+	done
+
+_FuchsiaCityPokemonText::
+	text "！"
+	done
+
+_FuchsiaCitySignText::
+	text "セキチクシティ"
+	line "みよ！"
+	cont "じょうねつの　ピンク！"
+	done
+
+_FuchsiaCitySafariGameSignText::
+	text "サファリゲーム"
+	line "ポケモンを　つかまえよう！"
+	done
+
+_FuchsiaCityWardensHomeSignText::
+	text "サファリゾーン"
+	line "えんちょうの　いえ"
+	done
+
+_FuchsiaCitySafariZoneSignText::
+	text "ポケモンの　らくえん"
+	line "サファリゾーン"
+	done
+
+_FuchsiaCityGymSignText::
+	text "セキチクシティ"
+	line "ポケモンジム"
+	cont "リーダー　キョウ"
+
+	para "どくを　あやつる"
+	line "にんじゃの　たつじん！"
+	done
+
+_FuchsiaCityChanseySignText::
+	text "なまえ　ラッキー"
+
+	para "つかまえられるかは"
+	line "うん　しだい。"
+	prompt
+
+_FuchsiaCityVoltorbSignText::
+	text "なまえ　ビリリダマ"
+
+	para "まるで"
+	line "モンスターボール"
+	cont "そのもの。"
+	prompt
+
+_FuchsiaCityKangaskhanSignText::
+	text "なまえ　ガルーラ"
+
+	para "おなかの　ふくろで"
+	line "こどもを　そだてる"
+	cont "ははおやの　ポケモン。"
+	prompt
+
+_FuchsiaCitySlowpokeSignText::
+	text "なまえ　ヤドン"
+
+	para "ひとなつっこくて"
+	line "とても　のんびりや。"
+	prompt
+
+_FuchsiaCityLaprasSignText::
+	text "なまえ　ラプラス"
+
+	para "うみの　おうさまとも"
+	line "よばれる。"
+	prompt
+
+_FuchsiaCityFossilSignOmanyteText::
+	text "なまえ　オムナイト"
+
+	para "かせきから"
+	line "よみがえった"
+	cont "ポケモン。"
+	prompt
+
+_FuchsiaCityFossilSignKabutoText::
+	text "なまえ　カブト"
+
+	para "かせきから"
+	line "よみがえった"
+	cont "ポケモン。"
+	prompt
+
+_FuchsiaCityFossilSignUndeterminedText::
+	text "⋯"
+	done
+
+@@ text/FuchsiaBillsGrandpasHouse.asm
+_FuchsiaBillsGrandpasHouseMiddleAgedWomanText::
+	text "サファリゾーンの"
+	line "えんちょうは"
+	cont "としよりだけど"
+	cont "まだまだ　げんきよ！"
+
+	para "はは　ぜんぶ"
+	line "いればだけどね。"
+	done
+
+_FuchsiaBillsGrandpasHouseBillsGrandpaText::
+	text "ん？　マサキに"
+	line "あったのか？"
+
+	para "あれは　わしの"
+	line "まごじゃ！"
+
+	para "こどもの　ころから"
+	line "ものを　あつめるのが"
+	cont "すきでなあ！"
+	done
+
+_FuchsiaBillsGrandpasHouseYoungsterText::
+	text "マサキは　じぶんの"
+	line "ポケモンの　データを"
+	cont "パソコンで"
+	cont "せいり　してるんだ！"
+
+	para "みせて　もらった？"
+	done
+
+@@ text/FuchsiaGoodRodHouse.asm
+_FuchsiaGoodRodHouseFishingGuruText::
+	text "わしは"
+	line "つりめいじんの"
+	cont "おとうとじゃ！"
+
+	para "わしは　とにかく"
+	line "つりが　だいすきじゃ！"
+
+	para "おまえさんは"
+	line "つりは　すきか？"
+	done
+
+_FuchsiaGoodRodHouseFishingGuruReceivedGiftText::
+	text "そうか！"
+	line "きにいった！"
+
+	para "あげられる"
+	line "つりざおは　ないが"
+
+	para "ふたごじまで"
+	line "こんな　ものを"
+	cont "つりあげたんじゃ！"
+	text_end
+
+_FuchsiaGoodRodHouseFishingGuruThatsSoDisappointingText::
+	text "そうか⋯"
+	line "ざんねんじゃのう⋯"
+	done
+
+_FuchsiaGoodRodHouseFishingGuruHowAreTheFishText::
+	text "おお"
+	line "<PLAYER>！"
+
+	para "さかなは"
+	line "つれとるか？"
+	done
+
+_FuchsiaGoodRodHouseFishingGuruNoRoomText::
+	text "なんと！"
+
+	para "わしの　プレゼントが"
+	line "はいらんでは　ないか！"
+	done
+
+@@ text/FuchsiaMart.asm
+_FuchsiaMartMiddleAgedManText::
+	text "サファリゾーンの"
+	line "はたは　ある？"
+
+	para "カードや"
+	line "カレンダーは？"
+	done
+
+_FuchsiaMartCooltrainerFText::
+	text "スピーダーって"
+	line "つかった　ことある？"
+	cont "せんとうちゅう"
+	cont "ポケモンが"
+	cont "すばやく　なるのよ！"
+	done
+
+@@ text/FuchsiaMeetingRoom.asm
+_FuchsiaMeetingRoomSafariZoneWorker1::
+	text "えんちょうの"
+	line "あだなは　ヤドン。"
+
+	para "えんちょうも　ヤドンも"
+	line "ぼーっと　してるから！"
+	done
+
+_FuchsiaMeetingRoomSafariZoneWorker2::
+	text "ヤドンさんは"
+	line "ポケモンに"
+	cont "とても　くわしいんだ！"
+
+	para "ぜつめつした"
+	line "めずらしい　ポケモンの"
+	cont "かせきも　もってるよ！"
+	done
+
+_FuchsiaMeetingRoomSafariZoneWorker3::
+	text "ヤドンさんが"
+	line "きたけど　なにを"
+	cont "いってるのか"
+	cont "わからなかった。"
+
+	para "うまく"
+	line "はなせないみたい！"
+	done
+
+@@ text/FuchsiaPokecenter.asm
+_FuchsiaPokecenterRockerText::
+	text "つよい　ポケモンが"
+	line "1ぴき　だけじゃ"
+	cont "かてないよ。"
+
+	para "たいへんだけど"
+	line "まんべんなく"
+	cont "そだてないとね。"
+	done
+
+_FuchsiaPokecenterCooltrainerFText::
+	text "トキワシティの"
+	line "にしに"
+	cont "ほそい　みちが　あるの。"
+
+	para "ポケモンリーグの"
+	line "ほんぶに　つづいてるわ。"
+	cont "ほんぶは　すべての"
+	cont "トレーナーを"
+	cont "とりしまっているの。"
+	done
+
+_NurseJoyBattleText::
+	text "あの⋯"
+	line "おでかけの　まえに。"
+
+	para "わたし　ずっと"
+	line "ポケモンマスターに"
+	cont "なるのが"
+	cont "ゆめ　だったんです。"
+
+	para "でも　ここの"
+	line "しごとが　あるから"
+	cont "たびに　でて"
+	cont "バッジを　あつめるのは"
+	cont "むずかしくて。"
+
+	para "あたらしい"
+	line "チャンピオンと"
+	cont "うでを　くらべられたら"
+	cont "こうえいです。"
+
+	para "しょうぶ　して"
+	line "いただけますか？"
+	done
+
+_NurseJoyBattleText2::
+	text "あの⋯"
+	line "おでかけの　まえに。"
+
+	para "もういちど"
+	line "しょうぶ　して"
+	cont "いただけますか？"
+	done
+
+_NurseJoyRefusedText::
+	text "わかりました。"
+	line "おたがい"
+	cont "やることが"
+	cont "ありますものね。"
+
+	para "また　こんど。"
+	done
+
+_NurseJoyAcceptedText::
+	text "ありがとう！"
+
+	para "とても"
+	line "うれしいです。"
+
+	para "おたがい"
+	line "ぜんりょくで"
+	cont "がんばりましょう！"
+	done
+
+_NurseJoyAfterBattleText::
+	text "すばらしかったです！"
+
+	para "あなたの　つよさと"
+	line "ポケモンとの　きずなに"
+	cont "かんどう　しました。"
+
+	para "この　しょうぶで"
+	line "たくさんの　ことを"
+	cont "まなびました。"
+
+	para "ありがとう"
+	line "ございました！"
+
+	para "また　いつか"
+	line "しょうぶ　して"
+	cont "くださいね！"
+	done
+
+@@ text/WardensHouse.asm
+_WardensHouseWardenGibberish1Text::
+	text "えんちょう『フガ"
+	line "フガフガ！"
+
+	para "ファフォ　ファフィ"
+	line "フォフォ　フガ。"
+	cont "フェフェ　フー！』"
+	done
+
+_WardensHouseWardenGibberish2Text::
+	text "ファフォ　フォフォー！"
+	line "フィー　ファファ　フォ！"
+	done
+
+_WardensHouseWardenGibberish3Text::
+	text "ファ？　フェ　フォフェ"
+	line "ファ　フー　フィ　ファフェ！"
+	done
+
+_WardensHouseWardenGaveTheGoldTeethText::
+	text "<PLAYER>は"
+	line "えんちょうに"
+	cont "きんのいればを"
+	cont "わたした！@"
+	text_end
+
+_WardensHouseWardenTeethPoppedInHisTeethText::
+	text_start
+
+	para "えんちょうは"
+	line "いればを　はめた！"
+	prompt
+
+_WardensHouseWardenThanksText::
+	text "えんちょう『ありがとう！"
+	line "だれも　わしの"
+	cont "いうことが"
+	cont "わからなくてのう。"
+
+	para "あれでは"
+	line "しごとに　ならん。"
+	cont "おれいに　これを"
+	cont "あげよう。』"
+	prompt
+
+_WardensHouseWardenReceivedHM04Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_WardensHouseWardenHM04ExplanationText::
+	text "えんちょう『ひでんマシン04は"
+	line "かいりき！"
+
+	para "せんとう　いがいで"
+	line "ポケモンが　おおきな"
+	cont "いわを　うごかせる。"
+
+	para "そうそう"
+	line "サファリゾーンの"
+	cont "ひみつの　いえは"
+	cont "みつけたかね？"
+
+	para "みつければ"
+	line "ひでんマシンが"
+	cont "もらえるぞ！"
+
+	para "めずらしい"
+	line "なみのりの　ひでんマシン"
+	cont "らしいのう。』"
+	done
+
+_WardensHouseWardenHM04NoRoomText::
+	text "にもつが"
+	line "いっぱいじゃのう！"
+	done
+
+_WardensHouseDisplayPhotosAndFossilsText::
+	text "ポケモンの　しゃしんと"
+	line "かせきだ。"
+	done
+
+_WardensHouseDisplayMerchandiseText::
+	text "むかしの　ポケモン"
+	line "グッズだ。"
+	done
