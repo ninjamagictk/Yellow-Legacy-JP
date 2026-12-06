@@ -72,31 +72,9 @@ OakSpeech:
 	ld a, [wd732]
 	bit BIT_DEBUG_MODE, a
 	jp nz, .skipSpeech
-.MenuCursorLoop ; difficulty menu
-	ld hl, DifficultyText
-  	call PrintText
-  	call DifficultyChoice
-	ld a, [wCurrentMenuItem]
+; 日本語化: 難易度選択は出さず、常にノーマルモードで始める
+	xor a
 	ld [wDifficulty], a
-	cp 0 ; normal
-	jr z, .SelectedNormalMode
-	cp 1 ; hard
-	jr z, .SelectedHardMode
-	; space for more game modes down the line
-.SelectedNormalMode
-	ld hl, NormalModeText
-	call PrintText
-	jp .YesNoNormalHard
-.SelectedHardMode
-	ld hl, HardModeText
-	call PrintText
-.YesNoNormalHard ; Give the player a brief description of each game mode and make sure that's what they want
-  	call YesNoNormalHardChoice
-	ld a, [wCurrentMenuItem]
-	cp 0
-	jr z, .doneLoop
-	jp .MenuCursorLoop ; If player says no, back to difficulty selection
-.doneLoop
    	call ClearScreen ; clear the screen before resuming normal intro
 
 	; Gender Menu
