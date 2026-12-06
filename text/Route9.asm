@@ -1,136 +1,141 @@
 _Route9CooltrainerF1BattleText::
-	text "You have #MON"
-	line "with you!"
-	cont "You're mine!"
+	text "ポケモンを"
+	line "もってるのね！"
+	cont "しょうぶよ！"
 	done
 
 _Route9CooltrainerF1EndBattleText::
-	text "You"
-	line "deceived me!"
+	text "だまされた"
+	line "わ！"
 	prompt
 
 _Route9CooltrainerF1AfterBattleText::
-	text "You need light to"
-	line "get through that"
-	cont "dark tunnel ahead."
+	text "この　さきの"
+	line "くらい　トンネルは"
+	cont "あかりが　ないと"
+	cont "とおれないわよ。"
 	done
 
 _Route9AJBattleText::
-	text "I aim to be the"
-	line "ultimate trainer!"
+	text "めざすは"
+	line "さいきょうの"
+	cont "トレーナーだ！"
 	done
 
 _Route9AJEndBattleText::
-	text "My"
-	line "SANDSHREW lost?"
+	text "ぼくの　サンドが"
+	line "まけた？"
 	prompt
 
 _Route9AJAfterBattleText::
-	text "I'll restart my"
-	line "100-win streak"
-	cont "with SANDSHREW."
+	text "サンドと　また"
+	line "100れんしょうを"
+	cont "めざすよ。"
 	done
 
 _Route9CooltrainerM2BattleText::
-	text "I'm taking ROCK"
-	line "TUNNEL to go to"
-	cont "LAVENDER..."
+	text "イワヤマトンネルを"
+	line "とおって　シオンに"
+	cont "いくんだ⋯"
 	done
 
 _Route9CooltrainerM2EndBattleText::
-	text "Can't"
-	line "measure up!"
+	text "かなわ"
+	line "ない！"
 	prompt
 
 _Route9CooltrainerM2AfterBattleText::
-	text "Are you off to"
-	line "ROCK TUNNEL too?"
+	text "きみも"
+	line "イワヤマトンネルへ"
+	cont "いくのかい？"
 	done
 
 _Route9CooltrainerF2BattleText::
-	text "Don't you dare"
-	line "condescend me!"
+	text "わたしを"
+	line "みくびらないで！"
 	done
 
 _Route9CooltrainerF2EndBattleText::
-	text "No!"
-	line "You're too much!"
+	text "うそ！"
+	line "つよすぎる！"
 	prompt
 
 _Route9CooltrainerF2AfterBattleText::
-	text "You're obviously"
-	line "talented! Good"
-	cont "luck to you!"
+	text "あなた　さいのうが"
+	line "あるのね！"
+	cont "がんばって！"
 	done
 
 _Route9Hiker1BattleText::
-	text "Bwahaha!"
-	line "Great! I was"
-	cont "bored, eh!"
+	text "ガハハ！"
+	line "ちょうどいい！"
+	cont "たいくつ　してたんだ！"
 	done
 
 _Route9Hiker1EndBattleText::
-	text "Keep it"
-	line "coming, eh!"
+	text "まだまだ"
+	line "いくぞ！"
 
-	para "Oh wait. I'm out"
-	line "of #MON!"
+	para "おっと　もう"
+	line "ポケモンが　いない！"
 	prompt
 
 _Route9Hiker1AfterBattleText::
-	text "You sure had guts"
-	line "standing up to me"
-	cont "there, eh?"
+	text "おれに　たちむかうとは"
+	line "なかなか"
+	cont "どきょうが　あるな！"
 	done
 
 _Route9Hiker2BattleText::
-	text "Hahaha!"
-	line "Aren't you a"
-	cont "little toughie!"
+	text "ハハハ！"
+	line "なかなか"
+	cont "つよそうな　こだな！"
 	done
 
 _Route9Hiker2EndBattleText::
-	text "What's"
-	line "that?"
+	text "なんだと"
+	line "？"
 	prompt
 
 _Route9Hiker2AfterBattleText::
-	text "Hahaha! Kids"
-	line "should be tough!"
+	text "ハハハ！"
+	line "こどもは"
+	cont "たくましく　なくちゃな！"
 	done
 
 _Route9Youngster2BattleText::
-	text "I got up early"
-	line "every day to"
-	cont "raise my #MON"
-	cont "from cocoons!"
+	text "まいあさ　はやおきして"
+	line "さなぎから"
+	cont "ポケモンを"
+	cont "そだてたんだ！"
 	done
 
 _Route9Youngster2EndBattleText::
-	text "WHAT?"
+	text "なんだって？"
 
-	para "What a total"
-	line "waste of time!"
+	para "じかんの"
+	line "むだ　だった！"
 	prompt
 
 _Route9Youngster2AfterBattleText::
-	text "I have to collect"
-	line "more than bugs to"
-	cont "get stronger..."
+	text "つよく　なるには"
+	line "むし　いがいも"
+	cont "あつめなきゃ⋯"
 	done
 
 _Route9Hiker3BattleText::
-	text "Hahahaha!"
-	line "Come on, dude!"
+	text "ワハハハ！"
+	line "かかってこい！"
 	done
 
 _Route9Hiker3EndBattleText::
-	text "Hahahaha!"
-	line "You beat me fair!"
+	text "ワハハハ！"
+	line "せいせいどうどう"
+	cont "まけたぞ！"
 	prompt
 
 _Route9Hiker3AfterBattleText::
-	text "Hahahaha!"
-	line "Us hearty guys"
-	cont "always laugh!"
+	text "ワハハハ！"
+	line "やまおとこは"
+	cont "いつでも　わらうのさ！"
 	done

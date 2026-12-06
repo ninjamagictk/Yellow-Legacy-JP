@@ -1,108 +1,109 @@
 _Route10SuperNerd1BattleText::
-	text "Wow, are you a"
-	line "#MANIAC too?"
-	cont "Want to see my"
-	cont "collection?"
+	text "おっ　きみも"
+	line "ポケモンマニア？"
+	cont "ぼくの　コレクション"
+	cont "みたい？"
 	done
 
 _Route10SuperNerd1EndBattleText::
-	text "Humph."
-	line "I'm not angry!"
+	text "ふん。"
+	line "おこって　ないぞ！"
 	prompt
 
 _Route10SuperNerd1AfterBattleText::
-	text "I have more rare"
-	line "#MON at home!"
+	text "いえには　もっと"
+	line "めずらしい　ポケモンが"
+	cont "いるんだぞ！"
 	done
 
 _Route10Hiker1BattleText::
-	text "Ha-hahah-ah-ha!"
+	text "ハッ　ハハッ　ハッ！"
 	done
 
 _Route10Hiker1EndBattleText::
-	text "Ha-haha!"
-	line "Not laughing!"
-	cont "Ha-hay fever!"
-	cont "Haha-ha-choo!"
+	text "ハッ　ハハ！"
+	line "わらって　ないぞ！"
+	cont "かふんしょうだ！"
+	cont "ハッ　ハックション！"
 	prompt
 
 _Route10Hiker1AfterBattleText::
-	text "Haha-ha-choo!"
-	line "Ha-choo!"
-	cont "Snort! Snivel!"
+	text "ハッ　ハックション！"
+	line "ハクション！"
+	cont "ズズッ！　グスッ！"
 	done
 
 _Route10SuperNerd2BattleText::
-	text "Hi, kid, want to"
-	line "see my #MON?"
+	text "やあ　きみ"
+	line "ぼくの　ポケモン"
+	cont "みたい？"
 	done
 
 _Route10SuperNerd2EndBattleText::
-	text "Oh no!"
-	line "My #MON!"
+	text "そんな！"
+	line "ぼくの　ポケモンが！"
 	prompt
 
 _Route10SuperNerd2AfterBattleText::
-	text "I don't like you"
-	line "for beating me!"
+	text "ぼくに　かった"
+	line "きみなんか　きらいだ！"
 	done
 
 _Route10CooltrainerF1BattleText::
-	text "I've been to a"
-	line "#MON GYM a few"
-	cont "times. But, I"
-	cont "lost each time."
+	text "ポケモンジムには"
+	line "なんども　いったけど"
+	cont "まいかい　まけたの。"
 	done
 
 _Route10CooltrainerF1EndBattleText::
-	text "Ohh!"
-	line "Blew it again!"
+	text "ああ！"
+	line "また　だめだった！"
 	prompt
 
 _Route10CooltrainerF1AfterBattleText::
-	text "I noticed some"
-	line "#MANIACs"
-	cont "prowling around."
+	text "ポケモンマニアが"
+	line "うろついてるのを"
+	cont "みかけたわ。"
 	done
 
 _Route10Hiker2BattleText::
-	text "Ah! This mountain"
-	line "air is delicious!"
+	text "ああ！　やまの"
+	line "くうきは　うまい！"
 	done
 
 _Route10Hiker2EndBattleText::
-	text "That"
-	line "cleared my head!"
+	text "あたまが"
+	line "すっきりした！"
 	prompt
 
 _Route10Hiker2AfterBattleText::
-	text "I feel bloated on"
-	line "mountain air!"
+	text "やまの　くうきで"
+	line "おなかいっぱいだ！"
 	done
 
 _Route10CooltrainerF2BattleText::
-	text "I'm feeling a bit"
-	line "faint from this"
-	cont "tough hike."
+	text "けわしい　やまみちで"
+	line "ちょっと"
+	cont "ふらふら　するわ。"
 	done
 
 _Route10CooltrainerF2EndBattleText::
-	text "I'm"
-	line "not up to it!"
+	text "ちからが"
+	line "でない！"
 	prompt
 
 _Route10CooltrainerF2AfterBattleText::
-	text "The #MON here"
-	line "are so chunky!"
-	cont "There should be a"
-	cont "pink one with a"
-	cont "floral pattern!"
+	text "ここの　ポケモンは"
+	line "ずんぐり　してるわね！"
+	cont "はなもようの"
+	cont "ピンクの　ポケモンが"
+	cont "いれば　いいのに！"
 	done
 
 _Route10RockTunnelSignText::
-	text "ROCK TUNNEL"
+	text "イワヤマトンネル"
 	done
 
 _Route10PowerPlantSignText::
-	text "POWER PLANT"
+	text "はつでんしょ"
 	done

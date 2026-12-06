@@ -1,13 +1,12 @@
 _RockTunnelPokecenterGentlemanText::
-	text "The element types"
-	line "of #MON make"
-	cont "them stronger"
-	cont "than some types"
-	cont "and weaker than"
-	cont "others!"
+	text "ポケモンの　タイプには"
+	line "とくいな　あいてと"
+	cont "にがてな　あいてが"
+	cont "あるのだよ！"
 	done
 
 _RockTunnelPokecenterFisherText::
-	text "I sold a useless"
-	line "NUGGET for ¥5000!"
+	text "やくに　たたない"
+	line "きんのたまを"
+	cont "5000円で　うったよ！"
 	done
