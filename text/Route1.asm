@@ -1,133 +1,122 @@
 _Route1Youngster1MartSampleText::
-	text "Hi! I work at a"
-	line "#MON MART."
+	text "こんにちは！"
+	line "ぼく　フレンドリィショップの"
+	cont "てんいんです！"
 
-	para "It's a convenient"
-	line "shop, so please"
-	cont "visit us in"
-	cont "VIRIDIAN CITY."
+	para "べんりな　おみせなので"
+	line "トキワシティに　きたら"
+	cont "ぜひ　よってください。"
 
-	para "I know, I'll give"
-	line "you a sample!"
-	cont "Here you go!"
+	para "そうだ！　おためしに"
+	line "これを　どうぞ！"
 	prompt
 
 _Route1Youngster1GotPotionText::
-	text "<PLAYER> got"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を　もらった！@"
 	text_end
 
 _Route1Youngster1AlsoGotPokeballsText::
-	text "We also carry"
-	line "# BALLs for"
-	cont "catching #MON!"
+	text "ポケモンを　つかまえる"
+	line "モンスターボールも"
+	cont "おいてますよ！"
 	done
 
 _Route1Youngster1NoRoomText::
-	text "You have too much"
-	line "stuff with you!"
+	text "にもつが"
+	line "いっぱい　みたいですね！"
 	done
 
 _Route1Youngster2Text::
-	text "Do you know"
-	line "about STAT" 
-	cont "experience?"
+	text "きそポイントって"
+	line "しってる？"
 
-	para "When a #MON"
-	line "battles, it"
-	cont "gains EXP."
+	para "ポケモンは"
+	line "たたかうと"
+	cont "けいけんちを　もらう。"
 
-	para "This EXP gives"
-	line "it increased"
-	cont "stats that"
-	cont "enemy trainers"
-	cont "don't have."
+	para "そのとき　あいての"
+	line "トレーナーの　ポケモンには"
+	cont "ない　ぶんだけ"
+	cont "のうりょくが　のびるんだ。"
 
-	para "A #MON trained"
-	line "from LVL 5 to"
-	cont "LVL 50 could"
-	cont "have the stats"
-	cont "of an opponent"
-	cont "at LVL 60!"
+	para "レベル5から　レベル50まで"
+	line "そだてた　ポケモンは"
+	cont "レベル60の　あいてと"
+	cont "おなじくらいの"
+	cont "つよさに　なることも"
+	cont "あるんだよ！"
 	done
 
 _Route1SignText::
-	text "ROUTE 1"
-	line "PALLET TOWN -"
-	cont "VIRIDIAN CITY"
+	text "1ばん　どうろ"
+	line "マサラタウン　⋯"
+	cont "トキワシティ"
 	done
 
 _OakBeforeBattleText::
-	text "OAK: Oh, my!"
+	text "オーキド『おや　まあ！"
 	
-	para "It seems you"
-	line "caught me during"
-	cont "my lunch hour!"
+	para "ひるやすみの　ところを"
+	line "みつかって　しまったな！"
 
-	para "<PLAYER>, you"
-	line "have truly come"
-	cont "into your own!"
+	para "<PLAYER>　ほんとうに"
+	line "りっぱに　なったのう！"
 
-	para "Your #MON"
-	line "LEAGUE challenge"
-	cont "has reignited"
-	cont "a spirit that"
-	cont "left me a long"
-	cont "time ago..."
+	para "きみの　ポケモンリーグへの"
+	line "ちょうせんを　みて"
+	cont "むかし　わすれた"
+	cont "わしの　ちが"
+	cont "また　さわぎだしたわい⋯"
 
-	para "How about we"
-	line "spar a bit?"
-	cont "What say you?"
+	para "どうじゃ　ひとつ"
+	line "てあわせ　せんか？』"
 	done
 
 _OakRealChallengeBattleText::
-	text "Excellent!"
+	text "よし！"
 
-	para "Prepare yourself"
-	line "for a real"
-	cont "challenge!"
+	para "ほんきで"
+	line "いくぞ！"
 	done
 
 _OakRefusedBattleText::
-	text "Maybe some other"
-	line "time!"
+	text "では　また"
+	line "こんどに　しよう！"
 	done
 
 _OakDefeatedText::
-	text "Hmm..."
+	text "ううむ⋯"
 
-	para "I still have a"
-	line "lot to learn!"
+	para "わしも　まだまだ"
+	line "べんきょう　ぶそくじゃ！"
 	prompt
 
 _OakWonText::
-	text "Back in my day,"
-	line "I was a serious"
-	cont "TRAINER!"
+	text "これでも　むかしは"
+	line "ばりばりの"
+	cont "トレーナー　だったのじゃ！"
 	prompt
 
 _OakPostBattleText::
-	text "Well done,"
-	line "<PLAYER>!"
+	text "みごとじゃ"
+	line "<PLAYER>！"
 
-	para "You've certainly"
-	line "proved your"
-	cont "mettle."
+	para "きみの　じつりょくは"
+	line "よく　わかった。"
 
-	para "It seems I might"
-	line "be getting a bit"
-	cont "rusty in my old"
-	cont "age."
+	para "わしも　としで"
+	line "すこし　うでが"
+	cont "なまって　おったようじゃ。"
 
-	para "A good trainer"
-	line "always strives"
-	cont "for improvement,"
-	cont "and so shall I."
+	para "よい　トレーナーは"
+	line "つねに　うえを　めざす。"
+	cont "わしも　そうしよう。"
 
-	para "May your journey"
-	line "continue to be"
-	cont "one of growth"
-	cont "and discovery."
+	para "きみの　たびが　これからも"
+	line "せいちょうと　はっけんに"
+	cont "みちたものに"
+	cont "なりますように。"
 	done

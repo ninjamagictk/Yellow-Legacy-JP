@@ -1,0 +1,227 @@
+# トキワシティの建物・2ばんどうろ・22ばんどうろのゲート
+@@ text/ViridianMart.asm
+_ViridianMartClerkSayHiToOakText::
+	text "それじゃ　オーキドはかせに"
+	line "よろしく　つたえてね！"
+	done
+
+_ViridianMartClerkYouCameFromPalletTownText::
+	text "おや！　きみ"
+	line "マサラタウンから　きたの？"
+	done
+
+_ViridianMartClerkParcelQuestText::
+	text "オーキドはかせ"
+	line "しってるよね？"
+
+	para "はかせに　たのまれた"
+	line "しなものが　とどいたんだ。"
+	cont "とどけて　くれないかな？"
+
+	para "<PLAYER>は"
+	line "オーキドの　にもつを"
+	cont "あずかった！@"
+	text_end
+
+_ViridianMartYoungsterText::
+	text "この　みせは"
+	line "まひなおしを"
+	cont "たくさん　うってるよ。"
+	done
+
+_ViridianMartCooltrainerMText::
+	text "やっと　この　みせにも"
+	line "キズぐすりが"
+	cont "はいったんだ。"
+	done
+
+_ViridianOldRodHouseFishingGuruDoYouLikeToFishText::
+	text "わしは　つりの　めいじん！"
+
+	para "つりが　だーいすき"
+	line "なんじゃ！"
+
+	para "きみも　つりは"
+	line "すきかね？"
+	done
+
+_ViridianOldRodHouseFishingGuruTakeThisText::
+	text "そうか！"
+	line "きにいったぞ！"
+
+	para "これで　つりを"
+	line "たのしみなさい！"
+
+	para "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を　もらった！@"
+	text_end
+
+_ViridianOldRodHouseFishingGuruFishingIsAWayOfLifeText::
+	text_start
+
+	para "つりこそ　じんせい！"
+
+	para "うみでも　かわでも"
+	line "おおものを"
+	cont "つりあげるのじゃぞ！"
+	done
+
+_ViridianOldRodHouseFishingGuruThatsSoDisappointingText::
+	text "そうか⋯"
+	line "ざんねんじゃのう⋯"
+	done
+
+_ViridianOldRodHouseFishingGuruHowAreTheFishBitingText::
+	text "おお"
+	line "<PLAYER>！"
+
+	para "さかなは"
+	line "つれとるかね？"
+	done
+
+_ViridianOldRodHouseFishingGuruNoRoomText::
+	text "なんと！"
+
+	para "わしの　プレゼントが"
+	line "はいらんようじゃ！"
+	done
+
+@@ text/ViridianPokecenter.asm
+_ViridianPokecenterGentlemanText::
+	text "すみの　パソコンで"
+	line "ポケモンを"
+	cont "あずけられますよ。"
+
+	para "いっぱいに　なったら"
+	line "うけつけの　ひとが"
+	cont "おしえて　くれます。"
+	cont "しんせつですね！"
+	done
+
+_ViridianPokecenterCooltrainerMText::
+	text "この　さきの　まちにも"
+	line "ポケモンセンターが"
+	cont "かならず　あるよ。"
+
+	para "おかねも"
+	line "かからないんだ！"
+	done
+
+@@ text/ViridianSchoolHouse.asm
+_ViridianSchoolHouseBrunetteGirlText::
+	text "ふう！　ノートを"
+	line "ぜんぶ　おぼえようと"
+	cont "してるの。"
+
+	para "いあいぎりは"
+	line "ひでんマシンで　おぼえる"
+	cont "むしタイプの　わざ！"
+
+	para "あれ？"
+	line "たたきつけるって"
+	cont "なにタイプ　だっけ？"
+	done
+
+_ViridianSchoolHouseLittleGirlText::
+	text "おねえちゃんが　いうには"
+	line "ポケモンは　ちゃんと"
+	cont "そだてれば"
+	cont "しんかするんだって。"
+
+	para "こうかんしなくても"
+	line "いいんだって！"
+	done
+
+_ViridianSchoolHouseCooltrainerFText::
+	text "はい！"
+
+	para "こくばんを"
+	line "よく　よんでね！"
+	done
+
+@@ text/ViridianNicknameHouse.asm
+_ViridianNicknameHouseBaldingGuyText::
+	text "ニックネームを"
+	line "かんがえるのは"
+	cont "たのしいけど　むずかしい。"
+
+	para "かんたんな　なまえが"
+	line "いちばん"
+	cont "おぼえやすいよ。"
+	done
+
+_ViridianNicknameHouseLittleGirlText::
+	text "パパも"
+	line "ポケモンが　だいすきなの。"
+	done
+
+_ViridianNicknameHouseSpearowText::
+	text "スズピー『チュチュン！』"
+	done
+
+_ViridianNicknameHouseSpearySignText::
+	text "オニスズメ"
+	line "なまえ　スズピー"
+	done
+
+@@ text/Route2.asm
+_Route2SignText::
+	text "2ばん　どうろ"
+	line "トキワシティ　⋯"
+	cont "ニビシティ"
+	done
+
+_Route2DiglettsCaveSignText::
+	text "ディグダの　あな"
+	done
+
+@@ text/Route2Gate.asm
+_Route2GateOaksAideFlashExplanationText::
+	text "ひでんマシンの"
+	line "フラッシュは"
+	cont "まっくらな　どうくつも"
+	cont "あかるく　てらすんだ。"
+	done
+
+_Route2GateYoungsterText::
+	text "ポケモンが"
+	line "フラッシュを　おぼえれば"
+	cont "イワヤマトンネルを"
+	cont "とおれるよ。"
+	done
+
+@@ text/Route2TradeHouse.asm
+_Route2TradeHouseScientistText::
+	text "ひんしの　ポケモンは"
+	line "たたかえない。でも"
+	cont "いあいぎり　みたいな"
+	cont "わざは　つかえるんだ！"
+	done
+
+@@ text/Route22Gate.asm
+_Route22GateGuardNoBoulderbadgeText::
+	text "ここから　さきは"
+	line "ほんとうに　つよい"
+	cont "トレーナーしか"
+	cont "とおれない。"
+
+	para "きみは　まだ"
+	line "グレーバッジを"
+	cont "もっていない！@"
+	text_end
+
+_Route22GateGuardICantLetYouPassText::
+	text_start
+
+	para "きまりは　きまり。"
+	line "とおす　わけには"
+	cont "いかない。"
+	done
+
+_Route22GateGuardGoRightAheadText::
+	text "おっ！　それは"
+	line "グレーバッジ！"
+	cont "さあ　とおりたまえ！@"
+	text_end

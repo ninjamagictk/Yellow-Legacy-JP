@@ -1,0 +1,303 @@
+# 22ばんどうろ・トキワのもり
+@@ text/Route22.asm
+_Route22Rival1DefeatedText::
+	text "ちぇっ！"
+	line "まぐれで　かったな！"
+	prompt
+
+_Route22Rival1VictoryText::
+	text "<RIVAL>『なんだよ"
+	line "おれ　ポケモン　2ひき"
+	cont "もってるんだぜ？"
+
+	para "おまえも　もっと"
+	cont "つかまえろよ！』"
+	prompt
+
+_Route22Rival2DefeatedText::
+	text "なにっ！？"
+
+	para "ちょっと"
+	line "ゆだん　しただけだ！"
+	prompt
+
+_Route22Rival2VictoryText::
+	text "<RIVAL>『ハハハ！"
+	line "<PLAYER>！　それで"
+	cont "せいいっぱいか？"
+	cont "おれには　ぜんぜん"
+	cont "かなわないな！"
+
+	para "もっと　きたえてこいよ！"
+	line "よわむし！』"
+	prompt
+
+_Route22RivalBeforeBattleText1::
+	text "<RIVAL>『おい！"
+	line "<PLAYER>！"
+
+	para "ポケモンリーグに"
+	line "いくつもりか？"
+
+	para "やめとけ！　どうせ"
+	line "バッジなんか"
+	cont "もってないだろ！"
+
+	para "みはりが　とおして"
+	line "くれないぜ！"
+
+	para "ところで　おまえの"
+	line "ポケモン"
+	cont "すこしは　つよくなったか？』"
+	done
+
+_Route22RivalAfterBattleText1::
+	text "ポケモンリーグには"
+	line "つよい　トレーナーが"
+	cont "いっぱい　いるらしい！"
+
+	para "そいつらを"
+	line "どうやって　たおすか"
+	cont "かんがえなきゃ！"
+
+	para "もっと　つよく"
+	line "ならないとな！"
+
+	para "おまえも　ぐずぐず"
+	line "してないで"
+	cont "さっさと　いけよ！"
+	done
+
+_Route22RivalBeforeBattleText2::
+	text "<RIVAL>『なんだ？"
+	line "<PLAYER>！　こんな"
+	cont "ところで　あうとはな！"
+
+	para "おまえも　ポケモンリーグに"
+	line "いくのか？"
+
+	para "バッジも　ぜんぶ"
+	line "あつめたって？"
+	cont "やるじゃないか！"
+
+	para "それじゃ　ポケモンリーグの"
+	line "じゅんびうんどうに"
+	cont "<PLAYER>　おまえを"
+	cont "ぶっとばして　やるぜ！"
+
+	para "かかってこい！』"
+	done
+
+_Route22RivalAfterBattleText2::
+	text "いい　ウォーミングアップに"
+	line "なったぜ！　これで"
+	cont "ポケモンリーグも　ばっちりだ！"
+
+	para "<PLAYER>　おまえは"
+	line "もっと　れんしゅうが"
+	cont "ひつようだな！"
+
+	para "まあ　わかってるか！"
+	line "じゃあな　あばよ！"
+	done
+
+_Route22PokemonLeagueSignText::
+	text "ポケモンリーグ"
+	line "せいもん"
+	done
+
+@@ text/ViridianForest.asm
+_ViridianForestYoungster1Text::
+	text "ともだちと"
+	line "いっしょに　きたんだ！"
+
+	para "みんな　ポケモン"
+	line "しょうぶに　むちゅうさ！"
+	done
+
+_ViridianForestYoungster2BattleText::
+	text "あっ！　ポケモン"
+	line "もってるな！　よーし！"
+	cont "しょうぶだ！"
+	done
+
+_ViridianForestYoungster2EndBattleText::
+	text "うわー！"
+	line "キャタピーじゃ"
+	cont "かなわない！"
+	prompt
+
+_ViridianForestYoungster2AfterBattleText::
+	text "しーっ！　むしが"
+	line "にげちゃうだろ！"
+	done
+
+_ViridianForestYoungster3BattleText::
+	text "よう！　トレーナーなら"
+	line "しょうぶから"
+	cont "にげられないぜ！"
+	done
+
+_ViridianForestYoungster3EndBattleText::
+	text "あれ？"
+	line "ポケモンが"
+	cont "もう　いないや！"
+	prompt
+
+_ViridianForestYoungster3AfterBattleText::
+	text "くそー！　もっと"
+	line "つよいの　つかまえて"
+	cont "くるからな！"
+	done
+
+_ViridianForestYoungster4BattleText::
+	text "おい　まてよ！"
+	line "なに　いそいでるんだ？"
+	done
+
+_ViridianForestYoungster4EndBattleText::
+	text "まいった！"
+	line "きみ　つよいね！"
+	prompt
+
+_ViridianForestYoungster4AfterBattleText::
+	text "じめんに　どうぐが"
+	line "おちてる　ことも"
+	cont "あるんだ！"
+
+	para "ぼくは　おとした"
+	line "どうぐを"
+	cont "さがしてるんだ！"
+	done
+
+_ViridianForestCooltrainerFBattleText::
+	text "ねえ　ピカチュウ"
+	line "もってる？"
+	done
+
+_ViridianForestCooltrainerFEndBattleText::
+	text "うそ！"
+	line "ほんとに？"
+	prompt
+
+_ViridianForestCooltrainerFAfterBattleText::
+	text "ずっと　さがしたのに"
+	line "ここで　ピカチュウは"
+	cont "みつからなかったの！"
+
+	para "ナゾノクサには"
+	line "あったけどね！"
+	done
+
+_ViridianForestYoungster5BattleText::
+	text "おれは　いちばんに"
+	line "なる　おとこ！"
+	cont "まけるもんか！"
+	done
+
+_ViridianForestYoungster5EndBattleText::
+	text "あんなに"
+	line "がんばったのに⋯"
+	prompt
+
+_ViridianForestYoungster5AfterBattleText::
+	text "トランセルって"
+	line "かっこいいよな！"
+	cont "かたくなるが　こうげきで"
+	cont "ぼうぎょ　なんだぜ！"
+	done
+
+_ViridianForestYoungster6Text::
+	text "ポケモンを　つかまえる"
+	line "モンスターボールが"
+	cont "なくなっちゃった！"
+
+	para "よぶんに"
+	line "もっておくと　いいよ！"
+	done
+
+_ViridianForestTrainerTips1Text::
+	text "トレーナー　こころえ"
+
+	para "しょうぶを　さけたいなら"
+	line "くさむらに"
+	cont "ちかづかないこと！"
+	done
+
+_ViridianForestUseAntidoteSignText::
+	text "どくには　どくけし！"
+	line "フレンドリィショップで"
+	cont "かえます！"
+	done
+
+_ViridianForestTrainerTips2Text::
+	text "トレーナー　こころえ"
+
+	para "パソコンで"
+	line "オーキドはかせに　つなぐと"
+	cont "ずかんを"
+	cont "ひょうか　してもらえる！"
+	done
+
+_ViridianForestTrainerTips3Text::
+	text "トレーナー　こころえ"
+
+	para "ひとの　ポケモンを"
+	line "とっては　いけない！"
+	cont "つかまえるのは"
+	cont "やせいの　ポケモンだけ！"
+	done
+
+_ViridianForestTrainerTips4Text::
+	text "トレーナー　こころえ"
+
+	para "つかまえる　まえに"
+	line "ポケモンを"
+	cont "よわらせよう！"
+
+	para "げんきだと"
+	line "にげられる　ことも！"
+	done
+
+_ViridianForestLeavingSignText::
+	text "トキワのもり　でぐち"
+	line "この　さき"
+	cont "ニビシティ"
+	done
+
+@@ text/ViridianForestNorthGate.asm
+_ViridianForestNorthGateSuperNerdText::
+	text "もりや　どうくつにしか"
+	line "すんでいない"
+	cont "ポケモンも　おおい。"
+
+	para "いろんな　ところを"
+	line "さがさないと"
+	cont "あつまらないよ！"
+	done
+
+_ViridianForestNorthGateGrampsText::
+	text "みちばたの　ほそい"
+	line "きに　きづいたかね？"
+
+	para "ポケモンの　とくべつな"
+	line "わざで　きりたおせるんじゃ。"
+	done
+
+@@ text/ViridianForestSouthGate.asm
+_ViridianForestSouthGateGirlText::
+	text "トキワのもりへ"
+	line "いくの？"
+	cont "きをつけてね"
+	cont "しぜんの　めいろよ！"
+	done
+
+_ViridianForestSouthGateLittleGirlText::
+	text "あたらしい　しゅるいの"
+	line "ポケモンを　みつけるには"
+	cont "とおくまで　いかなきゃ。"
+
+	para "トキワのもりの　そとでも"
+	line "ほかの　タイプを"
+	cont "さがして　みてね。"
+	done

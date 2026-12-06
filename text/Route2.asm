@@ -1,9 +1,9 @@
 _Route2SignText::
-	text "ROUTE 2"
-	line "VIRIDIAN CITY -"
-	cont "PEWTER CITY"
+	text "2ばん　どうろ"
+	line "トキワシティ　⋯"
+	cont "ニビシティ"
 	done
 
 _Route2DiglettsCaveSignText::
-	text "DIGLETT's CAVE"
+	text "ディグダの　あな"
 	done

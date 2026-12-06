@@ -1,107 +1,105 @@
 _Route22Rival1DefeatedText::
-	text "Awww!"
-	line "You just lucked"
-	cont "out!"
+	text "ちぇっ！"
+	line "まぐれで　かったな！"
 	prompt
 
 _Route22Rival1VictoryText::
-	text "<RIVAL>: What?"
-	line "Why do I have 2"
-	cont "#MON?"
+	text "<RIVAL>『なんだよ"
+	line "おれ　ポケモン　2ひき"
+	cont "もってるんだぜ？"
 
-	para "You should catch"
-	cont "some more too!"
+	para "おまえも　もっと"
+	cont "つかまえろよ！』"
 	prompt
 
 _Route22Rival2DefeatedText::
-	text "What!?"
+	text "なにっ！？"
 
-	para "I was just"
-	line "careless!"
+	para "ちょっと"
+	line "ゆだん　しただけだ！"
 	prompt
 
 _Route22Rival2VictoryText::
-	text "<RIVAL>: Hahaha!"
-	line "<PLAYER>! That's"
-	cont "your best? You're"
-	cont "nowhere near as"
-	cont "good as me, pal!"
+	text "<RIVAL>『ハハハ！"
+	line "<PLAYER>！　それで"
+	cont "せいいっぱいか？"
+	cont "おれには　ぜんぜん"
+	cont "かなわないな！"
 
-	para "Go train some"
-	line "more! You loser!"
+	para "もっと　きたえてこいよ！"
+	line "よわむし！』"
 	prompt
 
 _Route22RivalBeforeBattleText1::
-	text "<RIVAL>: Hey!"
-	line "<PLAYER>!"
+	text "<RIVAL>『おい！"
+	line "<PLAYER>！"
 
-	para "You're going to"
-	line "#MON LEAGUE?"
+	para "ポケモンリーグに"
+	line "いくつもりか？"
 
-	para "Forget it! You"
-	line "probably don't"
-	cont "have any BADGEs!"
+	para "やめとけ！　どうせ"
+	line "バッジなんか"
+	cont "もってないだろ！"
 
-	para "The guard won't"
-	line "let you through!"
+	para "みはりが　とおして"
+	line "くれないぜ！"
 
-	para "By the way, did"
-	line "your #MON"
-	cont "get any stronger?"
+	para "ところで　おまえの"
+	line "ポケモン"
+	cont "すこしは　つよくなったか？』"
 	done
 
 _Route22RivalAfterBattleText1::
-	text "I heard #MON"
-	line "LEAGUE has many"
-	cont "tough trainers!"
+	text "ポケモンリーグには"
+	line "つよい　トレーナーが"
+	cont "いっぱい　いるらしい！"
 
-	para "I have to figure"
-	line "out how to get"
-	cont "past them!"
+	para "そいつらを"
+	line "どうやって　たおすか"
+	cont "かんがえなきゃ！"
 
-	para "I will need"
-	line "to get stronger!"
+	para "もっと　つよく"
+	line "ならないとな！"
 
-	para "You should quit"
-	line "dawdling and get"
-	cont "a move on!"
+	para "おまえも　ぐずぐず"
+	line "してないで"
+	cont "さっさと　いけよ！"
 	done
 
 _Route22RivalBeforeBattleText2::
-	text "<RIVAL>: What?"
-	line "<PLAYER>! What a"
-	cont "surprise to see"
-	cont "you here!"
+	text "<RIVAL>『なんだ？"
+	line "<PLAYER>！　こんな"
+	cont "ところで　あうとはな！"
 
-	para "So you're going to"
-	line "#MON LEAGUE?"
+	para "おまえも　ポケモンリーグに"
+	line "いくのか？"
 
-	para "You collected all"
-	line "the BADGEs too?"
-	cont "That's cool!"
+	para "バッジも　ぜんぶ"
+	line "あつめたって？"
+	cont "やるじゃないか！"
 
-	para "Then I'll whip"
-	line "you, <PLAYER>, as"
-	cont "a warmup for"
-	cont "#MON LEAGUE!"
+	para "それじゃ　ポケモンリーグの"
+	line "じゅんびうんどうに"
+	cont "<PLAYER>　おまえを"
+	cont "ぶっとばして　やるぜ！"
 
-	para "Come on!"
+	para "かかってこい！』"
 	done
 
 _Route22RivalAfterBattleText2::
-	text "That loosened me"
-	line "up! I'm ready for"
-	cont "#MON LEAGUE!"
+	text "いい　ウォーミングアップに"
+	line "なったぜ！　これで"
+	cont "ポケモンリーグも　ばっちりだ！"
 
-	para "<PLAYER>, you need"
-	line "more practice!"
+	para "<PLAYER>　おまえは"
+	line "もっと　れんしゅうが"
+	cont "ひつようだな！"
 
-	para "But hey, you know"
-	line "that! I'm out of"
-	cont "here. Smell ya!"
+	para "まあ　わかってるか！"
+	line "じゃあな　あばよ！"
 	done
 
 _Route22PokemonLeagueSignText::
-	text "#MON LEAGUE"
-	line "Front Gate"
+	text "ポケモンリーグ"
+	line "せいもん"
 	done

@@ -1,23 +1,23 @@
 _ViridianNicknameHouseBaldingGuyText::
-	text "Coming up with"
-	line "nicknames is fun,"
-	cont "but hard."
+	text "ニックネームを"
+	line "かんがえるのは"
+	cont "たのしいけど　むずかしい。"
 
-	para "Simple names are"
-	line "the easiest to"
-	cont "remember."
+	para "かんたんな　なまえが"
+	line "いちばん"
+	cont "おぼえやすいよ。"
 	done
 
 _ViridianNicknameHouseLittleGirlText::
-	text "My Daddy loves"
-	line "#MON too."
+	text "パパも"
+	line "ポケモンが　だいすきなの。"
 	done
 
 _ViridianNicknameHouseSpearowText::
-	text "SPEARY: Tetweet!"
+	text "スズピー『チュチュン！』"
 	done
 
 _ViridianNicknameHouseSpearySignText::
-	text "SPEAROW"
-	line "Name: SPEARY"
+	text "オニスズメ"
+	line "なまえ　スズピー"
 	done

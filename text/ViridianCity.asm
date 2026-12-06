@@ -1,241 +1,235 @@
 _ViridianCityOldManYouNeedToWeakenTheTargetText::
-	text "First, you need"
-	line "to weaken the"
-	cont "target #MON."
+	text "まずは　あいての"
+	line "ポケモンを"
+	cont "よわらせるんじゃ。"
 	done
 
 _ViridianCityOldManHadMyCoffeeNowText::
-	text "Ahh, I've had my"
-	line "coffee now and I"
-	cont "feel great!"
+	text "ふう　コーヒーを"
+	line "のんだら"
+	cont "げんきが　でたわい！"
 
-	para "Sure, you can go"
-	line "through!"
+	para "うむ　とおっても"
+	line "かまわんぞ！"
 
-	para "I'm sorry I was"
-	line "so rude to you!"
+	para "さっきは　わるい"
+	line "ことを　したのう！"
 
-	para "I see you're using"
-	line "a #DEX."
+	para "おや　ポケモンずかんを"
+	line "もっておるな。"
 
-	para "I'll show you how"
-	line "to catch #MON"
-	cont "as my apology."
+	para "おわびに　ポケモンの"
+	line "つかまえかたを"
+	cont "おしえて　やろう。"
 	done
 
 _ViridianCityOldManLosingMyTouchText::
-	text "That didn't work!"
-	line "I may be losing"
-	cont "my touch."
+	text "だめじゃった！"
+	line "わしの　うでも"
+	cont "おちたかのう。"
 
-	para "Maybe that was"
-	line "just a strong"
-	cont "#MON."
+	para "それとも　つよい"
+	line "ポケモン　だったのか。"
 	
-	para "Apparently, if"
-	line "you hold START"
-	cont "while pressing A"
-	cont "on STATS,"
+	para "そうそう　スタートボタンを"
+	line "おしながら"
+	cont "つよさをみるを　えらぶと"
 
-	para "You can check to"
-	line "see a #MON's"
-	cont "growth potential."
+	para "ポケモンの"
+	line "そだつ　のびしろが"
+	cont "わかるそうじゃ。"
 
-	para "I've run out of"
-	line "# BALLs too."
+	para "モンスターボールも"
+	line "きらして　しもうた。"
 
-	para "I have to get some"
-	line "at #MON MART."
+	para "フレンドリィショップで"
+	line "かってこなくては。"
 	done
 
 _ViridianCityYoungster1Text::
-	text "Those # BALLs"
-	line "at your waist!"
-	cont "You have #MON!"
+	text "こしに　つけてる"
+	line "モンスターボール！"
+	cont "ポケモン　もってるんだね！"
 
-	para "It's great that"
-	line "you can carry and"
-	cont "use #MON any-"
-	cont "time, anywhere!"
+	para "いつでも　どこでも"
+	line "ポケモンを　つれて"
+	cont "あるけるって"
+	cont "すごいよね！"
 	done
 
 _ViridianCityGambler1GymAlwaysClosedText::
-	text "This #MON GYM"
-	line "is always closed."
+	text "この　ポケモンジムは"
+	line "いつも　しまってるんだ。"
 
-	para "I wonder who the"
-	line "LEADER is?"
+	para "ジムリーダーって"
+	line "どんな　ひと　なんだろう？"
 	done
 
 _ViridianCityGambler1GymLeaderReturnedText::
-	text "VIRIDIAN GYM's"
-	line "LEADER returned!"
+	text "トキワジムの"
+	line "ジムリーダーが"
+	cont "かえってきたぞ！"
 	done
 
 _ViridianCityYoungster2YouWantToKnowAboutText::
-	text "You want to know"
-	line "about #MON"
-	cont "growth potential?"
+	text "ポケモンの"
+	line "のびしろについて"
+	cont "しりたい？"
 	done
 
 ViridianCityYoungster2OkThenText::
-	text "Oh, OK then!"
+	text "あ　そう！"
 	done
 
 ViridianCityYoungster2CaterpieAndWeedleDescriptionText::
-	text "That's called"
-	line "Diversity Value"
-	cont "or DV for short."
+	text "それは　こたいちって"
+	line "いうんだ。"
 
-	para "A DV can range"
-	line "from 0 to 15"
-	cont "with the higher"
-	cont "being better."
+	para "こたいちは　0から　15まで"
+	line "あって　おおきいほど"
+	cont "いいんだ。"
 
-	para "DVs reflect"
-	line "the traits of an"
-	cont "individual"
-	cont "#MON."
+	para "こたいちは"
+	line "ポケモン　1ぴき　ずつの"
+	cont "もちまえの"
+	cont "せいしつなんだ。"
 
-	para "The DV value"
-	line "determines stat"
-	cont "variation."
+	para "こたいちで　のうりょくに"
+	line "さが　でるんだよ。"
 	
-	para "At lvl 100,"
-	line "the difference"
-	cont "between a 0 and"
-	cont "15 DV, would be"
-	cont "30 stat points."
+	para "レベル100だと"
+	line "こたいち　0と　15では"
+	cont "のうりょくに"
+	cont "30ポイントも"
+	cont "さが　でるんだ。"
 
-	para "I wouldn't"
-	line "worry about it"
-	cont "too much, but"
-	cont "you can check"
-	cont "via the STATS"
-	cont "page."
+	para "そんなに　きに"
+	line "しなくても　いいけど"
+	cont "つよさを　みる"
+	cont "ページで"
+	cont "たしかめられるよ。"
 
-	para "Simply hold"
-	line "START and then"
-	cont "press A on STATS"
-	cont "in the #MON"
-	cont "menu."
+	para "ポケモンの　メニューで"
+	line "スタートボタンを"
+	cont "おしながら"
+	cont "つよさをみるを"
+	cont "えらぶんだ。"
 	done
 
 _ViridianCityGirlHasntHadHisCoffeeYetText::
-	text "Oh Grandpa! Don't"
-	line "be so mean!"
-	cont "He hasn't had his"
-	cont "coffee yet."
+	text "もう　おじいちゃんたら！"
+	line "いじわる　しないの！"
+	cont "まだ　コーヒーを"
+	cont "のんで　ないのよ。"
 	done
 
 _ViridianCityGirlWhenIGoShopText::
-	text "When I go shop in"
-	line "PEWTER CITY, I"
-	cont "have to take the"
-	cont "winding trail in"
-	cont "VIRIDIAN FOREST."
+	text "ニビシティへ"
+	line "かいものに　いくときは"
+	cont "トキワのもりの"
+	cont "まがりくねった　みちを"
+	cont "とおるのよ。"
 	done
 
 _ViridianCityOldManSleepyPrivatePropertyText::
-	text "You can't go"
-	line "through here!"
+	text "ここは　とおさん！"
 
-	para "This is private"
-	line "property!"
+	para "わしの　しゆうち"
+	line "じゃからな！"
 	done
 
 ViridianCityFisherYouCanHaveThisText::
-	text "Yawn!"
-	line "I must have dozed"
-	cont "off in the sun."
+	text "ふわーあ！"
+	line "ひなたで　いねむり"
+	cont "しちゃったよ。"
 
-	para "I had this dream"
-	line "about a DROWZEE"
-	cont "eating my dream."
-	cont "What's this?"
-	cont "Where did this TM"
-	cont "come from?"
+	para "スリープに　ゆめを"
+	line "たべられる　ゆめを"
+	cont "みたんだ。"
+	cont "あれ？　なんだこれ？"
+	cont "この　わざマシン"
+	cont "どこから　きたんだ？"
 
-	para "This is spooky!"
-	line "Here, you can"
-	cont "have this TM."
+	para "なんだか　きみが　わるい！"
+	line "この　わざマシン"
+	cont "きみに　あげるよ。"
 	prompt
 
 _ViridianCityFisherReceivedTM42Text::
-	text "<PLAYER> received"
-	line "TM42 DRMEATR!@"
+	text "<PLAYER>は"
+	line "わざマシン42を"
+	cont "もらった！@"
 	text_end
 
 _ViridianCityFisherTM42ExplanationText::
-	text "TM42 contains"
-	line "DREAM EATER..."
-	cont "...Snore..."
+	text "わざマシン42は"
+	line "ゆめくい⋯"
+	cont "⋯ぐうぐう⋯"
 	done
 
 _ViridianCityFisherTM42NoRoomText::
-	text "You have too much"
-	line "stuff already."
+	text "にもつが"
+	line "いっぱい　みたいだね。"
 	done
 
 _ViridianCityOldManWantMeToShowYouAgainText::
-	text "Hmm? You want me"
-	line "to show you how"
-	cont "to catch #MON"
-	cont "again?"
+	text "ん？　ポケモンの"
+	line "つかまえかたを"
+	cont "もういちど"
+	cont "みたいのか？"
 	done
 
 _ViridianCityOldManWatchCloselyText::
-	text "Dandy! Watch what"
-	line "I do closely now!"
+	text "よしよし！　わしの"
+	line "やることを　よく　みとれ！"
 	done
 
 _ViridianCityOldManNotGoodEnoughForYouText::
-	text "Oh... I'm not good"
-	line "enough for you."
+	text "そうか⋯　わしでは"
+	line "やくに　たたんか。"
 	done
 
 _ViridianCitySignText::
-	text "VIRIDIAN CITY "
-	line "The Eternally"
-	cont "Green Paradise"
+	text "ここは　トキワシティ"
+	line "トキワは　みどり"
+	cont "えいえんの　いろ"
 	done
 
 _ViridianCityTrainerTips1Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Catch #MON"
-	line "and expand your"
-	cont "collection!"
+	para "ポケモンを　つかまえて"
+	line "コレクションを"
+	cont "ふやそう！"
 
-	para "Many #MON"
-	line "have recently"
-	cont "moved habitats."
+	para "さいきん　すみかを"
+	line "かえた　ポケモンが"
+	cont "たくさん　いる。"
 	
-	para "Keep an eye out"
-	line "on new routes"
-	cont "for unexpected"
-	cont "species!"
+	para "あたらしい　どうろでは"
+	line "おもいがけない"
+	cont "ポケモンに　ちゅうい！"
 	done
 
 _ViridianCityTrainerTips2Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "The battle moves"
-	line "of #MON are"
-	cont "limited by their"
-	cont "POWER POINTs, PP."
+	para "ポケモンの　わざは"
+	line "パワーポイントで"
+	cont "つかえる　かいすうが"
+	cont "きまっている。"
 
-	para "Enemy trainers"
-	line "are not limited"
-	cont "by this, however!"
+	para "ただし　あいての"
+	line "トレーナーには"
+	cont "この　せいげんが　ない！"
 	done
 
 _ViridianCityGymSignText::
-	text "VIRIDIAN CITY"
-	line "#MON GYM"
+	text "トキワシティ"
+	line "ポケモンジム"
 	done
 
 _ViridianCityGymLockedText::
-	text "The GYM's doors"
-	line "are locked..."
+	text "ジムの　とびらには"
+	line "かぎが　かかっている⋯"
 	done

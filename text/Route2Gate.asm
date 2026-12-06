@@ -1,12 +1,13 @@
 _Route2GateOaksAideFlashExplanationText::
-	text "The HM FLASH"
-	line "lights even the"
-	cont "darkest dungeons."
+	text "ひでんマシンの"
+	line "フラッシュは"
+	cont "まっくらな　どうくつも"
+	cont "あかるく　てらすんだ。"
 	done
 
 _Route2GateYoungsterText::
-	text "Once a #MON"
-	line "learns FLASH, you"
-	cont "can get through"
-	cont "ROCK TUNNEL."
+	text "ポケモンが"
+	line "フラッシュを　おぼえれば"
+	cont "イワヤマトンネルを"
+	cont "とおれるよ。"
 	done

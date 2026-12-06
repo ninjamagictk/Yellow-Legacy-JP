@@ -1,161 +1,157 @@
 _ViridianForestYoungster1Text::
-	text "I came here with"
-	line "some friends!"
+	text "ともだちと"
+	line "いっしょに　きたんだ！"
 
-	para "They're out for"
-	line "#MON fights!"
+	para "みんな　ポケモン"
+	line "しょうぶに　むちゅうさ！"
 	done
 
 _ViridianForestYoungster2BattleText::
-	text "Hey! You have"
-	line "#MON! Come on!"
-	cont "Let's battle 'em!"
+	text "あっ！　ポケモン"
+	line "もってるな！　よーし！"
+	cont "しょうぶだ！"
 	done
 
 _ViridianForestYoungster2EndBattleText::
-	text "No!"
-	line "CATERPIE can't"
-	cont "cut it!"
+	text "うわー！"
+	line "キャタピーじゃ"
+	cont "かなわない！"
 	prompt
 
 _ViridianForestYoungster2AfterBattleText::
-	text "Ssh! You'll scare"
-	line "the bugs away!"
+	text "しーっ！　むしが"
+	line "にげちゃうだろ！"
 	done
 
 _ViridianForestYoungster3BattleText::
-	text "Yo! You can't jam"
-	line "out if you're a"
-	cont "#MON trainer!"
+	text "よう！　トレーナーなら"
+	line "しょうぶから"
+	cont "にげられないぜ！"
 	done
 
 _ViridianForestYoungster3EndBattleText::
-	text "Huh?"
-	line "I ran out of"
-	cont "#MON!"
+	text "あれ？"
+	line "ポケモンが"
+	cont "もう　いないや！"
 	prompt
 
 _ViridianForestYoungster3AfterBattleText::
-	text "Darn! I'm going"
-	line "to catch some"
-	cont "stronger ones!"
+	text "くそー！　もっと"
+	line "つよいの　つかまえて"
+	cont "くるからな！"
 	done
 
 _ViridianForestYoungster4BattleText::
-	text "Hey, wait up!"
-	line "What's the hurry?"
+	text "おい　まてよ！"
+	line "なに　いそいでるんだ？"
 	done
 
 _ViridianForestYoungster4EndBattleText::
-	text "I"
-	line "give! You're good"
-	cont "at this!"
+	text "まいった！"
+	line "きみ　つよいね！"
 	prompt
 
 _ViridianForestYoungster4AfterBattleText::
-	text "Sometimes, you"
-	line "can find stuff on"
-	cont "the ground!"
+	text "じめんに　どうぐが"
+	line "おちてる　ことも"
+	cont "あるんだ！"
 
-	para "I'm looking for"
-	line "the stuff I"
-	cont "dropped!"
+	para "ぼくは　おとした"
+	line "どうぐを"
+	cont "さがしてるんだ！"
 	done
 
 _ViridianForestCooltrainerFBattleText::
-	text "Hi, do you have a"
-	line "PIKACHU?"
+	text "ねえ　ピカチュウ"
+	line "もってる？"
 	done
 
 _ViridianForestCooltrainerFEndBattleText::
-	text "Oh no,"
-	line "really?"
+	text "うそ！"
+	line "ほんとに？"
 	prompt
 
 _ViridianForestCooltrainerFAfterBattleText::
-	text "I looked forever,"
-	line "but I never found"
-	cont "a PIKACHU here!"
+	text "ずっと　さがしたのに"
+	line "ここで　ピカチュウは"
+	cont "みつからなかったの！"
 
-	para "I did run"
-	line "into an ODDISH"
-	cont "though!"
+	para "ナゾノクサには"
+	line "あったけどね！"
 	done
 
 _ViridianForestYoungster5BattleText::
-	text "I'm gonna be the"
-	line "best. You just"
-	cont "can't beat me!"
+	text "おれは　いちばんに"
+	line "なる　おとこ！"
+	cont "まけるもんか！"
 	done
 
 _ViridianForestYoungster5EndBattleText::
-	text "After"
-	line "all I did..."
+	text "あんなに"
+	line "がんばったのに⋯"
 	prompt
 
 _ViridianForestYoungster5AfterBattleText::
-	text "A METAPOD is cool"
-	line "because its"
-	cont "attack is its"
-	cont "defense!"
+	text "トランセルって"
+	line "かっこいいよな！"
+	cont "かたくなるが　こうげきで"
+	cont "ぼうぎょ　なんだぜ！"
 	done
 
 _ViridianForestYoungster6Text::
-	text "I ran out of #"
-	line "BALLs to catch"
-	cont "#MON with!"
+	text "ポケモンを　つかまえる"
+	line "モンスターボールが"
+	cont "なくなっちゃった！"
 
-	para "You should carry"
-	line "extras!"
+	para "よぶんに"
+	line "もっておくと　いいよ！"
 	done
 
 _ViridianForestTrainerTips1Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "If you want to"
-	line "avoid battles,"
-	cont "stay away from"
-	cont "grassy areas!"
+	para "しょうぶを　さけたいなら"
+	line "くさむらに"
+	cont "ちかづかないこと！"
 	done
 
 _ViridianForestUseAntidoteSignText::
-	text "For poison, use"
-	line "ANTIDOTE! Get it"
-	cont "at #MON MARTs!"
+	text "どくには　どくけし！"
+	line "フレンドリィショップで"
+	cont "かえます！"
 	done
 
 _ViridianForestTrainerTips2Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Contact PROF.OAK"
-	line "via PC to get"
-	cont "your #DEX"
-	cont "evaluated!"
+	para "パソコンで"
+	line "オーキドはかせに　つなぐと"
+	cont "ずかんを"
+	cont "ひょうか　してもらえる！"
 	done
 
 _ViridianForestTrainerTips3Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "No stealing of"
-	line "#MON from"
-	cont "other trainers!"
-	cont "Catch only wild"
-	cont "#MON!"
+	para "ひとの　ポケモンを"
+	line "とっては　いけない！"
+	cont "つかまえるのは"
+	cont "やせいの　ポケモンだけ！"
 	done
 
 _ViridianForestTrainerTips4Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Weaken #MON"
-	line "before attempting"
-	cont "capture!"
+	para "つかまえる　まえに"
+	line "ポケモンを"
+	cont "よわらせよう！"
 
-	para "When healthy,"
-	line "they may escape!"
+	para "げんきだと"
+	line "にげられる　ことも！"
 	done
 
 _ViridianForestLeavingSignText::
-	text "LEAVING"
-	line "VIRIDIAN FOREST"
-	cont "PEWTER CITY AHEAD"
+	text "トキワのもり　でぐち"
+	line "この　さき"
+	cont "ニビシティ"
 	done

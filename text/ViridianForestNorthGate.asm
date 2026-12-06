@@ -1,19 +1,17 @@
 _ViridianForestNorthGateSuperNerdText::
-	text "Many #MON live"
-	line "only in forests "
-	cont "and caves."
+	text "もりや　どうくつにしか"
+	line "すんでいない"
+	cont "ポケモンも　おおい。"
 
-	para "You need to look"
-	line "everywhere to get"
-	cont "different kinds!"
+	para "いろんな　ところを"
+	line "さがさないと"
+	cont "あつまらないよ！"
 	done
 
 _ViridianForestNorthGateGrampsText::
-	text "Have you noticed"
-	line "the bushes on the"
-	cont "roadside?"
+	text "みちばたの　ほそい"
+	line "きに　きづいたかね？"
 
-	para "They can be cut"
-	line "down by a special"
-	cont "#MON move."
+	para "ポケモンの　とくべつな"
+	line "わざで　きりたおせるんじゃ。"
 	done

@@ -1,20 +1,19 @@
 _ViridianPokecenterGentlemanText::
-	text "You can use that"
-	line "PC in the corner"
-	cont "to store"
-	cont "#MON."
+	text "すみの　パソコンで"
+	line "ポケモンを"
+	cont "あずけられますよ。"
 
-	para "The receptionist"
-	line "will tell you"
-	cont "when it's full!"
-	cont "So kind!"
+	para "いっぱいに　なったら"
+	line "うけつけの　ひとが"
+	cont "おしえて　くれます。"
+	cont "しんせつですね！"
 	done
 
 _ViridianPokecenterCooltrainerMText::
-	text "There's a #MON"
-	line "CENTER in every"
-	cont "town ahead."
+	text "この　さきの　まちにも"
+	line "ポケモンセンターが"
+	cont "かならず　あるよ。"
 
-	para "They don't charge"
-	line "any money either!"
+	para "おかねも"
+	line "かからないんだ！"
 	done
