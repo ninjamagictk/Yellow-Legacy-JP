@@ -100,25 +100,25 @@ BadgeTextPointers:
 	dw EarthBadgeText
 
 EarthBadgeText:
-	db "EARTHBADGE@"
+	db "グリーンバッジ@"
 
 VolcanoBadgeText:
-	db "VOLCANOBADGE@"
+	db "クリムゾンバッジ@"
 
 MarshBadgeText:
-	db "MARSHBADGE@"
+	db "ゴールドバッジ@"
 
 SoulBadgeText:
-	db "SOULBADGE@"
+	db "ピンクバッジ@"
 
 RainbowBadgeText:
-	db "RAINBOWBADGE@"
+	db "レインボーバッジ@"
 
 ThunderBadgeText:
-	db "THUNDERBADGE@"
+	db "オレンジバッジ@"
 
 CascadeBadgeText:
-	db "CASCADEBADGE@"
+	db "ブルーバッジ@"
 
 Route23MovePlayerDownScript:
 	ld a, $1

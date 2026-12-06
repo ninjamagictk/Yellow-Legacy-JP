@@ -18,313 +18,317 @@ _AIBattleUseItemText::
 	prompt
 
 _BoxFullDebugText::
-	text "The BOX is full!"
+	text "ボックスが"
+	line "いっぱいです！"
 	done
 
 _BoxWillBeClearedText::
-	text "The BOX will be"
-	line "cleared."
+	text "ボックスを"
+	line "からに　します。"
 	done
 
 _TradeWentToText::
 	text_ram wStringBuffer
-	text " went"
-	line "to @"
+	text "は"
+	line "@"
 	text_ram wLinkEnemyTrainerName
-	text "."
+	text "の　もとへ。"
 	done
 
 _TradeForText::
-	text "For <PLAYER>'s"
+	text "<PLAYER>の"
 	line "@"
 	text_ram wStringBuffer
-	text ","
+	text "と　ひきかえに"
 	done
 
 _TradeSendsText::
 	text_ram wLinkEnemyTrainerName
-	text " sends"
+	text "から"
 	line "@"
 	text_ram wcd6d
-	text "."
+	text "が　おくられる。"
 	done
 
 _TradeWavesFarewellText::
 	text_ram wLinkEnemyTrainerName
-	text " waves"
-	line "farewell as"
+	text "が"
+	line "てを　ふって　みおくる"
 	done
 
 _TradeTransferredText::
 	text_ram wcd6d
-	text " is"
-	line "transferred."
+	text "が"
+	line "てんそう　される。"
 	done
 
 _TradeTakeCareText::
-	text "Take good care of"
-	line "@"
+	text "@"
 	text_ram wcd6d
-	text "."
+	text "を"
+	line "だいじに　してね。"
 	done
 
 _TradeWillTradeText::
 	text_ram wLinkEnemyTrainerName
-	text " will"
-	line "trade @"
+	text "は"
+	line "@"
 	text_ram wcd6d
-	text_start
+	text "を"
 	done
 
 _TradeforText::
-	text "for <PLAYER>'s"
-	line "@"
+	text "<PLAYER>の　@"
 	text_ram wStringBuffer
-	text "."
+	text "と"
+	line "こうかん　します。"
 	done
 
 _PlaySlotMachineText::
-	text "A slot machine!"
-	line "Want to play?"
+	text "スロットマシンだ！"
+	line "あそんで　みる？"
 	done
 
 _OutOfCoinsSlotMachineText::
-	text "Darn!"
-	line "Ran out of coins!"
+	text "ああ！"
+	line "コインが　なくなった！"
 	done
 
 _BetHowManySlotMachineText::
-	text "Bet how many"
-	line "coins?"
+	text "コインを　なんまい"
+	line "かける？"
 	done
 
 _StartSlotMachineText::
-	text "Start!"
+	text "スタート！"
 	done
 
 _NotEnoughCoinsSlotMachineText::
-	text "Not enough"
-	line "coins!"
+	text "コインが"
+	line "たりない！"
 	prompt
 
 _OneMoreGoSlotMachineText::
-	text "One more "
-	line "go?"
+	text "もう　いっかい"
+	line "やる？"
 	done
 
 _LinedUpText::
-	text " lined up!"
-	line "Scored @"
+	text "が　そろった！"
+	line "コイン　@"
 	text_ram wStringBuffer
-	text " coins!"
+	text "まい　ゲット！"
 	done
 
 _NotThisTimeText::
-	text "Not this time!"
+	text "ざんねん！"
 	prompt
 
 _YeahText::
-	text "Yeah!@"
+	text "やった！@"
 	text_end
 
 _DexSeenOwnedText::
-	text "#DEX   Seen:@"
+	text "みつけた　かず　　@"
 	text_decimal wDexRatingNumMonsSeen, 1, 3
 	text_start
-	line "         Owned:@"
+	line "つかまえた　かず　@"
 	text_decimal wDexRatingNumMonsOwned, 1, 3
 	text_end
 
 _DexRatingText::
-	text "#DEX Rating<COLON>"
+	text "ずかんの　ひょうか⋯"
 	done
 
 _GymStatueText1::
 	text_ram wGymCityName
 	text_start
-	line "#MON GYM"
-	cont "LEADER: @"
+	line "ポケモンジム"
+	cont "リーダー　@"
 	text_ram wGymLeaderName
 	text_start
 
-	para "WINNING TRAINERS:"
-	line "<RIVAL>"
+	para "しょうりした"
+	line "トレーナー"
+	cont "<RIVAL>"
 	done
 
 _GymStatueText2::
 	text_ram wGymCityName
 	text_start
-	line "#MON GYM"
-	cont "LEADER: @"
+	line "ポケモンジム"
+	cont "リーダー　@"
 	text_ram wGymLeaderName
 	text_start
 
-	para "WINNING TRAINERS:"
-	line "<RIVAL>"
+	para "しょうりした"
+	line "トレーナー"
+	cont "<RIVAL>"
 	cont "<PLAYER>"
 	done
 
 _ViridianCityPokecenterGuyText::
-	text "#MON CENTERs"
-	line "heal your tired,"
-	cont "hurt or fainted"
-	cont "#MON!"
+	text "ポケモンセンターは"
+	line "つかれたり　きずついたり"
+	cont "ひんしに　なった"
+	cont "ポケモンを　なおすよ！"
 	done
 
 _PewterCityPokecenterGuyText::
-	text "Yawn!"
+	text "ふわあ⋯"
 
-	para "When JIGGLYPUFF"
-	line "sings, #MON"
-	cont "get drowsy..."
+	para "プリンが　うたうと"
+	line "ポケモンが"
+	cont "ねむく　なって⋯"
 
-	para "...Me too..."
-	line "Snore..."
+	para "⋯わたしも⋯"
+	line "ぐう⋯"
 	done
 
 _CeruleanPokecenterGuyText::
-	text "BILL has lots of"
-	line "#MON!"
+	text "マサキは"
+	line "ポケモンを　たくさん"
+	cont "もってるんだ！"
 
-	para "He collects rare"
-	line "ones too!"
+	para "めずらしい　ポケモンも"
+	line "あつめてるよ！"
 	done
 
 _LavenderPokecenterGuyText::
-	text "CUBONEs wear"
-	line "skulls, right?"
+	text "カラカラって"
+	line "ほねを　かぶってるだろ？"
 
-	para "People will pay a"
-	line "lot for one!"
+	para "あれ　たかく"
+	line "うれるらしいぜ！"
 	done
 
 _MtMoonPokecenterBenchGuyText::
-	text "If you have too"
-	line "many #MON, you"
-	cont "should store them"
-	cont "via PC!"
+	text "ポケモンが"
+	line "ふえすぎたら"
+	cont "パソコンに"
+	cont "あずけると　いいよ！"
 	done
 
 _RockTunnelPokecenterGuyText::
-	text "I heard that"
-	line "GHOSTs haunt"
-	cont "LAVENDER TOWN!"
+	text "シオンタウンには"
+	line "ゆうれいが　でるって"
+	cont "きいたよ！"
 	done
 
 _UnusedBenchGuyText1::
-	text "I wish I could"
-	line "catch #MON."
+	text "ポケモンを"
+	line "つかまえて　みたいなあ。"
 	done
 
 _UnusedBenchGuyText2::
-	text "I'm tired from"
-	line "all the fun..."
+	text "あそびすぎて"
+	line "つかれたよ⋯"
 	done
 
 _UnusedBenchGuyText3::
-	text "SILPH's manager"
-	line "is hiding in the"
-	cont "SAFARI ZONE."
+	text "シルフの　しはいにんが"
+	line "サファリゾーンに"
+	cont "かくれてるらしい。"
 	done
 
 _VermilionPokecenterGuyText::
-	text "It is true that a"
-	line "higher level"
-	cont "#MON will be"
-	cont "more powerful..."
+	text "たしかに　レベルが"
+	line "たかい　ポケモンの"
+	cont "ほうが　つよい⋯"
 
-	para "But, all #MON"
-	line "will have weak"
-	cont "points against"
-	cont "specific types."
+	para "でも　どの　ポケモンにも"
+	line "にがてな　タイプが"
+	cont "あるんだ。"
 
-	para "So, there is no"
-	line "universally"
-	cont "strong #MON."
+	para "だから　どんな　あいてにも"
+	line "つよい　ポケモンなんて"
+	cont "いないのさ。"
 	done
 
 _CeladonCityPokecenterGuyText::
-	text "If I had a BIKE,"
-	line "I would go to"
-	cont "CYCLING ROAD!"
+	text "じてんしゃが　あったら"
+	line "サイクリングロードに"
+	cont "いくのになあ！"
 	done
 
 _FuchsiaCityPokecenterGuyText::
-	text "If you're studying "
-	line "#MON, visit"
-	cont "the SAFARI ZONE."
+	text "ポケモンを　しらべるなら"
+	line "サファリゾーンに"
+	cont "いって　みな。"
 
-	para "It has all sorts"
-	line "of rare #MON."
+	para "めずらしい　ポケモンが"
+	line "いっぱい　いるよ。"
 	done
 
 _CinnabarPokecenterGuyText::
-	text "#MON can still"
-	line "learn techniques"
-	cont "after canceling"
-	cont "evolution."
+	text "しんかを　とめても"
+	line "ポケモンは"
+	cont "わざを　おぼえられる。"
 
-	para "Evolution can wait"
-	line "until new moves"
-	cont "have been learned."
+	para "あたらしい　わざを"
+	line "おぼえるまで"
+	cont "しんかを　まっても"
+	cont "いいんだ。"
 	done
 
 _SaffronCityPokecenterGuyText1::
-	text "It would be great"
-	line "if the ELITE FOUR"
-	cont "came and stomped"
-	cont "TEAM ROCKET!"
+	text "してんのうが　きて"
+	line "ロケットだんを"
+	cont "やっつけて　くれたら"
+	cont "いいのになあ！"
 	done
 
 _SaffronCityPokecenterGuyText2::
-	text "TEAM ROCKET took"
-	line "off! We can go"
-	cont "out safely again!"
-	cont "That's great!"
+	text "ロケットだんが"
+	line "いなくなった！"
+	cont "これで　また　あんしんして"
+	cont "でかけられる！"
 	done
 
 _CeladonCityHotelText::
-	text "My sis brought me"
-	line "on this vacation!"
+	text "ねえちゃんに"
+	line "りょこうに"
+	cont "つれてきて　もらったの！"
 	done
 
 _BookcaseText::
-	text "Crammed full of"
-	line "#MON books!"
+	text "ポケモンの　ほんが"
+	line "ぎっしり　つまってる！"
 	done
 
 _NewBicycleText::
-	text "A shiny new"
-	line "BICYCLE!"
+	text "ピカピカの"
+	line "あたらしい　じてんしゃだ！"
 	done
 
 _PushStartText::
-	text "Push START to"
-	line "open the MENU!"
+	text "スタートボタンで"
+	line "メニューが　ひらく！"
 	done
 
 _SaveOptionText::
-	text "The SAVE option is"
-	line "on the MENU"
-	cont "screen."
+	text "レポートは"
+	line "メニューの　なかに"
+	cont "ある！"
 	done
 
 _StrengthsAndWeaknessesText::
-	text "All #MON types"
-	line "have strong and"
-	cont "weak points"
-	cont "against others."
+	text "ポケモンの　タイプには"
+	line "それぞれ　とくいな"
+	cont "あいてと　にがてな"
+	cont "あいてが　いる。"
 	done
 
 _TimesUpText::
-	text "PA: Ding-dong!"
+	text "アナウンス『ピンポーン！"
 
-	para "Time's up!"
+	para "じかん　ぎれです！』"
 	prompt
 
 _GameOverText::
-	text "PA: Your SAFARI"
-	line "GAME is over!"
+	text "アナウンス『サファリ"
+	line "ゲーム　しゅうりょう"
+	cont "です！』"
 	done
 
 _CinnabarGymQuizDummyIntroText::
@@ -422,448 +426,448 @@ _CinnabarGymQuizIncorrectText::
 	prompt
 
 _MagazinesText::
-	text "#MON magazines!"
+	text "ポケモンの　ざっし！"
 
-	para "#MON notebooks!"
+	para "ポケモンの　ノート！"
 
-	para "#MON graphs!"
+	para "ポケモンの　グラフ！"
 	done
 
 _BillsHouseMonitorText::
-	text "TELEPORTER is"
-	line "displayed on the"
-	cont "PC monitor."
+	text "パソコンの　がめんに"
+	line "てんそうマシンと"
+	cont "でている。"
 	done
 
 _BillsHouseInitiatedText::
-	text "<PLAYER> initiated"
-	line "TELEPORTER's Cell"
-	cont "Separator!@"
+	text "<PLAYER>は"
+	line "てんそうマシンの"
+	cont "ぶんりそうちを"
+	cont "うごかした！@"
 	text_end
 
 _BillsHousePokemonListText1::
-	text "BILL's favorite"
-	line "#MON list!"
+	text "マサキの"
+	line "おきにいり　ポケモン！"
 	prompt
 
 _BillsHousePokemonListText2::
-	text "Which #MON do"
-	line "you want to see?"
+	text "どの　ポケモンを"
+	line "みる？"
 	done
 
 _OakLabEmailText::
-	text "There's an e-mail"
-	line "message here!"
+	text "メールが"
+	line "とどいている！"
 
-	para "..."
+	para "⋯"
 
-	para "Calling all"
-	line "#MON trainers!"
+	para "ポケモントレーナーの"
+	line "みなさんへ！"
 
-	para "The elite trainers"
-	line "of #MON LEAGUE"
-	cont "are ready to take"
-	cont "on all comers!"
+	para "ポケモンリーグの"
+	line "トップトレーナーが"
+	cont "ちょうせんしゃを"
+	cont "まっています！"
 
-	para "Bring your best"
-	line "#MON and see"
-	cont "how you rate as a"
-	cont "trainer!"
+	para "じまんの　ポケモンで"
+	line "トレーナーとしての"
+	cont "うでを"
+	cont "ためして　ください！"
 
-	para "#MON LEAGUE HQ"
-	line "INDIGO PLATEAU"
+	para "ポケモンリーグ"
+	line "セキエイこうげん"
 
-	para "PS: PROF.OAK,"
-	line "please visit us!"
-	cont "..."
+	para "ついしん"
+	line "オーキドはかせ"
+	cont "ぜひ　おこしを！"
+	cont "⋯"
 	done
 
 _GameCornerCoinCaseText::
-	text "A COIN CASE is"
-	line "required!"
+	text "コインケースが"
+	line "ひつようです！"
 	done
 
 _GameCornerNoCoinsText::
-	text "You don't have"
-	line "any coins!"
+	text "コインを"
+	line "もっていない！"
 	done
 
 _GameCornerOutOfOrderText::
-	text "OUT OF ORDER"
-	line "This is broken."
+	text "こしょうちゅう"
+	line "こわれている。"
 	done
 
 _GameCornerOutToLunchText::
-	text "OUT TO LUNCH"
-	line "This is reserved."
+	text "ひるやすみ　ちゅう"
+	line "よやく　されている。"
 	done
 
 _GameCornerSomeonesKeysText::
-	text "Someone's keys!"
-	line "They'll be back."
+	text "だれかの　カギだ！"
+	line "もどって　くるらしい。"
 	done
 
 _JustAMomentText::
-	text "Just a moment."
+	text "ちょっと　まってね。"
 	done
 
 TMNotebookText::
-	text "It's a pamphlet"
-	line "on TMs."
+	text "わざマシンの"
+	line "パンフレットだ。"
 
-	para "..."
+	para "⋯"
 
-	para "There are 50 TMs"
-	line "in all."
+	para "わざマシンは"
+	line "ぜんぶで　50しゅるい。"
 
-	para "There are also 5"
-	line "HMs that can be"
-	cont "used repeatedly."
+	para "ほかに　なんども"
+	line "つかえる　ひでんマシンが"
+	cont "5しゅるい　あります。"
 
-	para "SILPH CO.@"
+	para "シルフカンパニー@"
 	text_end
 
 _TurnPageText::
-	text "Turn the page?"
+	text "ページを　めくる？"
 	done
 
 _ViridianSchoolNotebookText5::
-	text "GIRL: Hey! Don't"
-	line "look at my notes!@"
+	text "おんなのこ『ちょっと！"
+	line "ノート　みないでよ！』@"
 	text_end
 
 _ViridianSchoolNotebookText1::
-	text "Looked at the"
-	line "notebook!"
+	text "ノートを　みた！"
 
-	para "First page..."
+	para "1ページめ⋯"
 
-	para "# BALLs are"
-	line "used to catch"
-	cont "#MON."
+	para "モンスターボールは"
+	line "ポケモンを"
+	cont "つかまえる　どうぐ。"
 
-	para "Up to 6 #MON"
-	line "can be carried."
+	para "ポケモンは"
+	line "6ぴきまで"
+	cont "つれて　あるける。"
 
-	para "People who raise"
-	line "and make #MON"
-	cont "fight are called"
-	cont "#MON trainers."
+	para "ポケモンを　そだてて"
+	line "たたかわせる　ひとを"
+	cont "ポケモントレーナーと"
+	cont "いう。"
 	prompt
 
 _ViridianSchoolNotebookText2::
-	text "Second page..."
+	text "2ページめ⋯"
 
-	para "A healthy #MON"
-	line "may be hard to"
-	cont "catch, so weaken"
-	cont "it first!"
+	para "げんきな　ポケモンは"
+	line "つかまえにくいので"
+	cont "まず　よわらせよう！"
 
-	para "Poison, burns and"
-	line "other damage are"
-	cont "effective!"
+	para "どくや　やけどなども"
+	line "こうかてき！"
 	prompt
 
 _ViridianSchoolNotebookText3::
-	text "Third page..."
+	text "3ページめ⋯"
 
-	para "#MON trainers"
-	line "seek others to"
-	cont "engage in #MON"
-	cont "fights."
+	para "ポケモントレーナーは"
+	line "ポケモンしょうぶの"
+	cont "あいてを　さがす。"
 
-	para "Battles are"
-	line "constantly fought"
-	cont "at #MON GYMs."
+	para "ポケモンジムでは"
+	line "いつも　しょうぶが"
+	cont "おこなわれている。"
 	prompt
 
 _ViridianSchoolNotebookText4::
-	text "Fourth page..."
+	text "4ページめ⋯"
 
-	para "The goal for"
-	line "#MON trainers"
-	cont "is to beat the "
-	cont "top 8 #MON"
-	cont "GYM LEADERs."
+	para "ポケモントレーナーの"
+	line "もくひょうは"
+	cont "8にんの"
+	cont "ジムリーダーに"
+	cont "かつこと。"
 
-	para "Do so to earn the"
-	line "right to face..."
+	para "そうすれば"
+	line "ちょうせんできる⋯"
 
-	para "The ELITE FOUR of"
-	line "#MON LEAGUE!"
+	para "ポケモンリーグの"
+	line "してんのうに！"
 	prompt
 
 _EnemiesOnEverySideText::
-	text "Enemies on every"
-	line "side!"
+	text "しほう　はっぽう"
+	line "てきだらけ！"
 	done
 
 _WhatGoesAroundComesAroundText::
-	text "What goes around"
-	line "comes around!"
+	text "いんがおうほう！"
 	done
 
 _FightingDojoText::
-	text "FIGHTING DOJO"
+	text "かくとう　どうじょう"
 	done
 
 _IndigoPlateauHQText::
-	text "INDIGO PLATEAU"
-	line "#MON LEAGUE HQ"
+	text "セキエイこうげん"
+	line "ポケモンリーグ　ほんぶ"
 	done
 
 _RedBedroomSNESText::
-	text "<PLAYER> is"
-	line "playing the SNES!"
-	cont "...Okay!"
-	cont "It's time to go!"
+	text "<PLAYER>は"
+	line "ゲームで　あそんだ！"
+	cont "⋯よし！"
+	cont "そろそろ　でかけよう！"
 	done
 
 _Route15UpstairsBinocularsText::
-	text "Looked into the"
-	line "binoculars..."
+	text "そうがんきょうを"
+	line "のぞいた⋯"
 
-	para "A large, shining"
-	line "bird is flying"
-	cont "toward the sea."
+	para "おおきく　かがやく"
+	line "とりが　うみの　ほうへ"
+	cont "とんでいく。"
 	done
 
 _AerodactylFossilText::
-	text "AERODACTYL Fossil"
-	line "A primitive and"
-	cont "rare #MON."
+	text "プテラの　かせき"
+	line "げんしてきで"
+	cont "めずらしい　ポケモン。"
 	done
 
 _KabutopsFossilText::
-	text "KABUTOPS Fossil"
-	line "A primitive and"
-	cont "rare #MON."
+	text "カブトプスの　かせき"
+	line "げんしてきで"
+	cont "めずらしい　ポケモン。"
 	done
 
 _FanClubPicture1Text::
-	text "My cute RAPIDASH."
+	text "わたしの　かわいい"
+	line "ギャロップ。"
 	done
 
 _FanClubPicture2Text::
-	text "My beloved FEAROW."
+	text "わたしの　だいすきな"
+	line "オニドリル。"
 	done
 
 _LinkCableHelpText1::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Using a Game Link"
-	line "Cable"
+	para "つうしんケーブルの"
+	line "つかいかた"
 	prompt
 
 _LinkCableHelpText2::
-	text "Which heading do"
-	line "you want to read?"
+	text "どの　こうもくを"
+	line "よむ？"
 	done
 
 _LinkCableInfoText1::
-	text "When you have"
-	line "linked your GAME"
-	cont "BOY with another"
-	cont "GAME BOY, talk to"
-	cont "the attendant on"
-	cont "the right in any"
-	cont "#MON CENTER."
+	text "ゲームボーイどうしを"
+	line "つうしんケーブルで"
+	cont "つないだら"
+	cont "ポケモンセンターの"
+	cont "みぎがわの"
+	cont "うけつけに"
+	cont "はなしかけよう。"
 	prompt
 
 _LinkCableInfoText2::
-	text "COLOSSEUM lets"
-	line "you play against"
-	cont "a friend."
+	text "コロシアムでは"
+	line "ともだちと"
+	cont "たいせん　できる。"
 	prompt
 
 _LinkCableInfoText3::
-	text "TRADE CENTER is"
-	line "used for trading"
-	cont "#MON."
+	text "トレードセンターでは"
+	line "ポケモンを"
+	cont "こうかん　できる。"
 	prompt
 
 _ViridianSchoolBlackboardText1::
-	text "The blackboard"
-	line "describes #MON"
-	cont "STATUS changes"
-	cont "during battles."
+	text "こくばんには"
+	line "せんとうちゅうの"
+	cont "じょうたいいじょうに"
+	cont "ついて　かいてある。"
 	prompt
 
 _ViridianSchoolBlackboardText2::
-	text "Which heading do"
-	line "you want to read?"
+	text "どの　こうもくを"
+	line "よむ？"
 	done
 
 _ViridianBlackboardSleepText::
-	text "A #MON can't"
-	line "attack if it's"
-	cont "asleep!"
+	text "ねむっている"
+	line "ポケモンは"
+	cont "こうげき　できない！"
 
-	para "#MON will stay"
-	line "asleep even after"
-	cont "battles."
+	para "せんとうが　おわっても"
+	line "ねむった　ままだ。"
 
-	para "Use AWAKENING to"
-	line "wake them up!"
+	para "ねむけざましで"
+	line "めを　さまそう！"
 	prompt
 
 _ViridianBlackboardPoisonText::
-	text "When poisoned, a"
-	line "#MON's health"
-	cont "steadily drops."
+	text "どくを　うけると"
+	line "たいりょくが"
+	cont "どんどん　へっていく。"
 
-	para "Poison lingers"
-	line "after battles."
+	para "せんとうが　おわっても"
+	line "どくは　のこる。"
 
-	para "Use an ANTIDOTE"
-	line "to cure poison!"
+	para "どくけしで"
+	line "なおそう！"
 	prompt
 
 _ViridianBlackboardPrlzText::
-	text "Paralysis could"
-	line "make #MON"
-	cont "moves misfire!"
+	text "まひすると"
+	line "わざが"
+	cont "でない　ことがある！"
 
-	para "Paralysis remains"
-	line "after battles."
+	para "せんとうが　おわっても"
+	line "まひは　のこる。"
 
-	para "Use PARLYZ HEAL"
-	line "for treatment!"
+	para "まひなおしで"
+	line "なおそう！"
 	prompt
 
 _ViridianBlackboardBurnText::
-	text "A burn reduces"
-	line "power."
-	
-	para "It also causes"
-	line "ongoing damage."
+	text "やけどすると"
+	line "こうげきりょくが　さがる。"
 
-	para "Burns remain"
-	line "after battles."
+	para "さらに　すこしずつ"
+	line "ダメージを　うける。"
 
-	para "Use BURN HEAL to"
-	line "cure a burn!"
+	para "せんとうが　おわっても"
+	line "やけどは　のこる。"
+
+	para "やけどなおしで"
+	line "なおそう！"
 	prompt
 
 _ViridianBlackboardFrozenText::
-	text "If frozen, a"
-	line "#MON becomes"
-	cont "totally immobile!"
+	text "こおると"
+	line "ポケモンは"
+	cont "まったく　うごけない！"
 
-	para "It stays frozen"
-	line "even after the"
-	cont "battle ends."
+	para "せんとうが　おわっても"
+	line "こおった　ままだ。"
 
-	para "Use ICE HEAL to"
-	line "thaw out #MON!"
+	para "こおりなおしで"
+	line "とかそう！"
 	prompt
 
 _VermilionGymTrashText::
-	text "Nope, there's"
-	line "only trash here."
+	text "ゴミばこには"
+	line "ゴミしか　ない。"
 	done
 
 _VermilionGymTrashSuccessText1::
-	text "Hey! There's a"
-	line "switch under the"
-	cont "trash!"
-	cont "Turn it on!"
+	text "あっ！　ゴミの"
+	line "したに　スイッチが"
+	cont "ある！"
+	cont "おしてみよう！"
 
-	para "The 1st electric"
-	line "lock opened!@"
+	para "1つめの　でんきロックが"
+	line "はずれた！@"
 	text_end
 
 _VermilionGymTrashSuccessText2::
-	text "Hey! There's"
-	line "another switch"
-	cont "under the trash!"
-	cont "Turn it on!"
+	text "あっ！　ゴミの"
+	line "したに　もうひとつ"
+	cont "スイッチが　ある！"
+	cont "おしてみよう！"
 	prompt
 
 _VermilionGymTrashSuccessText3::
-	text "The 2nd electric"
-	line "lock opened!"
+	text "2つめの　でんきロックが"
+	line "はずれた！"
 
-	para "The motorized door"
-	line "opened!@"
+	para "でんどうの　とびらが"
+	line "ひらいた！@"
 	text_end
 
 _VermilionGymTrashFailText::
-	text "Nope! There's"
-	line "only trash here.@"
+	text "ざんねん！"
+	line "ゴミしか　ない。@"
 	text_end
 
 _FoundHiddenItemText::
-	text "<PLAYER> found"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wcd6d
-	text "!@"
+	text "を"
+	cont "みつけた！@"
 	text_end
 
 _HiddenItemBagFullText::
-	text "But, <PLAYER> has"
-	line "no more room for"
-	cont "other items!"
+	text "しかし　<PLAYER>は"
+	line "もう　どうぐを"
+	cont "もてない！"
 	done
 
 _FoundHiddenCoinsText::
-	text "<PLAYER> found"
-	line "@"
+	text "<PLAYER>は"
+	line "コインを　@"
 	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text " coins!@"
+	text "まい"
+	cont "みつけた！@"
 	text_end
 
 _FoundHiddenCoins2Text::
-	text "<PLAYER> found"
-	line "@"
+	text "<PLAYER>は"
+	line "コインを　@"
 	text_bcd hCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text " coins!@"
+	text "まい"
+	cont "みつけた！@"
 	text_end
 
 _DroppedHiddenCoinsText::
 	text_start
-	para "Oops! Dropped"
-	line "some coins!"
+	para "おっと！　コインを"
+	line "すこし　おとした！"
 	done
 
 _IndigoPlateauStatuesText1::
-	text "INDIGO PLATEAU"
+	text "セキエイこうげん"
 	prompt
 
 _IndigoPlateauStatuesText2::
-	text "The ultimate goal"
-	line "of trainers!"
-	cont "#MON LEAGUE HQ"
+	text "トレーナーの"
+	line "さいしゅう　もくひょう！"
+	cont "ポケモンリーグ　ほんぶ"
 	done
 
 _IndigoPlateauStatuesText3::
-	text "The highest"
-	line "#MON authority"
-	cont "#MON LEAGUE HQ"
+	text "ポケモンの"
+	line "さいこう　けんい"
+	cont "ポケモンリーグ　ほんぶ"
 	done
 
 _PokemonBooksText::
-	text "Crammed full of"
-	line "#MON books!"
+	text "ポケモンの　ほんが"
+	line "ぎっしり　つまってる！"
 	done
 
 _DiglettSculptureText::
-	text "It's a sculpture"
-	line "of DIGLETT."
+	text "ディグダの"
+	line "ちょうこくだ。"
 	done
 
 _ElevatorText::
-	text "This is an"
-	line "elevator."
+	text "エレベーターだ。"
 	done
 
 _TownMapText::
-	text "A TOWN MAP.@"
+	text "タウンマップだ。@"
 	text_end
 
 _PokemonStuffText::
-	text "Wow! Tons of"
-	line "#MON stuff!"
+	text "わあ！　ポケモン"
+	line "グッズが　いっぱい！"
 	done
 
 _OutOfSafariBallsText::

@@ -11,10 +11,10 @@ ViridianGym_Script:
 	ret
 
 .CityName:
-	db "VIRIDIAN CITY@"
+	db "トキワシティ@"
 
 .LeaderName:
-	db "GIOVANNI@"
+	db "サカキ@"
 
 ViridianGymResetScripts:
 	xor a
