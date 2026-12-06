@@ -1,117 +1,112 @@
 _VictoryRoad1FCooltrainerFBattleText::
-	text "Oh? Did you"
-	line "need help with"
-	cont "something?"
+	text "あら？"
+	line "なにか　おこまり？"
 	done
 
 _VictoryRoad1FCooltrainerFEndBattleText::
-	text "Ah."
-	line "You've got the"
-	cont "hang of things,"
-	cont "then."
+	text "あら。"
+	line "もう　コツは"
+	cont "つかんでるのね。"
 	prompt
 
 _VictoryRoad1FCooltrainerFAfterBattleText::
-	text "I love helping"
-	line "people learn!"
+	text "ひとに　おしえるのが"
+	line "すきなの！"
 
-	para "Maybe I should've"
-	line "been a TEACHER?"
+	para "せんせいに　なれば"
+	line "よかったかしら？"
 	done
 
 _VictoryRoad1FCooltrainerMBattleText::
-	text "I hope you can"
-	line "entertain me for"
-	cont "a bit."
+	text "すこしは"
+	line "たのしませて"
+	cont "くれよな。"
 	done
 
 _VictoryRoad1FCooltrainerMEndBattleText::
-	text "Hm,"
-	line "this didn't turn"
-	cont "out well."
+	text "うーん"
+	line "うまく　いかなかったか。"
 	prompt
 
 _VictoryRoad1FCooltrainerMAfterBattleText::
-	text "Perhaps I should"
-	line "try a more"
-	cont "physical moveset."
+	text "もっと　ぶつりわざを"
+	line "ふやした　ほうが"
+	cont "いいかもな。"
 	done
 
 _VictoryRoad1FBugCatcherBattleText::
-	text "These aren't your"
-	line "average bug-"
-	cont "types!"
+	text "ただの　むしタイプ"
+	line "だと　おもうなよ！"
 
-	para "Let's duel!"
+	para "しょうぶだ！"
 	done
 
 _VictoryRoad1FBugCatcherEndBattleText::
-	text "MY"
-	line "BUGS!!!"
+	text "ぼくの"
+	line "むしたちが！！"
 	prompt
 
 _VictoryRoad1FBugCatcherAfterBattleText::
-	text "I know they"
-	line "aren't all bugs,"
+	text "ぜんぶ　むしじゃ"
+	line "ないのは　しってるよ。"
 
-	para "I just like"
-	line "the net."
+	para "あみを　もつのが"
+	line "すきなだけ　なんだ。"
 	done
 
 _VictoryRoad1FBeautyBattleText::
-	text "I've always loved"
-	line "RAICHU!"
+	text "わたし　むかしから"
+	line "ライチュウが"
+	cont "だいすきなの！"
 
-	para "Let me show you"
-	line "how great they"
-	cont "are!"
+	para "どんなに　すてきか"
+	line "みせて　あげる！"
 	done
 
 _VictoryRoad1FBeautyEndBattleText::
-	text "Aw, "
-	line "RAICHU and their"
-	cont "friends lost..."
+	text "ああ⋯"
+	line "ライチュウと"
+	cont "なかまたちが⋯"
 	prompt
 
 _VictoryRoad1FBeautyAfterBattleText::
-	text "It doesn't matter,"
-	line "RAICHU is still"
-	cont "the best to me!"
+	text "まけても　いいの。"
+	line "わたしには"
+	cont "ライチュウが　いちばん！"
 	done
 
 _VictoryRoad1FBurglarBattleText::
-	text "LOOT AND PILLAGE!"
+	text "うばえ！　ぬすめ！"
 	done
 
 _VictoryRoad1FBurglarEndBattleText::
-	text "I thought"
-	line "you were soft"
-	cont "and weak..."
+	text "よわっちい"
+	line "やつだと"
+	cont "おもったのに⋯"
 	prompt
 
 _VictoryRoad1FBurglarAfterBattleText::
-	text "Go away, I am"
-	line "looking for my"
-	cont "next victim!"
+	text "あっち　いけ！"
+	line "つぎの　えものを"
+	cont "さがしてるんだ！"
 
-	para "A burglar's life"
-	line "for me,"
-	cont "yo-ho!"
+	para "どろぼう　ぐらしは"
+	line "やめられねえ"
+	cont "ヨーホー！"
 	done
 
 _VictoryRoad1FBlackbeltBattleText::
-	text "Everybody was"
-	line "Kung Fu fighting,"
-	cont "HUH!"
+	text "みんなで"
+	line "カンフー　ファイト"
+	cont "ハッ！"
 	done
 
 _VictoryRoad1FBlackbeltEndBattleText::
-	text "You"
-	line "were fast as"
-	cont "lightning!"
+	text "いなずまの"
+	line "ような　はやさだ！"
 	prompt
 
 _VictoryRoad1FBlackbeltAfterBattleText::
-	text "Oh-ho-ho-ho,"
-	line "HA!"
+	text "ホッホッホッ"
+	line "ハッ！"
 	done

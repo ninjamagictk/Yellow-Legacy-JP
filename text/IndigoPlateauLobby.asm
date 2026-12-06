@@ -1,25 +1,27 @@
 _IndigoPlateauLobbyGymGuideText::
-	text "Yo! Champ in"
-	line "making!"
+	text "よっ！　みらいの"
+	line "チャンピオン！"
 
-	para "At #MON LEAGUE,"
-	line "you have to face"
-	cont "the ELITE FOUR in"
-	cont "succession."
+	para "ポケモンリーグでは"
+	line "してんのうと"
+	cont "つづけて"
+	cont "たたかうんだ。"
 
-	para "If you lose, you"
-	line "have to start all"
-	cont "over again! This"
-	cont "is it! Go for it!"
+	para "まけたら"
+	line "さいしょから"
+	cont "やりなおしだ！"
+	cont "いよいよだな！"
+	cont "がんばれよ！"
 	done
 
 _IndigoPlateauLobbyCooltrainerFText::
-	text "From here on, you"
-	line "face the ELITE"
-	cont "FOUR one by one!"
+	text "ここから　さきは"
+	line "してんのうと"
+	cont "ひとりずつ"
+	cont "たたかうのよ！"
 
-	para "If you win, a"
-	line "door opens to the"
-	cont "next trainer!"
-	cont "Good luck!"
+	para "かてば　つぎの"
+	line "トレーナーへの"
+	cont "とびらが　ひらくわ！"
+	cont "がんばってね！"
 	done

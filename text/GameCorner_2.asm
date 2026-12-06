@@ -1,4 +1,5 @@
 _GameCornerOopsForgotCoinCaseText::
-	text "Oops! Forgot the"
-	line "COIN CASE!"
+	text "おっと！"
+	line "コインケースを"
+	cont "わすれてた！"
 	done

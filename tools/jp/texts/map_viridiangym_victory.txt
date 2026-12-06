@@ -1,0 +1,648 @@
+# トキワジム・チャンピオンロード・23ばんどうろ・セキエイこうげん
+@@ text/ViridianGym.asm
+_ViridianGymGiovanniPreBattleText::
+	text "フハハハ！"
+	line "ここは　わたしの"
+	cont "かくれがだ！"
+
+	para "ここで　ロケットだんを"
+	line "たてなおす"
+	cont "つもりだったが⋯"
+
+	para "また　きみに"
+	line "みつかって　しまったな！"
+	cont "よかろう！　こんどは"
+	cont "てかげん　しないぞ！"
+
+	para "もういちど"
+	line "さいきょうの"
+	cont "トレーナー"
+	cont "サカキが　あいてだ！"
+	done
+
+_ViridianGymGiovanniReceivedEarthBadgeText::
+	text "はっ！"
+	line "じつに　はげしい"
+	cont "たたかい　だった！"
+	cont "きみの　かちだ！"
+	cont "その　あかしに"
+	cont "グリーンバッジを"
+	cont "わたそう！@"
+	text_end
+
+_ViridianGymGiovanniPostBattleAdviceText::
+	text "まけた　いじょう"
+	line "ぶかに　あわせる"
+	cont "かおが　ない！"
+	cont "ロケットだんは"
+	cont "きょうで　かいさんだ！"
+
+	para "わたしは　これから"
+	line "ポケモンの　けんきゅうに"
+	cont "じんせいを　ささげよう！"
+
+	para "いつか　また"
+	line "あおう！"
+	cont "さらばだ！@"
+	text_end
+
+_ViridianGymGiovanniEarthBadgeInfoText::
+	text "グリーンバッジが"
+	line "あれば　どんな"
+	cont "レベルの　ポケモンも"
+	cont "いうことを　きく！"
+
+	para "きみが　ポケモン"
+	line "トレーナーとして"
+	cont "いちにんまえに　なった"
+	cont "あかしだ！"
+
+	para "それが　あれば"
+	line "ポケモンリーグに"
+	cont "はいれる！"
+
+	para "ポケモンリーグへの"
+	line "ちょうせんに"
+	cont "これを　おくろう！"
+	done
+
+_ViridianGymGiovanniReceivedTM27Text::
+	text "<PLAYER>は"
+	line "わざマシン27"
+	cont "じわれを　もらった！@"
+	text_end
+
+_ViridianGymGiovanniTM27ExplanationText::
+	text_start
+
+	para "わざマシン27は"
+	line "じわれ！"
+	cont "あたれば　いちげきで"
+	cont "ポケモンを　たおす！"
+
+	para "わたしが　ここの"
+	line "ジムを　まかされて"
+	cont "いた　ころに"
+	cont "つくった　ものだ⋯"
+	done
+
+_ViridianGymGiovanniTM27NoRoomText::
+	text "これを　しまう"
+	line "ばしょが　ないようだな！"
+	done
+
+_ViridianGymCooltrainerM1BattleText::
+	text "へっ！"
+	line "そろそろ"
+	cont "ばてて　きたころだろ！"
+	done
+
+_ViridianGymCooltrainerM1EndBattleText::
+	text "ガス"
+	line "けつだ！"
+	prompt
+
+_ViridianGymCooltrainerM1AfterBattleText::
+	text "うちの　リーダーに"
+	line "ついて　いくには"
+	cont "パワーが　ひつようだ！"
+	done
+
+_ViridianGymHiker1BattleText::
+	text "うおおおっ！"
+	line "いかりが"
+	cont "こみあげて　きたぞ！"
+	done
+
+_ViridianGymHiker1EndBattleText::
+	text "ぐおっ！"
+	prompt
+
+_ViridianGymHiker1AfterBattleText::
+	text "おれは　まだまだ"
+	line "みじゅくだ！"
+	done
+
+_ViridianGymRocker1BattleText::
+	text "おれと　ポケモンで"
+	line "すてきな　おんがくを"
+	cont "かなでるぜ！"
+	done
+
+_ViridianGymRocker1EndBattleText::
+	text "かんぺきな"
+	line "ハーモニーだ！"
+	prompt
+
+_ViridianGymRocker1AfterBattleText::
+	text "うちの　リーダーの"
+	line "しょうたいを"
+	cont "しってるか？"
+	done
+
+_ViridianGymHiker2BattleText::
+	text "からてこそ"
+	line "さいきょうの"
+	cont "ぶじゅつだ！"
+	done
+
+_ViridianGymHiker2EndBattleText::
+	text "あちょー！"
+	prompt
+
+_ViridianGymHiker2AfterBattleText::
+	text "ポケモンが　おれ"
+	line "ぐらい　からてが"
+	cont "うまければ⋯"
+	done
+
+_ViridianGymCooltrainerM2BattleText::
+	text "ほんものの　てんさいは"
+	line "かっこよく　かつ！"
+	done
+
+_ViridianGymCooltrainerM2EndBattleText::
+	text "てが"
+	line "すべった！"
+	prompt
+
+_ViridianGymCooltrainerM2AfterBattleText::
+	text "リーダーに"
+	line "しかられる！"
+	done
+
+_ViridianGymHiker3BattleText::
+	text "おれは　からておう！"
+	line "おまえの　うんめいは"
+	cont "おれが　にぎっている！"
+	done
+
+_ViridianGymHiker3EndBattleText::
+	text "あいやー！"
+	prompt
+
+_ViridianGymHiker3AfterBattleText::
+	text "ポケモンリーグ？"
+	line "おまえが？"
+	cont "ちょうしに　のるな！"
+	done
+
+_ViridianGymRocker2BattleText::
+	text "おれの　ムチの"
+	line "おとで　ポケモンが"
+	cont "ちぢみあがるぜ！"
+	done
+
+_ViridianGymRocker2EndBattleText::
+	text "いてっ！"
+	line "ムチが　はねかえった！"
+	prompt
+
+_ViridianGymRocker2AfterBattleText::
+	text "まて！"
+	line "ちょっと　ゆだん"
+	cont "しただけだ！"
+	done
+
+_ViridianGymCooltrainerM3BattleText::
+	text "トキワジムは"
+	line "ながい　あいだ"
+	cont "しまっていたが"
+	cont "リーダーが"
+	cont "もどって　きたんだ！"
+	done
+
+_ViridianGymCooltrainerM3EndBattleText::
+	text "まけた"
+	line "のか？"
+	prompt
+
+_ViridianGymCooltrainerM3AfterBattleText::
+	text "ジムリーダーに"
+	line "かたなければ"
+	cont "ポケモンリーグには"
+	cont "いけないぞ！"
+	done
+
+_ViridianGymGuidePreBattleText::
+	text "よっ！　みらいの"
+	line "チャンピオン！"
+
+	para "トキワジムの"
+	line "リーダーの　しょうたいは"
+	cont "おれも　しらないんだ！"
+
+	para "ここが　いちばん"
+	line "てごわい　ジムに"
+	cont "なるだろう！"
+
+	para "うわさじゃ"
+	line "ここの　リーダーは"
+	cont "かなりの"
+	cont "おかねもち　らしい。"
+
+	para "それが　ほんとなら"
+	line "わざマシンの　わざを"
+	cont "たくさん　つかって"
+	cont "くるはずだ！"
+	done
+
+_ViridianGymGuidePostBattleText::
+	text "おどろいた！"
+	line "サカキが　ここの"
+	cont "ジムリーダー"
+	cont "だったのか？"
+	done
+
+@@ text/GameCorner_2.asm
+_GameCornerOopsForgotCoinCaseText::
+	text "おっと！"
+	line "コインケースを"
+	cont "わすれてた！"
+	done
+
+@@ text/VictoryRoad1F.asm
+_VictoryRoad1FCooltrainerFBattleText::
+	text "あら？"
+	line "なにか　おこまり？"
+	done
+
+_VictoryRoad1FCooltrainerFEndBattleText::
+	text "あら。"
+	line "もう　コツは"
+	cont "つかんでるのね。"
+	prompt
+
+_VictoryRoad1FCooltrainerFAfterBattleText::
+	text "ひとに　おしえるのが"
+	line "すきなの！"
+
+	para "せんせいに　なれば"
+	line "よかったかしら？"
+	done
+
+_VictoryRoad1FCooltrainerMBattleText::
+	text "すこしは"
+	line "たのしませて"
+	cont "くれよな。"
+	done
+
+_VictoryRoad1FCooltrainerMEndBattleText::
+	text "うーん"
+	line "うまく　いかなかったか。"
+	prompt
+
+_VictoryRoad1FCooltrainerMAfterBattleText::
+	text "もっと　ぶつりわざを"
+	line "ふやした　ほうが"
+	cont "いいかもな。"
+	done
+
+_VictoryRoad1FBugCatcherBattleText::
+	text "ただの　むしタイプ"
+	line "だと　おもうなよ！"
+
+	para "しょうぶだ！"
+	done
+
+_VictoryRoad1FBugCatcherEndBattleText::
+	text "ぼくの"
+	line "むしたちが！！"
+	prompt
+
+_VictoryRoad1FBugCatcherAfterBattleText::
+	text "ぜんぶ　むしじゃ"
+	line "ないのは　しってるよ。"
+
+	para "あみを　もつのが"
+	line "すきなだけ　なんだ。"
+	done
+
+_VictoryRoad1FBeautyBattleText::
+	text "わたし　むかしから"
+	line "ライチュウが"
+	cont "だいすきなの！"
+
+	para "どんなに　すてきか"
+	line "みせて　あげる！"
+	done
+
+_VictoryRoad1FBeautyEndBattleText::
+	text "ああ⋯"
+	line "ライチュウと"
+	cont "なかまたちが⋯"
+	prompt
+
+_VictoryRoad1FBeautyAfterBattleText::
+	text "まけても　いいの。"
+	line "わたしには"
+	cont "ライチュウが　いちばん！"
+	done
+
+_VictoryRoad1FBurglarBattleText::
+	text "うばえ！　ぬすめ！"
+	done
+
+_VictoryRoad1FBurglarEndBattleText::
+	text "よわっちい"
+	line "やつだと"
+	cont "おもったのに⋯"
+	prompt
+
+_VictoryRoad1FBurglarAfterBattleText::
+	text "あっち　いけ！"
+	line "つぎの　えものを"
+	cont "さがしてるんだ！"
+
+	para "どろぼう　ぐらしは"
+	line "やめられねえ"
+	cont "ヨーホー！"
+	done
+
+_VictoryRoad1FBlackbeltBattleText::
+	text "みんなで"
+	line "カンフー　ファイト"
+	cont "ハッ！"
+	done
+
+_VictoryRoad1FBlackbeltEndBattleText::
+	text "いなずまの"
+	line "ような　はやさだ！"
+	prompt
+
+_VictoryRoad1FBlackbeltAfterBattleText::
+	text "ホッホッホッ"
+	line "ハッ！"
+	done
+
+@@ text/VictoryRoad2F.asm
+_VictoryRoad2FMoltresBattleText::
+	text "ギャオー！@"
+	text_end
+
+_VictoryRoad2FHikerBattleText::
+	text "あれ　おれ"
+	line "ここに　いちゃ"
+	cont "いけない　きがする。"
+
+	para "みちを"
+	line "おしえて　くれないか？"
+	done
+
+_VictoryRoad2FHikerEndBattleText::
+	text "こてんぱんに"
+	line "やられた！"
+	prompt
+
+_VictoryRoad2FHikerAfterBattleText::
+	text "シロガネやまを"
+	line "おりて　いたら"
+	cont "ここに　でちまった。"
+
+	para "フスベシティは"
+	line "どっちか"
+	cont "わかるかい？"
+	done
+
+_VictoryRoad2FJuggler1BattleText::
+	text "ふん。　カントーの"
+	line "トレーナーが"
+	cont "つよいか　みてやる。"
+	done
+
+_VictoryRoad2FJuggler1EndBattleText::
+	text "わるくない！"
+	line "なかなか　やるな。"
+	prompt
+
+_VictoryRoad2FJuggler1AfterBattleText::
+	text "おれは　カントーの"
+	line "となりの　ちほうから"
+	cont "きたんだ。"
+
+	para "この　さきへ　いくには"
+	line "もっと　てふだを"
+	cont "ふやさないと"
+	cont "だめだと　わかったよ。"
+	done
+
+_VictoryRoad2FTamerBattleText::
+	text "さあ　こい！"
+	line "ムチで　うちのめすぞ！"
+	done
+
+_VictoryRoad2FTamerEndBattleText::
+	text "うちのめされた"
+	line "のは　おれだった！"
+	prompt
+
+_VictoryRoad2FTamerAfterBattleText::
+	text "きみは"
+	line "チャンピオンロードを"
+	cont "あるく　しかくが"
+	cont "あるな！"
+	done
+
+_VictoryRoad2FPokemaniacBattleText::
+	text "ここを"
+	line "ぬけられたら"
+	cont "してんのうに"
+	cont "あえるんだ！"
+	done
+
+_VictoryRoad2FPokemaniacEndBattleText::
+	text "うそだ！"
+	line "しんじられない！"
+	prompt
+
+_VictoryRoad2FPokemaniacAfterBattleText::
+	text "すすめなく　なったら"
+	line "いわを　うごかして"
+	cont "みると　いいよ！"
+	done
+
+_VictoryRoad2FJuggler2BattleText::
+	text "ひでんわざを"
+	line "たくさん　おぼえる"
+	cont "ポケモンが　ほしい！"
+	done
+
+_VictoryRoad2FJuggler2EndBattleText::
+	text "ピカチュウじゃ"
+	line "なくて！"
+	cont "もっと　かわいいの！"
+	prompt
+
+_VictoryRoad2FJuggler2AfterBattleText::
+	text "ちゃいろくて"
+	line "まるまる　ふとった"
+	cont "まえばの　おおきな"
+	cont "ネズミの　ポケモンとか？"
+	done
+
+@@ text/VictoryRoad3F.asm
+_VictoryRoad3FCooltrainerM1BattleText::
+	text "この　へんで"
+	line "アナグマの　ポケモンを"
+	cont "みなかったか？"
+	done
+
+_VictoryRoad3FCooltrainerM1EndBattleText::
+	text "もしかして"
+	line "ネズミ　だったかな？"
+	prompt
+
+_VictoryRoad3FCooltrainerM1AfterBattleText::
+	text "ぜったい"
+	line "この　へんに"
+	cont "いたんだけど⋯"
+
+	para "ばしょを"
+	line "まちがえたかな⋯"
+	done
+
+_VictoryRoad3FCooltrainerF1BattleText::
+	text "ポケモンが"
+	line "みんな　つよい"
+	cont "わけじゃ　ない。"
+
+	para "でも　すきな　こを"
+	line "つかうのが"
+	cont "いちばん　かっこいいの！"
+	done
+
+_VictoryRoad3FCooltrainerF1EndBattleText::
+	text "まけたって　ことは"
+	line "まだ　まなぶ　ことが"
+	cont "あるって　ことよ！"
+	prompt
+
+_VictoryRoad3FCooltrainerF1AfterBattleText::
+	text "わたし　カイリューより"
+	line "ハクリューが　すき！"
+	cont "とっても　かわいいの！"
+	done
+
+_VictoryRoad3FCooltrainerM2BattleText::
+	text "とおくまで　きたね。"
+	line "きみも　ポケモンも"
+	cont "たびを　たのしめたかな。"
+	done
+
+_VictoryRoad3FCooltrainerM2EndBattleText::
+	text "たびの　なかで"
+	line "たくさん"
+	cont "まなんだ　ようだね。"
+
+	para "いい　しょうぶだった！"
+	prompt
+
+_VictoryRoad3FCooltrainerM2AfterBattleText::
+	text "チームに"
+	line "おきにいりは　いる？"
+
+	para "ぼくは　ニドキング。"
+	line "さいしょから"
+	cont "ずっと　いっしょなんだ！"
+
+	para "それに　すごく"
+	line "かっこいいんだ！"
+	done
+
+_VictoryRoad3FCooltrainerF2BattleText::
+	text "くだらない"
+	line "しつもんは　なしよ。"
+
+	para "あなたの　チームを"
+	line "みせて！"
+	done
+
+_VictoryRoad3FCooltrainerF2EndBattleText::
+	text "あら"
+	line "そう？"
+	prompt
+
+_VictoryRoad3FCooltrainerF2AfterBattleText::
+	text "どの　ポケモンが"
+	line "つよいかなんて"
+	cont "どうでも　いいの。"
+
+	para "すきな　こを"
+	line "つかいたい　だけ！"
+	done
+
+@@ text/Route23.asm
+_Route23YouDontHaveTheBadgeYetText::
+	text "ここは"
+	line "@"
+	text_ram wcd6d
+	text "を"
+	cont "もっていないと"
+	cont "とおれない！"
+
+	para "きみは　まだ"
+	line "@"
+	text_ram wcd6d
+	text "を"
+	cont "もっていないね！"
+
+	para "それが　なければ"
+	line "ポケモンリーグには"
+	cont "いけないよ！@"
+	text_end
+
+_Route23OhThatIsTheBadgeText::
+	text "ここは"
+	line "@"
+	text_ram wcd6d
+	text "を"
+	cont "もっていないと"
+	cont "とおれない！"
+
+	para "おお！　それは"
+	line "@"
+	text_ram wcd6d
+	text "！@"
+	text_end
+
+_Route23GoRightAheadText::
+	text_start
+
+	para "よし！"
+	line "さあ　とおりたまえ！"
+	done
+
+_Route23VictoryRoadGateSignText::
+	text "チャンピオンロード"
+	line "ゲート"
+	cont "ポケモンリーグ　ほうめん"
+	done
+
+@@ text/IndigoPlateauLobby.asm
+_IndigoPlateauLobbyGymGuideText::
+	text "よっ！　みらいの"
+	line "チャンピオン！"
+
+	para "ポケモンリーグでは"
+	line "してんのうと"
+	cont "つづけて"
+	cont "たたかうんだ。"
+
+	para "まけたら"
+	line "さいしょから"
+	cont "やりなおしだ！"
+	cont "いよいよだな！"
+	cont "がんばれよ！"
+	done
+
+_IndigoPlateauLobbyCooltrainerFText::
+	text "ここから　さきは"
+	line "してんのうと"
+	cont "ひとりずつ"
+	cont "たたかうのよ！"
+
+	para "かてば　つぎの"
+	line "トレーナーへの"
+	cont "とびらが　ひらくわ！"
+	cont "がんばってね！"
+	done

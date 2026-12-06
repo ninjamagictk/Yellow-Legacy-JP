@@ -1,41 +1,45 @@
 _Route23YouDontHaveTheBadgeYetText::
-	text "You can pass here"
-	line "only if you have"
-	cont "the @"
-	text_ram wcd6d
-	text "!"
-
-	para "You don't have the"
+	text "ここは"
 	line "@"
 	text_ram wcd6d
-	text " yet!"
+	text "を"
+	cont "もっていないと"
+	cont "とおれない！"
 
-	para "You have to have"
-	line "it to get to"
-	cont "#MON LEAGUE!@"
+	para "きみは　まだ"
+	line "@"
+	text_ram wcd6d
+	text "を"
+	cont "もっていないね！"
+
+	para "それが　なければ"
+	line "ポケモンリーグには"
+	cont "いけないよ！@"
 	text_end
 
 _Route23OhThatIsTheBadgeText::
-	text "You can pass here"
-	line "only if you have"
-	cont "the @"
-	text_ram wcd6d
-	text "!"
-
-	para "Oh! That is the"
+	text "ここは"
 	line "@"
 	text_ram wcd6d
-	text "!@"
+	text "を"
+	cont "もっていないと"
+	cont "とおれない！"
+
+	para "おお！　それは"
+	line "@"
+	text_ram wcd6d
+	text "！@"
 	text_end
 
 _Route23GoRightAheadText::
 	text_start
 
-	para "OK then! Please,"
-	line "go right ahead!"
+	para "よし！"
+	line "さあ　とおりたまえ！"
 	done
 
 _Route23VictoryRoadGateSignText::
-	text "VICTORY ROAD GATE"
-	line "- #MON LEAGUE"
+	text "チャンピオンロード"
+	line "ゲート"
+	cont "ポケモンリーグ　ほうめん"
 	done
