@@ -1,22 +1,23 @@
 _CeladonChiefHouseChiefText::
-	text "Hehehe! The slots"
-	line "just reel in the"
-	cont "dough, big time!"
+	text "へっへっへ！"
+	line "スロットは"
+	cont "がっぽり　もうかるぜ！"
 	done
 
 _CeladonChiefHouseRocketText::
-	text "CHIEF!"
+	text "ボス！"
 
-	para "We just shipped"
-	line "2000 #MON as"
-	cont "slot prizes!"
+	para "スロットの　けいひんに"
+	line "ポケモンを　2000ぴき"
+	cont "しゅっか　しました！"
 	done
 
 _CeladonChiefHouseSailorText::
-	text "Don't touch the"
-	line "poster at the"
-	cont "GAME CORNER!"
+	text "ゲームコーナーの"
+	line "ポスターに"
+	cont "さわるなよ！"
 
-	para "There's no secret"
-	line "switch behind it!"
+	para "うらに　ひみつの"
+	line "スイッチなんか"
+	cont "ないからな！"
 	done

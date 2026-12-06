@@ -1,68 +1,68 @@
 _CeladonMansion1FMeowthText::
-	text "MEOWTH: Meow!@"
+	text "ニャース『ニャー！』@"
 	text_end
 
 _CeladonMansion1FClefairyText::
-	text "CLEFAIRY: Pi"
-	line "pippippi!@"
+	text "ピッピ『ピッ"
+	line "ピッピッピ！』@"
 	text_end
 
 _CeladonMansion1FNidoranFText::
-	text "NIDORAN: Kya"
-	line "kyaoo!@"
+	text "ニドラン『キャッ"
+	line "キャオー！』@"
 	text_end
 
 _CeladonMansion1FManagersSuiteSignText::
-	text "CELADON MANSION"
-	line "Manager's Suite"
+	text "タマムシマンション"
+	line "かんりにんしつ"
 	done
 
 _CeladonMansion1Text2::
-	text "My dear #MON"
-	line "keep me company."
+	text "かわいい　ポケモンたちが"
+	line "いっしょに　いてくれるの。"
 
-	para "MEOWTH even brings"
-	line "money home!"
+	para "ニャースは　おかねを"
+	line "ひろって　くるのよ！"
 	done
 
 _CeladonMansion1Text6::
-	text "Oh, you have an"
-	line "adorable PIKACHU"
-	cont "with you.@"
+	text "あら　かわいい"
+	line "ピカチュウを"
+	cont "つれてるのね。@"
 	text_end
 
 _CeladonMansion1Text7::
-	text "It seems like it"
-	line "hasn't been tamed"
-	cont "at all."
+	text "でも　ぜんぜん"
+	line "なついて　いない"
+	cont "みたい。"
 	done
 
 _CeladonMansion1Text8::
-	text "Why don't you"
-	line "take more care"
-	cont "with PIKACHU?"
+	text "もっと　ピカチュウを"
+	line "かわいがって"
+	cont "あげたら？"
 	done
 
 _CeladonMansion1Text9::
-	text "You must be happy"
-	line "to have a #MON"
-	cont "that cute."
+	text "あんなに　かわいい"
+	line "ポケモンが　いて"
+	cont "しあわせね。"
 	done
 
 _CeladonMansion1Text10::
-	text "Your PIKACHU seems"
-	line "tamed."
+	text "ピカチュウは"
+	line "なついてる　みたいね。"
 	done
 
 _CeladonMansion1Text11::
-	text "Your PIKACHU looks"
-	line "happy with you."
+	text "ピカチュウは"
+	line "あなたと　いられて"
+	cont "うれしそう。"
 	done
 
 _CeladonMansion1Text12::
-	text "You look like a"
-	line "fantastic duo."
+	text "すてきな"
+	line "コンビね。"
 
-	para "You're making me"
-	line "jealous!"
+	para "うらやましいわ！"
 	done

@@ -1,21 +1,21 @@
 _CeladonHotelGrannyText::
-	text "#MON? No, this"
-	line "is a hotel for"
-	cont "people."
+	text "ポケモン？"
+	line "いいえ　ここは"
+	cont "ひとの　ための"
+	cont "ホテルですよ。"
 
-	para "We're full up."
+	para "いまは　まんしつです。"
 	done
 
 _CeladonHotelBeautyText::
-	text "I'm on vacation"
-	line "with my brother"
-	cont "and boy friend."
+	text "おとうとと　かれしと"
+	line "りょこう　ちゅうなの。"
 
-	para "CELADON is such a"
-	line "pretty city!"
+	para "タマムシって"
+	line "きれいな　まちね！"
 	done
 
 _CeladonHotelSuperNerdText::
-	text "Why did she bring"
-	line "her brother?"
+	text "なんで　おとうとを"
+	line "つれてきたんだろう？"
 	done

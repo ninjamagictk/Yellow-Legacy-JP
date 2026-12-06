@@ -1,60 +1,60 @@
 _CeladonDinerCookText::
-	text "Hi!"
+	text "やあ！"
 
-	para "We're taking a"
-	line "break now."
+	para "いまは"
+	line "きゅうけい　ちゅうだよ。"
 	done
 
 _CeladonDinerMiddleAgedWomanText::
-	text "My #MON are"
-	line "weak, so I often"
-	cont "have to go to the"
-	cont "POWER ZONE."
+	text "わたしの　ポケモンは"
+	line "よわいから"
+	cont "よく　パワーゾーンに"
+	cont "かよってるの。"
 	done
 
 _CeladonDinerMiddleAgedManText::
-	text "Psst! There's a"
-	line "basement under"
-	cont "the GAME CORNER."
+	text "ないしょだけど"
+	line "ゲームコーナーの"
+	cont "したには"
+	cont "ちかしつが　あるんだ。"
 	done
 
 _CeladonDinerFisherText::
-	text "Munch..."
+	text "もぐもぐ⋯"
 
-	para "The man at that"
-	line "table lost it all"
-	cont "at the slots."
+	para "あそこの　テーブルの"
+	line "ひとは　スロットで"
+	cont "ぜんぶ　すったんだ。"
 	done
 
 _CeladonDinerGymGuideImFlatOutBustedText::
-	text "Go ahead! Laugh!"
+	text "さあ　わらえよ！"
 
-	para "I'm flat out"
-	line "busted!"
+	para "すっからかんだ！"
 
-	para "No more slots for"
-	line "me! I'm going"
-	cont "straight!"
+	para "もう　スロットは"
+	line "やめだ！"
+	cont "まじめに　いきるぞ！"
 
-	para "Here! I won't be"
-	line "needing this any-"
-	cont "more!"
+	para "ほら！　これは"
+	line "もう　いらない！"
 	prompt
 
 _CeladonDinerGymGuideReceivedCoinCaseText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER>は"
+	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _CeladonDinerGymGuideCoinCaseNoRoomText::
-	text "Make room for"
-	line "this!"
+	text "にもつを"
+	line "かたづけて　おいで！"
 	done
 
 _CeladonDinerGymGuideWinItBackText::
-	text "I always thought"
-	line "I was going to"
-	cont "win it back..."
+	text "いつかは"
+	line "とりかえせると"
+	cont "おもってたのに⋯"
 	done

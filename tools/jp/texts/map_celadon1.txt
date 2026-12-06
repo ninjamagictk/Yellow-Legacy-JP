@@ -1,0 +1,373 @@
+# タマムシシティ
+@@ text/CeladonCity.asm
+_CeladonCityLittleGirlText::
+	text "この　ドガースは"
+	line "ともだちに"
+	cont "もらったの！"
+
+	para "やさしく　したから"
+	line "いまでは　なかよしよ！"
+	done
+
+_CeladonCityGramps1Text::
+	text "へっへっへ！"
+	line "この　ジムは　いいぞ！"
+	cont "おんなのこ　ばかりじゃ！"
+	done
+
+_CeladonCityGirlText::
+	text "ゲームコーナーは"
+	line "まちの　イメージを"
+	cont "わるく　してるわ！"
+	done
+
+_CeladonCityGramps2Text::
+	text "とほほ！　スロットで"
+	line "ぜんぶ　すっちまった！"
+
+	para "コインを　けいひんに"
+	line "かえて　おけば"
+	cont "よかった！"
+	done
+
+_CeladonCityGramps3Text::
+	text "やあ　こんにちは！"
+
+	para "よく　みかけるけど"
+	line "はなす　きかいが"
+	cont "なかったね！"
+
+	para "よって　くれた"
+	line "おれいに　これを"
+	cont "あげよう！"
+	prompt
+
+_CeladonCityGramps3ReceivedTM41Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_CeladonCityGramps3TM41ExplanationText::
+	text "わざマシン41は"
+	line "タマゴうみ！"
+
+	para "つかえる　ポケモンは"
+	line "あまり　いないよ！"
+	done
+
+_CeladonCityGramps3TM41NoRoomText::
+	text "おや　にもつが"
+	line "いっぱいだね！"
+	done
+
+_CeladonCityFisherText::
+	text "こいつは　おれの"
+	line "あいぼう　ニョロボン！"
+
+	para "みずのいしで"
+	line "ニョロゾから"
+	cont "しんか　したんだ！"
+	done
+
+_CeladonCityPoliwrathText::
+	text "ニョロボン『ニョロ"
+	line "ニョロッ！』@"
+	text_end
+
+_CeladonCityRocket1Text::
+	text "なに　じろじろ"
+	line "みてるんだ？"
+	done
+
+_CeladonCityRocket2Text::
+	text "ロケットだんの"
+	line "じゃまを　するな！"
+	done
+
+_CeladonCitySignText::
+	text "タマムシシティ"
+	line "にじいろの　ゆめの"
+	cont "まち"
+	done
+
+_CeladonCityGymSignText::
+	text "タマムシシティ"
+	line "ポケモンジム"
+	cont "リーダー　エリカ"
+
+	para "しぜんを　あいする"
+	line "おじょうさま！"
+	done
+
+_CeladonCityMansionSignText::
+	text "タマムシマンション"
+	done
+
+_CeladonCityDeptStoreSignText::
+	text "ほしい　ものは"
+	line "タマムシデパートで！"
+	done
+
+_CeladonCityTrainerTips2Text::
+	text "トレーナー　こころえ"
+
+	para "エフェクトガードは"
+	line "せんとうの　あいだ"
+	cont "のうりょくを"
+	cont "さげる　わざから"
+	cont "ポケモンを　まもる。"
+
+	para "どうぐは"
+	line "タマムシデパートで！"
+	done
+
+_CeladonCityPrizeExchangeSignText::
+	text "コインを"
+	line "けいひんと　こうかん！"
+	cont "けいひん　こうかんじょ"
+	done
+
+_CeladonCityGameCornerSignText::
+	text "ロケットゲームコーナー"
+	line "おとなの"
+	cont "あそびば！"
+	done
+
+_CeladonCityTrainerTips1Text::
+	text "トレーナー　こころえ"
+
+	para "とくしゅの"
+	line "のうりょくは"
+	cont "こうげきにも"
+	cont "ぼうぎょにも"
+	cont "かかわる！"
+
+	para "とくしゅが　たかい"
+	line "ポケモンは"
+	cont "おおきな　ダメージを"
+	cont "あたえられるし"
+
+	para "ぶつり　いがいの"
+	line "こうげきにも"
+	cont "つよいことが　おおい！"
+	done
+
+@@ text/CeladonChiefHouse.asm
+_CeladonChiefHouseChiefText::
+	text "へっへっへ！"
+	line "スロットは"
+	cont "がっぽり　もうかるぜ！"
+	done
+
+_CeladonChiefHouseRocketText::
+	text "ボス！"
+
+	para "スロットの　けいひんに"
+	line "ポケモンを　2000ぴき"
+	cont "しゅっか　しました！"
+	done
+
+_CeladonChiefHouseSailorText::
+	text "ゲームコーナーの"
+	line "ポスターに"
+	cont "さわるなよ！"
+
+	para "うらに　ひみつの"
+	line "スイッチなんか"
+	cont "ないからな！"
+	done
+
+@@ text/CeladonDiner.asm
+_CeladonDinerCookText::
+	text "やあ！"
+
+	para "いまは"
+	line "きゅうけい　ちゅうだよ。"
+	done
+
+_CeladonDinerMiddleAgedWomanText::
+	text "わたしの　ポケモンは"
+	line "よわいから"
+	cont "よく　パワーゾーンに"
+	cont "かよってるの。"
+	done
+
+_CeladonDinerMiddleAgedManText::
+	text "ないしょだけど"
+	line "ゲームコーナーの"
+	cont "したには"
+	cont "ちかしつが　あるんだ。"
+	done
+
+_CeladonDinerFisherText::
+	text "もぐもぐ⋯"
+
+	para "あそこの　テーブルの"
+	line "ひとは　スロットで"
+	cont "ぜんぶ　すったんだ。"
+	done
+
+_CeladonDinerGymGuideImFlatOutBustedText::
+	text "さあ　わらえよ！"
+
+	para "すっからかんだ！"
+
+	para "もう　スロットは"
+	line "やめだ！"
+	cont "まじめに　いきるぞ！"
+
+	para "ほら！　これは"
+	line "もう　いらない！"
+	prompt
+
+_CeladonDinerGymGuideReceivedCoinCaseText::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_CeladonDinerGymGuideCoinCaseNoRoomText::
+	text "にもつを"
+	line "かたづけて　おいで！"
+	done
+
+_CeladonDinerGymGuideWinItBackText::
+	text "いつかは"
+	line "とりかえせると"
+	cont "おもってたのに⋯"
+	done
+
+@@ text/CeladonHotel.asm
+_CeladonHotelGrannyText::
+	text "ポケモン？"
+	line "いいえ　ここは"
+	cont "ひとの　ための"
+	cont "ホテルですよ。"
+
+	para "いまは　まんしつです。"
+	done
+
+_CeladonHotelBeautyText::
+	text "おとうとと　かれしと"
+	line "りょこう　ちゅうなの。"
+
+	para "タマムシって"
+	line "きれいな　まちね！"
+	done
+
+_CeladonHotelSuperNerdText::
+	text "なんで　おとうとを"
+	line "つれてきたんだろう？"
+	done
+
+@@ text/CeladonPokecenter.asm
+_CeladonPokecenterGentlemanText::
+	text "ポケモンのふえは"
+	line "ポケモンにしか"
+	cont "きこえない　おとで"
+	cont "めを　さまさせるのだ！"
+	done
+
+_CeladonPokecenterBeautyText::
+	text "セキチクから"
+	line "サイクリングロードを"
+	cont "のぼって　きたの！"
+	done
+
+@@ text/CeladonMansion1F.asm
+_CeladonMansion1FMeowthText::
+	text "ニャース『ニャー！』@"
+	text_end
+
+_CeladonMansion1FClefairyText::
+	text "ピッピ『ピッ"
+	line "ピッピッピ！』@"
+	text_end
+
+_CeladonMansion1FNidoranFText::
+	text "ニドラン『キャッ"
+	line "キャオー！』@"
+	text_end
+
+_CeladonMansion1FManagersSuiteSignText::
+	text "タマムシマンション"
+	line "かんりにんしつ"
+	done
+
+_CeladonMansion1Text2::
+	text "かわいい　ポケモンたちが"
+	line "いっしょに　いてくれるの。"
+
+	para "ニャースは　おかねを"
+	line "ひろって　くるのよ！"
+	done
+
+_CeladonMansion1Text6::
+	text "あら　かわいい"
+	line "ピカチュウを"
+	cont "つれてるのね。@"
+	text_end
+
+_CeladonMansion1Text7::
+	text "でも　ぜんぜん"
+	line "なついて　いない"
+	cont "みたい。"
+	done
+
+_CeladonMansion1Text8::
+	text "もっと　ピカチュウを"
+	line "かわいがって"
+	cont "あげたら？"
+	done
+
+_CeladonMansion1Text9::
+	text "あんなに　かわいい"
+	line "ポケモンが　いて"
+	cont "しあわせね。"
+	done
+
+_CeladonMansion1Text10::
+	text "ピカチュウは"
+	line "なついてる　みたいね。"
+	done
+
+_CeladonMansion1Text11::
+	text "ピカチュウは"
+	line "あなたと　いられて"
+	cont "うれしそう。"
+	done
+
+_CeladonMansion1Text12::
+	text "すてきな"
+	line "コンビね。"
+
+	para "うらやましいわ！"
+	done
+
+@@ text/CeladonMansion2F.asm
+_CeladonMansion2FMeetingRoomSignText::
+	text "ゲームフリーク"
+	line "かいぎしつ"
+	done
+
+@@ text/CeladonMansionRoof.asm
+_CeladonMansionRoofHouseSignText::
+	text "なんでも　しってるぞ！"
+	done
+
+@@ text/CeladonMansionRoofHouse.asm
+_CeladonMansionRoofHouseHikerText::
+	text "ゲームボーイの　なかの"
+	line "ポケモンの　せかいの"
+	cont "ことなら"
+	cont "なんでも　しってるぞ！"
+
+	para "ともだちと　あつまって"
+	line "ポケモンを"
+	cont "こうかん　しよう！"
+	done

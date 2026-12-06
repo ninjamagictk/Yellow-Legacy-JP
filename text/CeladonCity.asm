@@ -1,154 +1,154 @@
 _CeladonCityLittleGirlText::
-	text "I got my KOFFING"
-	line "from my friend!"
+	text "この　ドガースは"
+	line "ともだちに"
+	cont "もらったの！"
 
-	para "We get along now,"
-	line "because I was"
-	cont "very nice to it!"
+	para "やさしく　したから"
+	line "いまでは　なかよしよ！"
 	done
 
 _CeladonCityGramps1Text::
-	text "Heheh! This GYM"
-	line "is great! It's"
-	cont "full of women!"
+	text "へっへっへ！"
+	line "この　ジムは　いいぞ！"
+	cont "おんなのこ　ばかりじゃ！"
 	done
 
 _CeladonCityGirlText::
-	text "The GAME CORNER"
-	line "is bad for our"
-	cont "city's image!"
+	text "ゲームコーナーは"
+	line "まちの　イメージを"
+	cont "わるく　してるわ！"
 	done
 
 _CeladonCityGramps2Text::
-	text "Moan! I blew it"
-	line "all at the slots!"
+	text "とほほ！　スロットで"
+	line "ぜんぶ　すっちまった！"
 
-	para "I knew I should"
-	line "have cashed in my"
-	cont "coins for prizes!"
+	para "コインを　けいひんに"
+	line "かえて　おけば"
+	cont "よかった！"
 	done
 
 _CeladonCityGramps3Text::
-	text "Hello, there!"
+	text "やあ　こんにちは！"
 
-	para "I've seen you,"
-	line "but I never had a"
-	cont "chance to talk!"
+	para "よく　みかけるけど"
+	line "はなす　きかいが"
+	cont "なかったね！"
 
-	para "Here's a gift for"
-	line "dropping by!"
+	para "よって　くれた"
+	line "おれいに　これを"
+	cont "あげよう！"
 	prompt
 
 _CeladonCityGramps3ReceivedTM41Text::
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _CeladonCityGramps3TM41ExplanationText::
-	text "TM41 teaches"
-	line "SOFTBOILED!"
+	text "わざマシン41は"
+	line "タマゴうみ！"
 
-	para "Not many #MON"
-	line "can use it!"
+	para "つかえる　ポケモンは"
+	line "あまり　いないよ！"
 	done
 
 _CeladonCityGramps3TM41NoRoomText::
-	text "Oh, your pack is"
-	line "full of items!"
+	text "おや　にもつが"
+	line "いっぱいだね！"
 	done
 
 _CeladonCityFisherText::
-	text "This is my trusted"
-	line "pal, POLIWRATH!"
+	text "こいつは　おれの"
+	line "あいぼう　ニョロボン！"
 
-	para "It evolved from"
-	line "POLIWHIRL when I"
-	cont "used WATER STONE!"
+	para "みずのいしで"
+	line "ニョロゾから"
+	cont "しんか　したんだ！"
 	done
 
 _CeladonCityPoliwrathText::
-	text "POLIWRATH: Ribi"
-	line "ribit!@"
+	text "ニョロボン『ニョロ"
+	line "ニョロッ！』@"
 	text_end
 
 _CeladonCityRocket1Text::
-	text "What are you"
-	line "staring at?"
+	text "なに　じろじろ"
+	line "みてるんだ？"
 	done
 
 _CeladonCityRocket2Text::
-	text "Keep out of TEAM"
-	line "ROCKET's way!"
+	text "ロケットだんの"
+	line "じゃまを　するな！"
 	done
 
 _CeladonCitySignText::
-	text "CELADON CITY"
-	line "The City of"
-	cont "Rainbow Dreams"
+	text "タマムシシティ"
+	line "にじいろの　ゆめの"
+	cont "まち"
 	done
 
 _CeladonCityGymSignText::
-	text "CELADON CITY"
-	line "#MON GYM"
-	cont "LEADER: ERIKA"
+	text "タマムシシティ"
+	line "ポケモンジム"
+	cont "リーダー　エリカ"
 
-	para "The Nature-Loving"
-	line "Princess!"
+	para "しぜんを　あいする"
+	line "おじょうさま！"
 	done
 
 _CeladonCityMansionSignText::
-	text "CELADON MANSION"
+	text "タマムシマンション"
 	done
 
 _CeladonCityDeptStoreSignText::
-	text "Find what you"
-	line "need at CELADON"
-	cont "DEPT. STORE!"
+	text "ほしい　ものは"
+	line "タマムシデパートで！"
 	done
 
 _CeladonCityTrainerTips2Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "GUARD SPEC."
-	line "protects #MON"
-	cont "from status-"
-	cont "reduction moves"
-	cont "during battle."
+	para "エフェクトガードは"
+	line "せんとうの　あいだ"
+	cont "のうりょくを"
+	cont "さげる　わざから"
+	cont "ポケモンを　まもる。"
 
-	para "Get your items at"
-	line "CELADON DEPT."
-	cont "STORE!"
+	para "どうぐは"
+	line "タマムシデパートで！"
 	done
 
 _CeladonCityPrizeExchangeSignText::
-	text "Coins exchanged"
-	line "for prizes!"
-	cont "PRIZE EXCHANGE"
+	text "コインを"
+	line "けいひんと　こうかん！"
+	cont "けいひん　こうかんじょ"
 	done
 
 _CeladonCityGameCornerSignText::
-	text "ROCKET GAME CORNER"
-	line "The playground"
-	cont "for grownups!"
+	text "ロケットゲームコーナー"
+	line "おとなの"
+	cont "あそびば！"
 	done
 
 _CeladonCityTrainerTips1Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "The SPECIAL stat"
-	line "is both offense"
-	cont "and defense"
-	cont "based!"
+	para "とくしゅの"
+	line "のうりょくは"
+	cont "こうげきにも"
+	cont "ぼうぎょにも"
+	cont "かかわる！"
 
-	para "This means a"
-	line "#MON with "
-	cont "high SPECIAL"
+	para "とくしゅが　たかい"
+	line "ポケモンは"
+	cont "おおきな　ダメージを"
+	cont "あたえられるし"
 
-	para "can both land"
-	line "big damage, and"
-	cont "often take non"
-	cont "physical attacks"
-	cont "quite well!"
+	para "ぶつり　いがいの"
+	line "こうげきにも"
+	cont "つよいことが　おおい！"
 	done

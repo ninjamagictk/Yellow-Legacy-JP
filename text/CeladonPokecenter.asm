@@ -1,12 +1,12 @@
 _CeladonPokecenterGentlemanText::
-	text "# FLUTE awakens"
-	line "#MON with a"
-	cont "sound that only"
-	cont "they can hear!"
+	text "ポケモンのふえは"
+	line "ポケモンにしか"
+	cont "きこえない　おとで"
+	cont "めを　さまさせるのだ！"
 	done
 
 _CeladonPokecenterBeautyText::
-	text "I rode uphill on"
-	line "CYCLING ROAD from"
-	cont "FUCHSIA!"
+	text "セキチクから"
+	line "サイクリングロードを"
+	cont "のぼって　きたの！"
 	done
