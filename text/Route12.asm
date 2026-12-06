@@ -1,139 +1,141 @@
 _Route12SnorlaxText::
-	text "A sleeping #MON"
-	line "blocks the way!"
+	text "ねむっている"
+	line "ポケモンが"
+	cont "みちを　ふさいでいる！"
 	done
 
 _Route12SnorlaxWokeUpText::
-	text "SNORLAX woke up!"
+	text "カビゴンが"
+	line "めを　さました！"
 
-	para "It attacked in a"
-	line "grumpy rage!"
+	para "ねぼけて"
+	line "おそいかかってきた！"
 	done
 
 _Route12SnorlaxCalmedDownText::
-	text "SNORLAX calmed"
-	line "down! With a big"
-	cont "yawn, it returned"
-	cont "to the mountains!"
+	text "カビゴンは"
+	line "おとなしく　なった！"
+	cont "おおきな　あくびを　して"
+	cont "やまへ　かえっていった！"
 	done
 
 _Route12Fisher1BattleText::
-	text "Yeah! I got a"
-	line "bite, here!"
+	text "よし！"
+	line "かかったぞ！"
 	done
 
 _Route12Fisher1EndBattleText::
-	text "Tch!"
-	line "Just a small fry!"
+	text "ちっ！"
+	line "ざこだった！"
 	prompt
 
 _Route12Fisher1AfterBattleText::
-	text "Hang on! My line's"
-	line "snagged!"
+	text "まってくれ！"
+	line "いとが　ひっかかった！"
 	done
 
 _Route12Fisher2BattleText::
-	text "Be patient!"
-	line "Fishing is a"
-	cont "waiting game!"
+	text "あせるな！"
+	line "つりは　まつのが"
+	cont "しごとだ！"
 	done
 
 _Route12Fisher2EndBattleText::
-	text "That"
-	line "one got away!"
+	text "あっ！"
+	line "にげられた！"
 	prompt
 
 _Route12Fisher2AfterBattleText::
-	text "With a better ROD,"
-	line "I could catch"
-	cont "better #MON!"
+	text "もっと　いい"
+	line "つりざおが　あれば"
+	cont "いい　ポケモンが"
+	cont "つれるのに！"
 	done
 
 _Route12CooltrainerMBattleText::
-	text "Have you found a"
-	line "MOON STONE?"
+	text "つきのいしは"
+	line "みつけたかい？"
 	done
 
 _Route12CooltrainerMEndBattleText::
-	text "Oww!"
+	text "いてっ！"
 	prompt
 
 _Route12CooltrainerMAfterBattleText::
-	text "I could have made"
-	line "my #MON evolve"
-	cont "with MOON STONE!"
+	text "つきのいしが"
+	line "あれば　ポケモンを"
+	cont "しんか　させられたのに！"
 	done
 
 _Route12SuperNerdBattleText::
-	text "Electricity is my"
-	line "specialty!"
+	text "でんきは"
+	line "ぼくの　せんもんだ！"
 	done
 
 _Route12SuperNerdEndBattleText::
-	text "Unplugged!"
+	text "プラグが　ぬけた！"
 	prompt
 
 _Route12SuperNerdAfterBattleText::
-	text "Water conducts"
-	line "electricity, so"
-	cont "you should zap"
-	cont "sea #MON!"
+	text "みずは　でんきを"
+	line "とおすから"
+	cont "うみの　ポケモンには"
+	cont "でんきが　きくよ！"
 	done
 
 _Route12Fisher3BattleText::
-	text "The FISHING FOOL"
-	line "vs. #MON KID!"
+	text "つりバカ　たい"
+	line "ポケモンキッズ！"
 	done
 
 _Route12Fisher3EndBattleText::
-	text "Too"
-	line "much!"
+	text "うわっ！"
+	line "つよすぎる！"
 	prompt
 
 _Route12Fisher3AfterBattleText::
-	text "You beat me at"
-	line "#MON, but I'm"
-	cont "good at fishing!"
+	text "ポケモンでは"
+	line "まけたが"
+	cont "つりなら　まけないぞ！"
 	done
 
 _Route12Fisher4BattleText::
-	text "I'd rather be"
-	line "working!"
+	text "ほんとは"
+	line "はたらいて　いたいのに！"
 	done
 
 _Route12Fisher4EndBattleText::
-	text "It's"
-	line "not easy..."
+	text "かんたんじゃ"
+	line "ないな⋯"
 	prompt
 
 _Route12Fisher4AfterBattleText::
-	text "It's all right."
-	line "Losing doesn't"
-	cont "bug me anymore."
+	text "いいんだ。"
+	line "もう　まけても"
+	cont "きに　ならない。"
 	done
 
 _Route12Fisher5BattleText::
-	text "You never know"
-	line "what you could"
-	cont "catch!"
+	text "なにが　つれるか"
+	line "わからないぞ！"
 	done
 
 _Route12Fisher5EndBattleText::
-	text "Lost"
-	line "it!"
+	text "ああっ！"
+	line "にがした！"
 	prompt
 
 _Route12Fisher5AfterBattleText::
-	text "I catch MAGIKARP"
-	line "all the time, but"
-	cont "they're so weak!"
+	text "コイキングは"
+	line "いつも　つれるけど"
+	cont "よわいんだよな！"
 	done
 
 _Route12SignText::
-	text "ROUTE 12 "
-	line "North to LAVENDER"
+	text "12ばんどうろ"
+	line "きた　シオンタウン"
 	done
 
 _Route12SportFishingSignText::
-	text "SPORT FISHING AREA"
+	text "つりの　めいしょ"
 	done

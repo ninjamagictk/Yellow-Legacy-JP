@@ -1,43 +1,44 @@
 _Route12Gate2FBrunetteGirlYouCanHaveThisText::
-	text "My #MON's"
-	line "ashes are stored"
-	cont "in #MON TOWER."
+	text "わたしの　ポケモンは"
+	line "ポケモンタワーで"
+	cont "ねむっているの。"
 
-	para "You can have this"
-	line "TM. I don't need"
-	cont "it anymore..."
+	para "この　わざマシン"
+	line "あげる。　もう"
+	cont "いらないから⋯"
 	prompt
 
 _Route12Gate2FBrunetteGirlReceivedTM39Text::
-	text "<PLAYER> received"
-	line "TM39 SWIFT!@"
+	text "<PLAYER>は"
+	line "わざマシン39を"
+	cont "もらった！@"
 	text_end
 
 _Route12Gate2FBrunetteGirlTM39ExplanationText::
-	text "TM39 is a move"
-	line "called SWIFT."
+	text "わざマシン39は"
+	line "スピードスター。"
 
-	para "It's very accurate,"
-	line "so use it during"
-	cont "battles you can't"
-	cont "afford to lose."
+	para "かならず　あたるから"
+	line "まけられない"
+	cont "しょうぶで　つかってね。"
 	done
 
 _Route12Gate2FBrunetteGirlTM39NoRoomText::
-	text "You don't have"
-	line "room for this."
+	text "にもつが"
+	line "いっぱいみたい。"
 	done
 
 _Route12Gate2FLeftBinocularsText::
-	text "Looked into the"
-	line "binoculars."
+	text "そうがんきょうを"
+	line "のぞいた。"
 
-	para "A man fishing!"
+	para "つりを　している"
+	line "ひとが　いる！"
 	done
 
 _Route12Gate2FRightBinocularsText::
-	text "Looked into the"
-	line "binoculars."
+	text "そうがんきょうを"
+	line "のぞいた。"
 
-	para "It's #MON TOWER!"
+	para "ポケモンタワーだ！"
 	done

@@ -1,62 +1,62 @@
 _Route12SuperRodHouseFishingGuruDoYouLikeToFishText::
-	text "I'm the FISHING"
-	line "GURU's brother!"
+	text "わしは"
+	line "つりめいじんの"
+	cont "おとうとじゃ！"
 
-	para "I simply Looove"
-	line "fishing!"
+	para "わしは　とにかく"
+	line "つりが　だいすきじゃ！"
 
-	para "Do you like to"
-	line "fish?"
+	para "おまえさんは"
+	line "つりは　すきか？"
 	done
 
 _Route12SuperRodHouseFishingGuruReceivedSuperRodText::
-	text "Grand! I like"
-	line "your style!"
+	text "そうか！"
+	line "きにいった！"
 
-	para "Take this and"
-	line "fish, young one!"
+	para "これで　つりを"
+	line "たのしむが　よい！"
 
-	para "<PLAYER> received"
-	line "a @"
+	para "<PLAYER>は"
+	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _Route12SuperRodHouseFishingGuruFishingWayOfLifeText::
 	text_start
 
-	para "Fishing is a way"
-	line "of life!"
+	para "つりは　じんせいじゃ！"
 
-	para "From the seas to"
-	line "rivers, go out"
-	cont "and land the big"
-	cont "one!"
+	para "うみでも　かわでも"
+	line "おおものを"
+	cont "つりあげて　こい！"
 	done
 
 _Route12SuperRodHouseFishingGuruThatsDisappointingText::
-	text "Oh... That's so"
-	line "disappointing..."
+	text "そうか⋯"
+	line "ざんねんじゃのう⋯"
 	done
 
 _Route12SuperRodHouseFishingGuruTryFishingText::
-	text "Hello there,"
-	line "<PLAYER>!"
+	text "おお"
+	line "<PLAYER>！"
 
-	para "Use the SUPER ROD"
-	line "in any water!"
-	cont "You can catch"
-	cont "different kinds"
-	cont "of #MON."
+	para "すごいつりざおは"
+	line "どんな　みずべでも"
+	cont "つかえる！"
+	cont "いろんな　ポケモンが"
+	cont "つれるぞ。"
 
-	para "Try fishing"
-	line "wherever you can!"
+	para "いろんな　ところで"
+	line "つって　みるのじゃ！"
 	done
 
 _Route12SuperRodHouseFishingGuruNoRoomText::
-	text "Oh no!"
+	text "なんと！"
 
-	para "I had a gift for"
-	line "you, but you have"
-	cont "no room for it!"
+	para "プレゼントが　あるのに"
+	line "にもつが"
+	cont "いっぱいでは　ないか！"
 	done

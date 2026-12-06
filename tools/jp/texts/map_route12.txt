@@ -1,0 +1,259 @@
+# 12ばんどうろ
+@@ text/Route12.asm
+_Route12SnorlaxText::
+	text "ねむっている"
+	line "ポケモンが"
+	cont "みちを　ふさいでいる！"
+	done
+
+_Route12SnorlaxWokeUpText::
+	text "カビゴンが"
+	line "めを　さました！"
+
+	para "ねぼけて"
+	line "おそいかかってきた！"
+	done
+
+_Route12SnorlaxCalmedDownText::
+	text "カビゴンは"
+	line "おとなしく　なった！"
+	cont "おおきな　あくびを　して"
+	cont "やまへ　かえっていった！"
+	done
+
+_Route12Fisher1BattleText::
+	text "よし！"
+	line "かかったぞ！"
+	done
+
+_Route12Fisher1EndBattleText::
+	text "ちっ！"
+	line "ざこだった！"
+	prompt
+
+_Route12Fisher1AfterBattleText::
+	text "まってくれ！"
+	line "いとが　ひっかかった！"
+	done
+
+_Route12Fisher2BattleText::
+	text "あせるな！"
+	line "つりは　まつのが"
+	cont "しごとだ！"
+	done
+
+_Route12Fisher2EndBattleText::
+	text "あっ！"
+	line "にげられた！"
+	prompt
+
+_Route12Fisher2AfterBattleText::
+	text "もっと　いい"
+	line "つりざおが　あれば"
+	cont "いい　ポケモンが"
+	cont "つれるのに！"
+	done
+
+_Route12CooltrainerMBattleText::
+	text "つきのいしは"
+	line "みつけたかい？"
+	done
+
+_Route12CooltrainerMEndBattleText::
+	text "いてっ！"
+	prompt
+
+_Route12CooltrainerMAfterBattleText::
+	text "つきのいしが"
+	line "あれば　ポケモンを"
+	cont "しんか　させられたのに！"
+	done
+
+_Route12SuperNerdBattleText::
+	text "でんきは"
+	line "ぼくの　せんもんだ！"
+	done
+
+_Route12SuperNerdEndBattleText::
+	text "プラグが　ぬけた！"
+	prompt
+
+_Route12SuperNerdAfterBattleText::
+	text "みずは　でんきを"
+	line "とおすから"
+	cont "うみの　ポケモンには"
+	cont "でんきが　きくよ！"
+	done
+
+_Route12Fisher3BattleText::
+	text "つりバカ　たい"
+	line "ポケモンキッズ！"
+	done
+
+_Route12Fisher3EndBattleText::
+	text "うわっ！"
+	line "つよすぎる！"
+	prompt
+
+_Route12Fisher3AfterBattleText::
+	text "ポケモンでは"
+	line "まけたが"
+	cont "つりなら　まけないぞ！"
+	done
+
+_Route12Fisher4BattleText::
+	text "ほんとは"
+	line "はたらいて　いたいのに！"
+	done
+
+_Route12Fisher4EndBattleText::
+	text "かんたんじゃ"
+	line "ないな⋯"
+	prompt
+
+_Route12Fisher4AfterBattleText::
+	text "いいんだ。"
+	line "もう　まけても"
+	cont "きに　ならない。"
+	done
+
+_Route12Fisher5BattleText::
+	text "なにが　つれるか"
+	line "わからないぞ！"
+	done
+
+_Route12Fisher5EndBattleText::
+	text "ああっ！"
+	line "にがした！"
+	prompt
+
+_Route12Fisher5AfterBattleText::
+	text "コイキングは"
+	line "いつも　つれるけど"
+	cont "よわいんだよな！"
+	done
+
+_Route12SignText::
+	text "12ばんどうろ"
+	line "きた　シオンタウン"
+	done
+
+_Route12SportFishingSignText::
+	text "つりの　めいしょ"
+	done
+
+@@ text/Route12Gate1F.asm
+_Route12Gate1FGuardText::
+	text "うえの　かいに"
+	line "みはらしだいが　あるよ。"
+	done
+
+@@ text/Route12Gate2F.asm
+_Route12Gate2FBrunetteGirlYouCanHaveThisText::
+	text "わたしの　ポケモンは"
+	line "ポケモンタワーで"
+	cont "ねむっているの。"
+
+	para "この　わざマシン"
+	line "あげる。　もう"
+	cont "いらないから⋯"
+	prompt
+
+_Route12Gate2FBrunetteGirlReceivedTM39Text::
+	text "<PLAYER>は"
+	line "わざマシン39を"
+	cont "もらった！@"
+	text_end
+
+_Route12Gate2FBrunetteGirlTM39ExplanationText::
+	text "わざマシン39は"
+	line "スピードスター。"
+
+	para "かならず　あたるから"
+	line "まけられない"
+	cont "しょうぶで　つかってね。"
+	done
+
+_Route12Gate2FBrunetteGirlTM39NoRoomText::
+	text "にもつが"
+	line "いっぱいみたい。"
+	done
+
+_Route12Gate2FLeftBinocularsText::
+	text "そうがんきょうを"
+	line "のぞいた。"
+
+	para "つりを　している"
+	line "ひとが　いる！"
+	done
+
+_Route12Gate2FRightBinocularsText::
+	text "そうがんきょうを"
+	line "のぞいた。"
+
+	para "ポケモンタワーだ！"
+	done
+
+@@ text/Route12SuperRodHouse.asm
+_Route12SuperRodHouseFishingGuruDoYouLikeToFishText::
+	text "わしは"
+	line "つりめいじんの"
+	cont "おとうとじゃ！"
+
+	para "わしは　とにかく"
+	line "つりが　だいすきじゃ！"
+
+	para "おまえさんは"
+	line "つりは　すきか？"
+	done
+
+_Route12SuperRodHouseFishingGuruReceivedSuperRodText::
+	text "そうか！"
+	line "きにいった！"
+
+	para "これで　つりを"
+	line "たのしむが　よい！"
+
+	para "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_Route12SuperRodHouseFishingGuruFishingWayOfLifeText::
+	text_start
+
+	para "つりは　じんせいじゃ！"
+
+	para "うみでも　かわでも"
+	line "おおものを"
+	cont "つりあげて　こい！"
+	done
+
+_Route12SuperRodHouseFishingGuruThatsDisappointingText::
+	text "そうか⋯"
+	line "ざんねんじゃのう⋯"
+	done
+
+_Route12SuperRodHouseFishingGuruTryFishingText::
+	text "おお"
+	line "<PLAYER>！"
+
+	para "すごいつりざおは"
+	line "どんな　みずべでも"
+	cont "つかえる！"
+	cont "いろんな　ポケモンが"
+	cont "つれるぞ。"
+
+	para "いろんな　ところで"
+	line "つって　みるのじゃ！"
+	done
+
+_Route12SuperRodHouseFishingGuruNoRoomText::
+	text "なんと！"
+
+	para "プレゼントが　あるのに"
+	line "にもつが"
+	cont "いっぱいでは　ないか！"
+	done

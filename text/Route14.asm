@@ -1,177 +1,178 @@
 _Route14CooltrainerM1BattleText::
-	text "You need to use"
-	line "TMs to teach good"
-	cont "moves to #MON!"
+	text "わざマシンで"
+	line "ポケモンに　いい"
+	cont "わざを　おしえなきゃ！"
 	done
 
 _Route14CooltrainerM1EndBattleText::
-	text "Not"
-	line "good enough!"
+	text "まだまだ"
+	line "だった！"
 	prompt
 
 _Route14CooltrainerM1AfterBattleText::
-	text "You have some HMs,"
-	line "right? Some"
-	cont "say #MON"
-	cont "can't ever forget"
-	cont "those moves,"
+	text "ひでんマシン"
+	line "もってるよね？"
+	cont "ひでんわざは"
+	cont "わすれられないって"
+	cont "いう　ひとも　いるけど"
 
-	para "but it's not"
-	line "true."
+	para "そんな　ことは"
+	line "ないんだ。"
 	done
 
 _Route14CooltrainerM2BattleText::
-	text "My bird #MON"
-	line "should be ready"
-	cont "for battle."
+	text "おれの　とりポケモンは"
+	line "じゅんび　ばんたんの"
+	cont "はずだ。"
 	done
 
 _Route14CooltrainerM2EndBattleText::
-	text "Not"
-	line "ready yet!"
+	text "まだ"
+	line "はやかった！"
 	prompt
 
 _Route14CooltrainerM2AfterBattleText::
-	text "They need to learn"
-	line "better moves."
+	text "もっと　いい　わざを"
+	line "おぼえさせないと。"
 	done
 
 _Route14CooltrainerM3BattleText::
-	text "TMs are on sale"
-	line "in CELADON!"
-	cont "But, only a few"
-	cont "people have HMs!"
+	text "わざマシンは"
+	line "タマムシで　うってる！"
+	cont "でも　ひでんマシンを"
+	cont "もってる　ひとは"
+	cont "すくないんだ！"
 	done
 
 _Route14CooltrainerM3EndBattleText::
-	text "Aww,"
-	line "bummer!"
+	text "あーあ"
+	line "がっかり！"
 	prompt
 
 _Route14CooltrainerM3AfterBattleText::
-	text "Teach #MON"
-	line "moves of the same"
-	cont "element type for"
-	cont "more power."
+	text "ポケモンと　おなじ"
+	line "タイプの　わざを"
+	cont "おしえると"
+	cont "いりょくが　あがるよ。"
 	done
 
 _Route14CooltrainerM4BattleText::
-	text "Have you taught"
-	line "your bird #MON"
-	cont "how to FLY?"
+	text "とりポケモンに"
+	line "そらをとぶを"
+	cont "おしえたかい？"
 	done
 
 _Route14CooltrainerM4EndBattleText::
-	text "Shot"
-	line "down in flames!"
+	text "げきつい"
+	line "された！"
 	prompt
 
 _Route14CooltrainerM4AfterBattleText::
-	text "Bird #MON are"
-	line "my true love!"
+	text "とりポケモンこそ"
+	line "おれの　しんの　あいだ！"
 	done
 
 _Route14CooltrainerM5BattleText::
-	text "Have you heard of"
-	line "the legendary"
-	cont "#MON?"
+	text "でんせつの"
+	line "ポケモンって"
+	cont "しってるかい？"
 	done
 
 _Route14CooltrainerM5EndBattleText::
-	text "Why?"
-	line "Why'd I lose?"
+	text "なぜだ？"
+	line "なぜ　まけた？"
 	prompt
 
 _Route14CooltrainerM5AfterBattleText::
-	text "The 3 legendary"
-	line "#MON are all"
-	cont "birds of prey."
+	text "3びきの"
+	line "でんせつの　ポケモンは"
+	cont "みんな　とりなんだ。"
 	done
 
 _Route14CooltrainerM6BattleText::
-	text "I'm not into it,"
-	line "but OK! Let's go!"
+	text "きが　のらないけど"
+	line "いいよ！　やろう！"
 	done
 
 _Route14CooltrainerM6EndBattleText::
-	text "I"
-	line "knew it!"
+	text "やっぱり"
+	line "まけたか！"
 	prompt
 
 _Route14CooltrainerM6AfterBattleText::
-	text "Winning, losing,"
-	line "it doesn't matter"
-	cont "in the long run!"
+	text "かちも　まけも"
+	line "ながい　めで　みれば"
+	cont "たいした　ことじゃない！"
 	done
 
 _Route14Biker1BattleText::
-	text "C'mon, c'mon."
-	line "Let's go, let's"
-	cont "go, let's go!"
+	text "ほら　ほら。"
+	line "いくぞ　いくぞ"
+	cont "いくぞ！"
 	done
 
 _Route14Biker1EndBattleText::
-	text "Arrg!"
-	line "Lost! Get lost!"
+	text "くそっ！"
+	line "まけた！　うせろ！"
 	prompt
 
 _Route14Biker1AfterBattleText::
-	text "What, what, what?"
-	line "What do you want?"
+	text "なんだ　なんだ？"
+	line "なんの　ようだ？"
 	done
 
 _Route14Biker2BattleText::
-	text "Perfect! I need to"
-	line "burn some time!"
+	text "ちょうどいい！"
+	line "ひまを　もてあまして"
+	cont "たんだ！"
 	done
 
 _Route14Biker2EndBattleText::
-	text "What?"
-	line "You!?"
+	text "なに？"
+	line "おまえが！？"
 	prompt
 
 _Route14Biker2AfterBattleText::
-	text "Raising #MON"
-	line "is a drag, man."
+	text "ポケモンを"
+	line "そだてるのは"
+	cont "めんどくせえ。"
 	done
 
 _Route14Biker3BattleText::
-	text "We ride out here"
-	line "because there's"
-	cont "more room!"
+	text "ここは　ひろいから"
+	line "はしりに　くるんだ！"
 	done
 
 _Route14Biker3EndBattleText::
-	text "Wipe out!"
+	text "ころんだ！"
 	prompt
 
 _Route14Biker3AfterBattleText::
-	text "It's cool you"
-	line "made your #MON"
-	cont "so strong!"
+	text "ポケモンを"
+	line "そこまで　つよく"
+	cont "したのは　イカすぜ！"
 
-	para "Might is right!"
-	line "And you know it!"
+	para "ちからこそ　せいぎ！"
+	line "わかってるじゃねえか！"
 	done
 
 _Route14Biker4BattleText::
-	text "#MON fight?"
-	line "Cool! Rumble!"
+	text "ポケモンバトル？"
+	line "いいね！　やろうぜ！"
 	done
 
 _Route14Biker4EndBattleText::
-	text "Blown"
-	line "away!"
+	text "ふっとば"
+	line "された！"
 	prompt
 
 _Route14Biker4AfterBattleText::
-	text "You know who'd"
-	line "win, you and me"
-	cont "one on one!"
+	text "サシで　やったら"
+	line "どっちが　かつか"
+	cont "わかってるよな！"
 	done
 
 _Route14SignText::
-	text "ROUTE 14"
-	line "West to FUCHSIA"
-	cont "CITY"
+	text "14ばんどうろ"
+	line "にし　セキチクシティ"
 	done

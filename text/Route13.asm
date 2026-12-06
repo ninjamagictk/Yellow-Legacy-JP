@@ -1,179 +1,184 @@
 _Route13CooltrainerM1BattleText::
-	text "My bird #MON"
-	line "want to scrap!"
+	text "おれの　とりポケモンが"
+	line "たたかいたがってる！"
 	done
 
 _Route13CooltrainerM1EndBattleText::
-	text "My"
-	line "bird combo lost?"
+	text "とりの　コンビネーションが"
+	line "まけた？"
 	prompt
 
 _Route13CooltrainerM1AfterBattleText::
-	text "My #MON look"
-	line "happy even though"
-	cont "they lost."
+	text "まけたのに"
+	line "ポケモンたちは"
+	cont "たのしそうだ。"
 	done
 
 _Route13CooltrainerF1BattleText::
-	text "I'm told I'm good"
-	line "for a kid!"
+	text "こどもにしては"
+	line "つよいって"
+	cont "いわれるのよ！"
 	done
 
 _Route13CooltrainerF1EndBattleText::
-	text "Ohh!"
-	line "I lost!"
+	text "ああ！"
+	line "まけちゃった！"
 	prompt
 
 _Route13CooltrainerF1AfterBattleText::
-	text "I want to become"
-	line "a good trainer."
-	cont "I'll train hard."
+	text "いい　トレーナーに"
+	line "なりたいの。"
+	cont "がんばって　きたえるわ。"
 	done
 
 _Route13CooltrainerF2BattleText::
-	text "Wow! Your BADGEs"
-	line "are too cool!"
+	text "わあ！　あなたの"
+	line "バッジ　かっこいい！"
 	done
 
 _Route13CooltrainerF2EndBattleText::
-	text "Not"
-	line "enough!"
+	text "ちからが"
+	line "たりなかった！"
 	prompt
 
 _Route13CooltrainerF2AfterBattleText::
-	text "You got those"
-	line "BADGEs from GYM"
-	cont "LEADERs. I know!"
+	text "その　バッジは"
+	line "ジムリーダーから"
+	cont "もらったのよね。"
+	cont "しってるわ！"
 	done
 
 _Route13CooltrainerF3BattleText::
-	text "My cute #MON"
-	line "wish to make your"
-	cont "acquaintance."
+	text "わたしの　かわいい"
+	line "ポケモンが"
+	cont "ごあいさつ　したいって。"
 	done
 
 _Route13CooltrainerF3EndBattleText::
-	text "Wow!"
-	line "You totally won!"
+	text "わあ！"
+	line "かんぱいだわ！"
 	prompt
 
 _Route13CooltrainerF3AfterBattleText::
-	text "You have to make"
-	line "#MON fight to"
-	cont "toughen them up!"
+	text "ポケモンは"
+	line "たたかわせないと"
+	cont "つよく　ならないのね！"
 	done
 
 _Route13CooltrainerF4BattleText::
-	text "I found CARBOS in"
-	line "a cave once."
+	text "まえに　どうくつで"
+	line "インドメタシンを"
+	cont "みつけたの。"
 	done
 
 _Route13CooltrainerF4EndBattleText::
-	text "Just"
-	line "messed up!"
+	text "あーん"
+	line "しくじっちゃった！"
 	prompt
 
 _Route13CooltrainerF4AfterBattleText::
-	text "CARBOS boosted"
-	line "the SPEED of my"
-	cont "#MON."
+	text "インドメタシンで"
+	line "ポケモンの　すばやさが"
+	cont "あがったわ。"
 	done
 
 _Route13CooltrainerM2BattleText::
-	text "The wind's blowing"
-	line "my way!"
+	text "かぜは"
+	line "おれに　ふいてるぜ！"
 	done
 
 _Route13CooltrainerM2EndBattleText::
-	text "The"
-	line "wind turned!"
+	text "かぜむきが"
+	line "かわった！"
 	prompt
 
 _Route13CooltrainerM2AfterBattleText::
-	text "I'm beat. I guess"
-	line "I'll FLY home."
+	text "まけた。"
+	line "そらをとぶで　かえろう。"
 	done
 
 _Route13Beauty1BattleText::
-	text "Sure, I'll play"
-	line "with you!"
+	text "いいわよ"
+	line "あそんで　あげる！"
 	done
 
 _Route13Beauty1EndBattleText::
-	text "Oh!"
-	line "You little brute!"
+	text "まあ！"
+	line "らんぼうな　こ！"
 	prompt
 
 _Route13Beauty1AfterBattleText::
-	text "I wonder which is"
-	line "stronger, male or"
-	cont "female #MON?"
+	text "ポケモンって"
+	line "オスと　メス"
+	cont "どっちが　つよいの"
+	cont "かしら？"
 	done
 
 _Route13Beauty2BattleText::
-	text "Do you want to"
-	line "#MON with me?"
+	text "わたしと"
+	line "ポケモン　しない？"
 	done
 
 _Route13Beauty2EndBattleText::
-	text "It's over"
-	line "already?"
+	text "もう"
+	line "おわり？"
 	prompt
 
 _Route13Beauty2AfterBattleText::
-	text "I don't know"
-	line "anything about"
-	cont "#MON. I just"
-	cont "like cool ones!"
+	text "ポケモンの　ことは"
+	line "よく　しらないの。"
+	cont "かっこいい　こが"
+	cont "すきな　だけ！"
 	done
 
 _Route13BikerBattleText::
-	text "What're you"
-	line "lookin' at?"
+	text "なに　みてんだ"
+	line "コラ？"
 	done
 
 _Route13BikerEndBattleText::
-	text "Dang!"
-	line "Stripped gears!"
+	text "くそっ！"
+	line "ギアが　いかれた！"
 	prompt
 
 _Route13BikerAfterBattleText::
-	text "Get lost!"
+	text "うせろ！"
 	done
 
 _Route13CooltrainerM3BattleText::
-	text "I always go with"
-	line "bird #MON!"
+	text "おれは　いつでも"
+	line "とりポケモンだ！"
 	done
 
 _Route13CooltrainerM3EndBattleText::
-	text "Out"
-	line "of power!"
+	text "ちからが"
+	line "でない！"
 	prompt
 
 _Route13CooltrainerM3AfterBattleText::
-	text "I wish I could"
-	line "fly like PIDGEY"
-	cont "and PIDGEOTTO..."
+	text "ポッポや　ピジョン"
+	line "みたいに"
+	cont "とべたら　なあ⋯"
 	done
 
 _Route13TrainerTips1Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Look to the left"
-	line "of that post!"
+	para "その　くいの"
+	line "ひだりを　みよ！"
 	done
 
 _Route13TrainerTips2Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Use SELECT to"
-	line "switch items in"
-	cont "the ITEM window!"
+	para "どうぐの　がめんで"
+	line "セレクトボタンを"
+	cont "おすと　どうぐを"
+	cont "ならびかえられる！"
 	done
 
 _Route13SignText::
-	text "ROUTE 13"
-	line "North to SILENCE"
-	cont "BRIDGE"
+	text "13ばんどうろ"
+	line "きた"
+	cont "サイレンスブリッジ"
 	done

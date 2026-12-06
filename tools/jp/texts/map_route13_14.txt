@@ -1,0 +1,366 @@
+# 13・14ばんどうろ
+@@ text/Route13.asm
+_Route13CooltrainerM1BattleText::
+	text "おれの　とりポケモンが"
+	line "たたかいたがってる！"
+	done
+
+_Route13CooltrainerM1EndBattleText::
+	text "とりの　コンビネーションが"
+	line "まけた？"
+	prompt
+
+_Route13CooltrainerM1AfterBattleText::
+	text "まけたのに"
+	line "ポケモンたちは"
+	cont "たのしそうだ。"
+	done
+
+_Route13CooltrainerF1BattleText::
+	text "こどもにしては"
+	line "つよいって"
+	cont "いわれるのよ！"
+	done
+
+_Route13CooltrainerF1EndBattleText::
+	text "ああ！"
+	line "まけちゃった！"
+	prompt
+
+_Route13CooltrainerF1AfterBattleText::
+	text "いい　トレーナーに"
+	line "なりたいの。"
+	cont "がんばって　きたえるわ。"
+	done
+
+_Route13CooltrainerF2BattleText::
+	text "わあ！　あなたの"
+	line "バッジ　かっこいい！"
+	done
+
+_Route13CooltrainerF2EndBattleText::
+	text "ちからが"
+	line "たりなかった！"
+	prompt
+
+_Route13CooltrainerF2AfterBattleText::
+	text "その　バッジは"
+	line "ジムリーダーから"
+	cont "もらったのよね。"
+	cont "しってるわ！"
+	done
+
+_Route13CooltrainerF3BattleText::
+	text "わたしの　かわいい"
+	line "ポケモンが"
+	cont "ごあいさつ　したいって。"
+	done
+
+_Route13CooltrainerF3EndBattleText::
+	text "わあ！"
+	line "かんぱいだわ！"
+	prompt
+
+_Route13CooltrainerF3AfterBattleText::
+	text "ポケモンは"
+	line "たたかわせないと"
+	cont "つよく　ならないのね！"
+	done
+
+_Route13CooltrainerF4BattleText::
+	text "まえに　どうくつで"
+	line "インドメタシンを"
+	cont "みつけたの。"
+	done
+
+_Route13CooltrainerF4EndBattleText::
+	text "あーん"
+	line "しくじっちゃった！"
+	prompt
+
+_Route13CooltrainerF4AfterBattleText::
+	text "インドメタシンで"
+	line "ポケモンの　すばやさが"
+	cont "あがったわ。"
+	done
+
+_Route13CooltrainerM2BattleText::
+	text "かぜは"
+	line "おれに　ふいてるぜ！"
+	done
+
+_Route13CooltrainerM2EndBattleText::
+	text "かぜむきが"
+	line "かわった！"
+	prompt
+
+_Route13CooltrainerM2AfterBattleText::
+	text "まけた。"
+	line "そらをとぶで　かえろう。"
+	done
+
+_Route13Beauty1BattleText::
+	text "いいわよ"
+	line "あそんで　あげる！"
+	done
+
+_Route13Beauty1EndBattleText::
+	text "まあ！"
+	line "らんぼうな　こ！"
+	prompt
+
+_Route13Beauty1AfterBattleText::
+	text "ポケモンって"
+	line "オスと　メス"
+	cont "どっちが　つよいの"
+	cont "かしら？"
+	done
+
+_Route13Beauty2BattleText::
+	text "わたしと"
+	line "ポケモン　しない？"
+	done
+
+_Route13Beauty2EndBattleText::
+	text "もう"
+	line "おわり？"
+	prompt
+
+_Route13Beauty2AfterBattleText::
+	text "ポケモンの　ことは"
+	line "よく　しらないの。"
+	cont "かっこいい　こが"
+	cont "すきな　だけ！"
+	done
+
+_Route13BikerBattleText::
+	text "なに　みてんだ"
+	line "コラ？"
+	done
+
+_Route13BikerEndBattleText::
+	text "くそっ！"
+	line "ギアが　いかれた！"
+	prompt
+
+_Route13BikerAfterBattleText::
+	text "うせろ！"
+	done
+
+_Route13CooltrainerM3BattleText::
+	text "おれは　いつでも"
+	line "とりポケモンだ！"
+	done
+
+_Route13CooltrainerM3EndBattleText::
+	text "ちからが"
+	line "でない！"
+	prompt
+
+_Route13CooltrainerM3AfterBattleText::
+	text "ポッポや　ピジョン"
+	line "みたいに"
+	cont "とべたら　なあ⋯"
+	done
+
+_Route13TrainerTips1Text::
+	text "トレーナー　こころえ"
+
+	para "その　くいの"
+	line "ひだりを　みよ！"
+	done
+
+_Route13TrainerTips2Text::
+	text "トレーナー　こころえ"
+
+	para "どうぐの　がめんで"
+	line "セレクトボタンを"
+	cont "おすと　どうぐを"
+	cont "ならびかえられる！"
+	done
+
+_Route13SignText::
+	text "13ばんどうろ"
+	line "きた"
+	cont "サイレンスブリッジ"
+	done
+
+@@ text/Route14.asm
+_Route14CooltrainerM1BattleText::
+	text "わざマシンで"
+	line "ポケモンに　いい"
+	cont "わざを　おしえなきゃ！"
+	done
+
+_Route14CooltrainerM1EndBattleText::
+	text "まだまだ"
+	line "だった！"
+	prompt
+
+_Route14CooltrainerM1AfterBattleText::
+	text "ひでんマシン"
+	line "もってるよね？"
+	cont "ひでんわざは"
+	cont "わすれられないって"
+	cont "いう　ひとも　いるけど"
+
+	para "そんな　ことは"
+	line "ないんだ。"
+	done
+
+_Route14CooltrainerM2BattleText::
+	text "おれの　とりポケモンは"
+	line "じゅんび　ばんたんの"
+	cont "はずだ。"
+	done
+
+_Route14CooltrainerM2EndBattleText::
+	text "まだ"
+	line "はやかった！"
+	prompt
+
+_Route14CooltrainerM2AfterBattleText::
+	text "もっと　いい　わざを"
+	line "おぼえさせないと。"
+	done
+
+_Route14CooltrainerM3BattleText::
+	text "わざマシンは"
+	line "タマムシで　うってる！"
+	cont "でも　ひでんマシンを"
+	cont "もってる　ひとは"
+	cont "すくないんだ！"
+	done
+
+_Route14CooltrainerM3EndBattleText::
+	text "あーあ"
+	line "がっかり！"
+	prompt
+
+_Route14CooltrainerM3AfterBattleText::
+	text "ポケモンと　おなじ"
+	line "タイプの　わざを"
+	cont "おしえると"
+	cont "いりょくが　あがるよ。"
+	done
+
+_Route14CooltrainerM4BattleText::
+	text "とりポケモンに"
+	line "そらをとぶを"
+	cont "おしえたかい？"
+	done
+
+_Route14CooltrainerM4EndBattleText::
+	text "げきつい"
+	line "された！"
+	prompt
+
+_Route14CooltrainerM4AfterBattleText::
+	text "とりポケモンこそ"
+	line "おれの　しんの　あいだ！"
+	done
+
+_Route14CooltrainerM5BattleText::
+	text "でんせつの"
+	line "ポケモンって"
+	cont "しってるかい？"
+	done
+
+_Route14CooltrainerM5EndBattleText::
+	text "なぜだ？"
+	line "なぜ　まけた？"
+	prompt
+
+_Route14CooltrainerM5AfterBattleText::
+	text "3びきの"
+	line "でんせつの　ポケモンは"
+	cont "みんな　とりなんだ。"
+	done
+
+_Route14CooltrainerM6BattleText::
+	text "きが　のらないけど"
+	line "いいよ！　やろう！"
+	done
+
+_Route14CooltrainerM6EndBattleText::
+	text "やっぱり"
+	line "まけたか！"
+	prompt
+
+_Route14CooltrainerM6AfterBattleText::
+	text "かちも　まけも"
+	line "ながい　めで　みれば"
+	cont "たいした　ことじゃない！"
+	done
+
+_Route14Biker1BattleText::
+	text "ほら　ほら。"
+	line "いくぞ　いくぞ"
+	cont "いくぞ！"
+	done
+
+_Route14Biker1EndBattleText::
+	text "くそっ！"
+	line "まけた！　うせろ！"
+	prompt
+
+_Route14Biker1AfterBattleText::
+	text "なんだ　なんだ？"
+	line "なんの　ようだ？"
+	done
+
+_Route14Biker2BattleText::
+	text "ちょうどいい！"
+	line "ひまを　もてあまして"
+	cont "たんだ！"
+	done
+
+_Route14Biker2EndBattleText::
+	text "なに？"
+	line "おまえが！？"
+	prompt
+
+_Route14Biker2AfterBattleText::
+	text "ポケモンを"
+	line "そだてるのは"
+	cont "めんどくせえ。"
+	done
+
+_Route14Biker3BattleText::
+	text "ここは　ひろいから"
+	line "はしりに　くるんだ！"
+	done
+
+_Route14Biker3EndBattleText::
+	text "ころんだ！"
+	prompt
+
+_Route14Biker3AfterBattleText::
+	text "ポケモンを"
+	line "そこまで　つよく"
+	cont "したのは　イカすぜ！"
+
+	para "ちからこそ　せいぎ！"
+	line "わかってるじゃねえか！"
+	done
+
+_Route14Biker4BattleText::
+	text "ポケモンバトル？"
+	line "いいね！　やろうぜ！"
+	done
+
+_Route14Biker4EndBattleText::
+	text "ふっとば"
+	line "された！"
+	prompt
+
+_Route14Biker4AfterBattleText::
+	text "サシで　やったら"
+	line "どっちが　かつか"
+	cont "わかってるよな！"
+	done
+
+_Route14SignText::
+	text "14ばんどうろ"
+	line "にし　セキチクシティ"
+	done
