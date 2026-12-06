@@ -433,28 +433,30 @@ _NotEnoughMemoryText::
 	done
 
 _OakSpeechText1::
-	text "Hello there!"
-	line "Welcome to the"
-	cont "world of #MON!"
+	text "やあ　こんにちは！"
+	line "ポケモンの　せかいへ"
+	cont "ようこそ！"
 
-	para "My name is OAK!"
-	line "People call me"
-	cont "the #MON PROF!"
+	para "わたしの　なまえは　オーキド"
+	line "みんなからは　ポケモン"
+	cont "はかせと　よばれて　おるよ"
 	prompt
 
 _NormalModeText::
-	text "Are you sure?"
+	text "これで　いいかな？"
 
-	para "Classic #MON"
-	line "rules."
+	para "むかし　ながらの"
+	line "ポケモンの　ルールだ"
 	done
 
 _HardModeText::
-	text "Are you sure?"
-	
-	para "Set mode, no"
-	line "items in battle,"
-	cont "gym level caps."
+	text "これで　いいかな？"
+
+	para "いれかえは　せずに　たたかう"
+	line "せんとうちゅう　どうぐは"
+	cont "つかえない"
+	cont "ジムごとに　レベルの"
+	cont "じょうげんが　あるぞ"
 	done
 
 _OakSpeechText2A::

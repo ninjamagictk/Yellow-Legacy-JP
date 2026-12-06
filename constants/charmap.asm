@@ -381,3 +381,9 @@
 	charmap "７", $fd
 	charmap "８", $fe
 	charmap "９", $ff
+
+; 日本語化で追加: 日本語版初代と同じく、カタカナの「ヘ・ベ・ペ」はひらがなと同じ字形を使う
+	charmap "ヘ", $cd
+	charmap "ベ", $3d
+	charmap "ペ", $47
+	charmap "『", $72

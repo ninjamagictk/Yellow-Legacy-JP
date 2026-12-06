@@ -8,7 +8,7 @@ TwoOptionMenuStrings:
 	table_width 5, TwoOptionMenuStrings
 	; width, height, blank line before first menu item?, text pointer
 	two_option_menu 4, 3, FALSE, .YesNoMenu
-	two_option_menu 5, 3, FALSE, .BoyGirlMenu
+	two_option_menu 6, 3, FALSE, .BoyGirlMenu
 	two_option_menu 6, 3, FALSE, .SouthEastMenu
 	two_option_menu 6, 3, FALSE, .YesNoMenu
 	two_option_menu 6, 3, FALSE, .NorthEastMenu
@@ -19,16 +19,16 @@ TwoOptionMenuStrings:
 	assert_table_length NUM_TWO_OPTION_MENUS
 
 .NoYesMenu:
-	db   "NO"
-	next "YES@"
+	db   "いいえ"
+	next "はい@"
 
 .YesNoMenu:
-	db   "YES"
-	next "NO@"
+	db   "はい"
+	next "いいえ@"
 
 .BoyGirlMenu:
-	db   "BOY"
-	next "GIRL@"
+	db   "おとこのこ"
+	next "おんなのこ@"
 
 .SouthEastMenu:
 	db   "SOUTH"
@@ -47,5 +47,5 @@ TwoOptionMenuStrings:
 	next "CANCEL@"
 
 .DifficultyMenu:
-	db   "NORMAL"
-	next "HARD@"
+	db   "ノーマル"
+	next "ハード@"

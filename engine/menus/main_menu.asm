@@ -179,13 +179,13 @@ SpecialEnterMap::
 	jp EnterMap
 
 ContinueText:
-	db "CONTINUE"
+	db "つづきから　はじめる"
 	next ""
 	; fallthrough
 
 NewGameText:
-	db   "NEW GAME"
-	next "OPTION@"
+	db   "さいしょから　はじめる"
+	next "せっていを　かえる@"
 
 DisplayContinueGameInfo:
 	xor a

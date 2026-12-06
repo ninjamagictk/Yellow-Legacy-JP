@@ -104,6 +104,7 @@ PlaceNextChar::
 	dict "<TARGET>",  PlaceMoveTargetsName
 	dict "<USER>",    PlaceMoveUsersName
 
+	rst $08 ; PlaceDakuten (日本語化: 濁点・半濁点)
 	ld [hli], a
 	call PrintLetterDelay
 

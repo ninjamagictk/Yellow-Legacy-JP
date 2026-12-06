@@ -1300,14 +1300,14 @@ _HookedMonAttackedText::
 	prompt
 
 _DifficultyText::
-    text "Select Difficulty"
+    text "むずかしさを　えらんでね"
     done
 
 _AreYouSureText::
-	text "Are you sure?"
+	text "これで　いいかな？"
 	done
 
 _BoyGirlText::
-    text "Play as a boy, or"
-    line "as a girl?"
+    text "きみは　おとこのこ？"
+    line "それとも　おんなのこ？"
     done

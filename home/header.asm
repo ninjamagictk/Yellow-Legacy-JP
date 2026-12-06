@@ -7,33 +7,48 @@ _Bankswitch::
 	ds $08 - @, 0 ; unused
 
 SECTION "rst8", ROM0[$0008]
-	rst $38
+; 日本語化: 濁点・半濁点付きの文字 ($05-$48) を、元のかな + 1行上の ﾞ/ﾟ に分けて描く。
+; PlaceNextChar から rst $08 で呼ばれる。入力 a = 文字、hl = 描画先。
+; 出力 a = 実際に描く文字。範囲外の文字はそのまま返す。$0008-$0037 に収めること。
+PlaceDakuten::
+	cp $49
+	ret nc
+	cp $05
+	ret c
+	push bc
+	ld b, "ﾞ"
+	cp $40
+	jr nc, .handakuten
+	cp $26
+	jr c, .katakana
+	add $10 ; ひらがな: $26-$3e -> $b6-$ce
+.katakana
+	add $80 ; カタカナ: $05-$1c -> $85-$9c
+.place
+	push hl
+	push af
+	ld a, l
+	sub SCREEN_WIDTH
+	ld l, a
+	jr nc, .no_borrow
+	dec h
+.no_borrow
+	ld [hl], b
+	pop af
+	pop hl
+	pop bc
+	ret
 
-	ds $10 - @, 0 ; unused
+.handakuten
+	ld b, "ﾟ"
+	cp $44
+	jr c, .handakuten_katakana
+	add $2d ; ぱ-ぽ: $44-$48 -> $ca-$ce
+.handakuten_katakana
+	add $59 ; パ-ポ: $40-$43 -> $99-$9c
+	jr .place
 
-SECTION "rst10", ROM0[$0010]
-	rst $38
-
-	ds $18 - @, 0 ; unused
-
-SECTION "rst18", ROM0[$0018]
-	rst $38
-
-	ds $20 - @, 0 ; unused
-
-SECTION "rst20", ROM0[$0020]
-	rst $38
-
-	ds $28 - @, 0 ; unused
-
-SECTION "rst28", ROM0[$0028]
-	rst $38
-
-	ds $30 - @, 0 ; unused
-
-SECTION "rst30", ROM0[$0030]
-	rst $38
-
+	assert @ <= $0038, "PlaceDakuten overflows into rst38"
 	ds $38 - @, 0 ; unused
 
 SECTION "rst38", ROM0[$0038]
