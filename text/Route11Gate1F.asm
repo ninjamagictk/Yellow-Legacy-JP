@@ -1,14 +1,14 @@
 _Route11Gate1FGuardText::
-	text "When you catch"
-	line "lots of #MON,"
-	cont "isn't it hard to"
-	cont "think up names?"
+	text "ポケモンを"
+	line "たくさん　つかまえると"
+	cont "なまえを　かんがえるのが"
+	cont "たいへん　だろう？"
 
-	para "In LAVENDER TOWN,"
-	line "there's a man who"
-	cont "rates #MON"
-	cont "nicknames."
+	para "シオンタウンに"
+	line "ニックネームを"
+	cont "しんだん　してくれる"
+	cont "ひとが　いるよ。"
 
-	para "He'll help you"
-	line "rename them too!"
+	para "なまえを　かえるのも"
+	line "てつだって　くれるぞ！"
 	done

@@ -1,40 +1,39 @@
 _Route11Gate2FOaksAideItemfinderDescriptionText::
-	text "There are items on"
-	line "the ground that"
-	cont "can't be seen."
+	text "じめんには"
+	line "めに　みえない"
+	cont "どうぐが　おちている。"
 
-	para "ITEMFINDER will"
-	line "detect an item"
-	cont "close to you."
+	para "ダウジングマシンは"
+	line "ちかくに　ある"
+	cont "どうぐに　はんのうする。"
 
-	para "It can't pinpoint"
-	line "it, so you have"
-	cont "to look yourself!"
+	para "ばしょまでは"
+	line "わからないから"
+	cont "じぶんで　さがしてね！"
 	done
 
 _Route11Gate2FLeftBinocularsSnorlaxText::
-	text "Looked into the"
-	line "binoculars."
+	text "そうがんきょうを"
+	line "のぞいた。"
 
-	para "A big #MON is"
-	line "asleep on a road!"
+	para "おおきな　ポケモンが"
+	line "みちで　ねている！"
 	done
 
 _Route11Gate2FLeftBinocularsNoSnorlaxText::
-	text "Looked into the"
-	line "binoculars."
+	text "そうがんきょうを"
+	line "のぞいた。"
 
-	para "It's a beautiful"
-	line "view!"
+	para "きれいな"
+	line "けしきだ！"
 	done
 
 _Route11Gate2FRightBinocularsText::
-	text "Looked into the"
-	line "binoculars."
+	text "そうがんきょうを"
+	line "のぞいた。"
 
-	para "The only way to"
-	line "get from CERULEAN"
-	cont "CITY to LAVENDER"
-	cont "is by way of the"
-	cont "ROCK TUNNEL."
+	para "ハナダシティから"
+	line "シオンタウンへ　いくには"
+	cont "イワヤマトンネルを"
+	cont "とおるしか　ない。"
 	done

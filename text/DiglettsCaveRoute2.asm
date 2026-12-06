@@ -1,9 +1,9 @@
 _DiglettsCaveRoute2FishingGuruText::
-	text "I went to ROCK"
-	line "TUNNEL, but it's"
-	cont "dark and scary."
+	text "イワヤマトンネルに"
+	line "いったけど"
+	cont "くらくて　こわかった。"
 
-	para "If a #MON's"
-	line "FLASH could light"
-	cont "it up..."
+	para "ポケモンの"
+	line "フラッシュで"
+	cont "あかるく　できれば⋯"
 	done

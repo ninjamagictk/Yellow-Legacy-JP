@@ -1,162 +1,164 @@
 _Route11Gambler1BattleText::
-	text "Win, lose or draw!"
+	text "かつか　まけるか"
+	line "ひきわけか！"
 	done
 
 _Route11Gambler1EndBattleText::
-	text "Atcha!"
-	line "Didn't go my way!"
+	text "あちゃー！"
+	line "ついてない！"
 	prompt
 
 _Route11Gambler1AfterBattleText::
-	text "#MON is life!"
-	line "And to live is to"
-	cont "gamble!"
+	text "ポケモンは　じんせい！"
+	line "いきるとは"
+	cont "かけること　なのさ！"
 	done
 
 _Route11Gambler2BattleText::
-	text "Competition! I"
-	line "can't get enough!"
+	text "しょうぶごとは"
+	line "やめられないぜ！"
 	done
 
 _Route11Gambler2EndBattleText::
-	text "I had"
-	line "a chance!"
+	text "チャンスは"
+	line "あったのに！"
 	prompt
 
 _Route11Gambler2AfterBattleText::
-	text "You can't be a"
-	line "coward in the"
-	cont "world of #MON!"
+	text "ポケモンの　せかいで"
+	line "おくびょうものは"
+	cont "やっていけないぜ！"
 	done
 
 _Route11Youngster1BattleText::
-	text "Let's go, but"
-	line "don't cheat!"
+	text "しょうぶだ！"
+	line "ズルは　なしだぞ！"
 	done
 
 _Route11Youngster1EndBattleText::
-	text "Huh?"
-	line "That's not right!"
+	text "あれ？"
+	line "こんな　はずじゃ！"
 	prompt
 
 _Route11Youngster1AfterBattleText::
-	text "I did my best! I"
-	line "have no regrets!"
+	text "ぜんりょくを　つくした！"
+	line "くいは　ないよ！"
 	done
 
 _Route11SuperNerd1BattleText::
-	text "Careful!"
-	line "I'm laying down"
-	cont "some cables!"
+	text "きをつけて！"
+	line "ケーブルを"
+	cont "しいてる　ところだ！"
 	done
 
 _Route11SuperNerd1EndBattleText::
-	text "That"
-	line "was electric!"
+	text "しびれる"
+	line "しょうぶだった！"
 	prompt
 
 _Route11SuperNerd1AfterBattleText::
-	text "Spread the word"
-	line "to save energy!"
+	text "みんなに　せつでんを"
+	line "よびかけてね！"
 	done
 
 _Route11Youngster2BattleText::
-	text "I just became a"
-	line "trainer! But, I"
-	cont "think I can win!"
+	text "トレーナーに"
+	line "なった　ばかり！"
+	cont "でも　かてる　きがする！"
 	done
 
 _Route11Youngster2EndBattleText::
-	text "My"
-	line "#MON couldn't!"
+	text "ぼくの　ポケモンじゃ"
+	line "むりだった！"
 	prompt
 
 _Route11Youngster2AfterBattleText5::
-	text "What do you want?"
-	line "Leave me alone!"
+	text "なんの　ようだよ？"
+	line "ほっといてよ！"
 	done
 
 _Route11Gambler3BattleText::
-	text "Fwahaha! I have"
-	line "never lost!"
+	text "フハハ！　おれは"
+	line "まけた　ことが　ない！"
 	done
 
 _Route11Gambler3EndBattleText::
-	text "My"
-	line "first loss!"
+	text "はじめての"
+	line "まけだ！"
 	prompt
 
 _Route11Gambler3AfterBattleText::
-	text "Luck of the draw!"
-	line "Just luck!"
+	text "うんだ！"
+	line "ただの　うんさ！"
 	done
 
 _Route11Gambler4BattleText::
-	text "I have never won"
-	line "before..."
+	text "おれは　いちども"
+	line "かった　ことが　ない⋯"
 	done
 
 _Route11Gambler4EndBattleText::
-	text "I saw"
-	line "this coming..."
+	text "こうなると"
+	line "おもってた⋯"
 	prompt
 
 _Route11Gambler4AfterBattleText::
-	text "It's just luck."
-	line "Luck of the draw."
+	text "うんだよ　うん。"
+	line "ただの　うんさ。"
 	done
 
 _Route11Youngster3BattleText::
-	text "I'm the best in"
-	line "my class!"
+	text "ぼくは　クラスで"
+	line "いちばん　つよいんだ！"
 	done
 
 _Route11Youngster3EndBattleText::
-	text "Darn!"
-	line "I need to make my"
-	cont "#MON stronger!"
+	text "くそっ！"
+	line "ポケモンを　もっと"
+	cont "きたえなきゃ！"
 	prompt
 
 _Route11Youngster3AfterBattleText::
-	text "There's a fat"
-	line "#MON that"
-	cont "comes down from"
-	cont "the mountains."
+	text "やまから　おりてくる"
+	line "ふとった　ポケモンが"
+	cont "いるんだ。"
 
-	para "It's strong if"
-	line "you can get it."
+	para "つかまえられたら"
+	line "つよいよ。"
 	done
 
 _Route11SuperNerd2BattleText::
-	text "Watch out for"
-	line "live wires!"
+	text "でんきの　とおってる"
+	line "せんに　きをつけろ！"
 	done
 
 _Route11SuperNerd2EndBattleText::
-	text "Whoa!"
-	line "You spark plug!"
+	text "うわっ！"
+	line "ひばなが　ちった！"
 	prompt
 
 _Route11SuperNerd2AfterBattleText::
-	text "Well, better get"
-	line "back to work."
+	text "さて　しごとに"
+	line "もどるか。"
 	done
 
 _Route11Youngster4BattleText::
-	text "My #MON should"
-	line "be ready by now!"
+	text "ぼくの　ポケモンも"
+	line "もう　じゅんび"
+	cont "できてる　はず！"
 	done
 
 _Route11Youngster4EndBattleText::
-	text "Too"
-	line "much, too young!"
+	text "まだ"
+	line "はやすぎた！"
 	prompt
 
 _Route11Youngster4AfterBattleText::
-	text "I better go find"
-	line "stronger ones!"
+	text "もっと　つよい"
+	line "ポケモンを"
+	cont "さがしに　いこう！"
 	done
 
 _Route11DiglettsCaveSignText::
-	text "DIGLETT's CAVE"
+	text "ディグダの　あな"
 	done

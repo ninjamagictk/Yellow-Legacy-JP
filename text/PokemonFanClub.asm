@@ -1,180 +1,182 @@
 _PokemonFanClubClefairyFanNormalText::
-	text "Won't you admire"
-	line "my CLEFAIRY's"
-	cont "adorable tail?"
+	text "わたしの　ピッピの"
+	line "かわいい　しっぽを"
+	cont "みて　くれない？"
 	done
 
 _PokemonFanClubClefairyFanBetterText::
-	text "Humph! My CLEFAIRY"
-	line "is twice as cute"
-	cont "as that one!"
+	text "ふん！　わたしの"
+	line "ピッピの　ほうが"
+	cont "2ばいは　かわいいわ！"
 	done
 
 _PokemonFanClubClefairyFanText::
-	text "Our CHAIRMAN's new"
-	line "hobby is taking"
-	cont "#MON photos."
+	text "かいちょうの"
+	line "あたらしい　しゅみは"
+	cont "ポケモンの　しゃしん。"
 
-	para "He gave me a nice"
-	line "PRINT of my cute"
-	cont "CLEFAIRY."
+	para "わたしの　かわいい"
+	line "ピッピの　すてきな"
+	cont "プリントを　もらったの。"
 	done
 
 _PokemonFanClubSeelFanNormalText::
-	text "I just love my"
-	line "SEEL!"
+	text "ぼく　パウワウが"
+	line "だいすき　なんだ！"
 
-	para "It squeals when I"
-	line "hug it!"
+	para "ぎゅっと　すると"
+	line "キュッて　なくんだ！"
 	done
 
 _PokemonFanClubSeelFanBetterText::
-	text "Oh dear!"
+	text "なんだって！"
 
-	para "My SEEL is far"
-	line "more attractive!"
+	para "ぼくの　パウワウの"
+	line "ほうが　ずっと"
+	cont "みりょくてきさ！"
 	done
 
 _PokemonFanClubSeelFanText::
-	text "I'm going to hook"
-	line "up the cable to"
-	cont "get a photo PRINT"
-	cont "of my SEEL!"
+	text "ケーブルを　つないで"
+	line "パウワウの　しゃしんを"
+	cont "プリント　して"
+	cont "もらうんだ！"
 	done
 
 _PokemonFanClubClefairyText::
-	text "CLEFAIRY: Pippii!"
+	text "ピッピ『ピッピー！』"
 	done
 
 _PokemonFanClubSeelText::
-	text "SEEL: Kyuoo!"
+	text "パウワウ『キュオー！』"
 	done
 
 _PokemonFanClubChairmanIntroText::
-	text "I chair the"
-	line "#MON Fan Club!"
+	text "わたしは"
+	line "ポケモンだいすきクラブの"
+	cont "かいちょうだ！"
 
-	para "I have more than"
-	line "100 #MON. I"
-	cont "love them all!"
+	para "ポケモンは　100ぴき"
+	line "いじょう　もっている。"
+	cont "みんな　だいすきだ！"
 
-	para "I'm very fussy"
-	line "when it comes to"
-	cont "#MON!"
+	para "ポケモンの　ことには"
+	line "うるさいぞ！"
 
-	para "So..."
+	para "それで⋯"
 
-	para "Did you come to"
-	line "hear me brag"
-	cont "about my #MON?"
+	para "わたしの　ポケモン"
+	line "じまんを　ききに"
+	cont "きたのかね？"
 	done
 
 _PokemonFanClubChairmanStoryText::
-	text "Good!"
-	line "Then listen up!"
+	text "よろしい！"
+	line "では　ききたまえ！"
 
-	para "My favorite"
-	line "RAPIDASH..."
+	para "わたしの　おきにいりの"
+	line "ギャロップは⋯"
 
-	para "It...cute..."
-	line "lovely...smart..."
-	cont "plus...amazing..."
-	cont "you think so?..."
-	cont "oh yes...it..."
-	cont "stunning..."
-	cont "kindly..."
-	cont "love it!"
+	para "かわいくて⋯"
+	line "すてきで⋯　かしこくて⋯"
+	cont "そのうえ⋯　すごくて⋯"
+	cont "そう　おもうだろ？⋯"
+	cont "そうとも⋯　それに⋯"
+	cont "うっとりするほど⋯"
+	cont "やさしくて⋯"
+	cont "だいすきなんだ！"
 
-	para "Hug it...when..."
-	line "sleeping...warm"
-	cont "and cuddly..."
-	cont "spectacular..."
-	cont "ravishing..."
-	cont "...Oops! Look at"
-	cont "the time! I kept"
-	cont "you too long!"
+	para "だきしめると⋯"
+	line "ねてるときは⋯"
+	cont "あったかくて⋯"
+	cont "ふかふかで⋯"
+	cont "すばらしくて⋯"
+	cont "⋯おっと！　もう"
+	cont "こんな　じかんか！"
+	cont "ひきとめて　しまったね！"
 
-	para "Thanks for hearing"
-	line "me out! I want"
-	cont "you to have this!"
+	para "きいて　くれて"
+	line "ありがとう！"
+	cont "これを　あげよう！"
 	prompt
 
 _PokemonFanClubReceivedBikeVoucherText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER>は"
+	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _PokemonFanClubExplainBikeVoucherText::
 	text_start
 
-	para "Exchange that for"
-	line "a BICYCLE!"
+	para "それを　じてんしゃと"
+	line "こうかん　できるぞ！"
 
-	para "Don't worry, my"
-	line "FEAROW will FLY"
-	cont "me anywhere!"
+	para "わたしは　オニドリルに"
+	line "どこへでも　はこんで"
+	cont "もらえるからね！"
 
-	para "So, I don't need a"
-	line "BICYCLE!"
+	para "じてんしゃは"
+	line "いらないのだ！"
 
-	para "I hope you like"
-	line "cycling!"
+	para "サイクリングを"
+	line "たのしんでくれ！"
 	done
 
 _PokemonFanClubNoStoryText::
-	text "Oh. Come back"
-	line "when you want to"
-	cont "hear my story!"
+	text "そうか。"
+	line "はなしを　ききたく"
+	cont "なったら　おいで！"
 	done
 
 _PokemonFanClubChairFinalText::
-	text "Hello, <PLAYER>!"
+	text "やあ　<PLAYER>！"
 
-	para "Did you come see"
-	line "me about my"
-	cont "#MON again?"
+	para "また　わたしの"
+	line "ポケモンの　はなしを"
+	cont "ききに　きたのかね？"
 
-	para "No? Too bad!"
+	para "ちがう？　ざんねん！"
 	done
 
 _PokemonFanClubBagFullText::
-	text "Make room for"
-	line "this!"
+	text "にもつを"
+	line "かたづけて　おいで！"
 	done
 
 FanClubChairPrintText1::
-	text "Hi there, <PLAYER>!"
-	line "Have you seen my"
-	cont "#MON photos?"
+	text "やあ　<PLAYER>！"
+	line "わたしの　ポケモンの"
+	cont "しゃしんは　みたかね？"
 
-	para "I have them framed"
-	line "up on that wall."
+	para "あの　かべに"
+	line "かざってあるんだ。"
 
-	para "Ah, I know!"
+	para "そうだ！"
 
-	para "Would you like me"
-	line "to take a photo"
-	cont "of your #MON?"
+	para "きみの　ポケモンの"
+	line "しゃしんを"
+	cont "とって　あげようか？"
 	done
 
 FanClubChairPrintText2::
-	text "No? That's really"
-	line "disappointing."
+	text "いらない？"
+	line "それは　ざんねんだ。"
 	done
 
 FanClubChairPrintText3::
-	text "OK, I'm done."
+	text "よし　とれたぞ。"
 	done
 
 FanClubChairPrintText4::
-	text "Maybe we won't"
-	line "PRINT this now."
+	text "プリントは"
+	line "また　こんどに　しよう。"
 	done
 
 _PokemonFanClubReceptionistText::
-	text "Our CHAIRMAN is"
-	line "very vocal about"
-	cont "#MON."
+	text "うちの　かいちょうは"
+	line "ポケモンの　はなしに"
+	cont "なると　とまらないの。"
 	done

@@ -1,8 +1,9 @@
 _DiglettsCaveRoute11GamblerText::
-	text "What a surprise!"
-	line "DIGLETTs dug this"
-	cont "long tunnel!"
+	text "おどろいたね！"
+	line "ディグダが　この"
+	cont "ながい　トンネルを"
+	cont "ほったんだ！"
 
-	para "It goes right to"
-	line "VIRIDIAN CITY!"
+	para "トキワシティまで"
+	line "つづいてるぞ！"
 	done
