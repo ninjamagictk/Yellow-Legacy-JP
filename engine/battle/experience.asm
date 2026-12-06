@@ -454,7 +454,7 @@ AnimateEXPBarAgain:
 	xor a
 	ld [wEXPBarPixelLength], a
 	coord hl, 17, 11
-	ld a, $c0
+	ld a, $63 ; 日本語化: 経験値バーは HP バーの画像 ($63 空 - $6b 満タン) で描く
 	ld c, $08
 .loop
 	ld [hld], a
@@ -480,7 +480,7 @@ AnimateEXPBar:
 	coord hl, 17, 11
 .loop1
 	ld a, [hl]
-	cp $c8
+	cp $6b ; 満タン
 	jr nz, .loop2
 	dec hl
 	dec c

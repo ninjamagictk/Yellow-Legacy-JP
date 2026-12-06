@@ -39,18 +39,11 @@ LoadHpBarAndStatusTilePatterns::
 	ld de, vChars2 tile $62
 	ld bc, HpBarAndStatusGraphicsEnd - HpBarAndStatusGraphics
 	ld a, BANK(HpBarAndStatusGraphics)
-	call FarCopyData ; if LCD is off, transfer all at once
-	ld hl, EXPBarGraphics
-	ld de, vChars1 tile $40
-	ld bc, EXPBarGraphicsEnd - EXPBarGraphics
-	ld a, BANK(EXPBarGraphics)
 	jp FarCopyData ; if LCD is off, transfer all at once
+	; 日本語化: 経験値バー専用の画像は読み込まない。英語版で空いていた $C0-$C8 は、
+	; 日本語フォントでは た〜ね の位置になるため。経験値バーは HP バーの画像で描く。
 .on
 	ld de, HpBarAndStatusGraphics
 	ld hl, vChars2 tile $62
 	lb bc, BANK(HpBarAndStatusGraphics), (HpBarAndStatusGraphicsEnd - HpBarAndStatusGraphics) / $10
-	call CopyVideoData ; if LCD is on, transfer during V-blank
-	ld hl, EXPBarGraphics
-	ld de, vChars1 tile $40
-	lb bc, BANK(EXPBarGraphics), (EXPBarGraphicsEnd - EXPBarGraphics) / $10
 	jp CopyVideoData ; if LCD is on, transfer during V-blank

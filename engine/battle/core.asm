@@ -2180,12 +2180,12 @@ DisplayBattleMenu::
 	ld bc, NAME_LENGTH
 	call CopyData
 ; the following simulates the keystrokes by drawing menus on screen
-	hlcoord 9, 14
+	hlcoord 8, 14
 	ld [hl], "▶"
 	ld c, 20
 	call DelayFrames
 	ld [hl], " "
-	hlcoord 9, 16
+	hlcoord 8, 16
 	ld [hl], "▶"
 	ld c, 20
 	call DelayFrames
@@ -2212,9 +2212,9 @@ DisplayBattleMenu::
 	ld a, " "
 	jr z, .safariLeftColumn
 ; put cursor in left column for normal battle menu (i.e. when it's not a Safari battle)
-	ldcoord_a 15, 14 ; clear upper cursor position in right column
-	ldcoord_a 15, 16 ; clear lower cursor position in right column
-	ld b, $9 ; top menu item X
+	ldcoord_a 14, 14 ; clear upper cursor position in right column
+	ldcoord_a 14, 16 ; clear lower cursor position in right column
+	ld b, $8 ; top menu item X
 	jr .leftColumn_WaitForInput
 .safariLeftColumn
 	ldcoord_a 13, 14
@@ -2245,9 +2245,9 @@ DisplayBattleMenu::
 	ld a, " "
 	jr z, .safariRightColumn
 ; put cursor in right column for normal battle menu (i.e. when it's not a Safari battle)
-	ldcoord_a 9, 14 ; clear upper cursor position in left column
-	ldcoord_a 9, 16 ; clear lower cursor position in left column
-	ld b, $f ; top menu item X
+	ldcoord_a 8, 14 ; clear upper cursor position in left column
+	ldcoord_a 8, 16 ; clear lower cursor position in left column
+	ld b, $e ; top menu item X
 	jr .rightColumn_WaitForInput
 .safariRightColumn
 	ldcoord_a 1, 14 ; clear upper cursor position in left column
@@ -2653,46 +2653,43 @@ MoveSelectionMenu:
 	ret
 
 .writemoves
+; 日本語化: 濁点を1行上に描くため、技名は1行おきに並べる（英語版は詰めて並べる）
 	ld de, wMovesString
-	ldh a, [hUILayoutFlags]
-	set 2, a
-	ldh [hUILayoutFlags], a
-	call PlaceString
-	ldh a, [hUILayoutFlags]
-	res 2, a
-	ldh [hUILayoutFlags], a
-	ret
+	jp PlaceString
 
 .regularmenu
 	call AnyMoveToSelect
 	ret z
 	ld hl, wBattleMonMoves
 	call .loadmoves
-	hlcoord 4, 12
-	lb bc, 4, 14
+	; 日本語化: 枠を縦に倍の高さにする（8行目から17行目）。自分の HP 表示に重なるが、
+	; 技を選んだあとに LoadScreenTilesFromBuffer1 と DrawHUDsAndHPBars で元に戻る。
+	hlcoord 4, 8
+	lb bc, 8, 14
 	di ; out of pure coincidence, it is possible for vblank to occur between the di and ei
 	   ; so it is necessary to put the di ei block to not cause tearing
 	call TextBoxBorder
-	hlcoord 4, 12
+	hlcoord 4, 8
 	ld [hl], "─"
-	hlcoord 10, 12
+	hlcoord 10, 8
 	ld [hl], "┘"
 	ei
-	hlcoord 6, 13
+	hlcoord 6, 10
 	call .writemoves
 	ld b, $5
-	ld a, $c
+	ld a, 8 ; 1つ目の技の行 (10) - 2
 	jr .menuset
 .mimicmenu
 	ld hl, wEnemyMonMoves
 	call .loadmoves
-	hlcoord 0, 7
-	lb bc, 4, 14
+	; 日本語化: ものまね用。縦に倍の高さにして画面上側（2行目から11行目）に置く
+	hlcoord 0, 2
+	lb bc, 8, 14
 	call TextBoxBorder
-	hlcoord 2, 8
+	hlcoord 2, 4
 	call .writemoves
 	ld b, $1
-	ld a, $7
+	ld a, 2 ; 1つ目の技の行 (4) - 2
 	jr .menuset
 .relearnmenu
 	ld a, [wWhichPokemon]
@@ -2700,13 +2697,14 @@ MoveSelectionMenu:
 	ld bc, wPartyMon2 - wPartyMon1
 	call AddNTimes
 	call .loadmoves
-	hlcoord 4, 7
-	lb bc, 4, 14
+	; 日本語化: ポイントアップなどで技を選ぶとき。縦に倍の高さにして画面上側に置く
+	hlcoord 4, 2
+	lb bc, 8, 14
 	call TextBoxBorder
-	hlcoord 6, 8
+	hlcoord 6, 4
 	call .writemoves
 	ld b, $5
-	ld a, $7
+	ld a, 2 ; 1つ目の技の行 (4) - 2
 .menuset
 	ld hl, wTopMenuItemY
 	ld [hli], a ; wTopMenuItemY
@@ -2774,17 +2772,13 @@ SelectMenuItem:
 	ld a, [wMenuItemToSwap]
 	and a
 	jr z, .select
-	hlcoord 5, 13
+	hlcoord 5, 10
 	dec a
-	ld bc, SCREEN_WIDTH
+	ld bc, 2 * SCREEN_WIDTH
 	call AddNTimes
 	ld [hl], "▷"
 .select
-	ld hl, hUILayoutFlags
-	set 1, [hl]
-	call HandleMenuInput
-	ld hl, hUILayoutFlags
-	res 1, [hl]
+	call HandleMenuInput ; 日本語化: カーソルは1行おき（英語版は hUILayoutFlags のビット1で詰めていた）
 	bit BIT_D_UP, a
 	jp nz, SelectMenuItem_CursorUp
 	bit BIT_D_DOWN, a
@@ -3080,7 +3074,9 @@ ENDC
 PrintMenuItem:
 	xor a
 	ldh [hAutoBGTransferEnabled], a
-	hlcoord 0, 8
+	; 日本語化: 技の一覧の枠が高くなったので、情報欄は4行目から8行目に置く。
+	; 6行目に「タイプ／○○」、7行目に PP。5行目は濁点用に空けておく。
+	hlcoord 0, 4
 	lb bc, 3, 9
 	call TextBoxBorder
 	ld a, [wPlayerDisabledMove]
@@ -3092,7 +3088,7 @@ PrintMenuItem:
 	ld a, [wCurrentMenuItem]
 	cp b
 	jr nz, .notDisabled
-	hlcoord 1, 10
+	hlcoord 1, 6
 	ld de, DisabledText
 	call PlaceString
 	jr .moveDisabled
@@ -3124,27 +3120,27 @@ PrintMenuItem:
 	and $3f
 	ld [wcd6d], a
 ; print TYPE/<type> and <curPP>/<maxPP>
-	hlcoord 1, 9
+	hlcoord 1, 6
 	ld de, TypeText
 	call PlaceString
-	hlcoord 1, 11
+	hlcoord 1, 7
 	ld a, "<BOLD_P>"
 	ld [hli], a
 	ld [hl], "<BOLD_P>"
-	hlcoord 7, 11
+	hlcoord 7, 7
 	ld [hl], "/"
-	hlcoord 5, 9
+	hlcoord 4, 6
 	ld [hl], "/"
-	hlcoord 5, 11
+	hlcoord 5, 7
 	ld de, wcd6d
 	lb bc, 1, 2
 	call PrintNumber
-	hlcoord 8, 11
+	hlcoord 8, 7
 	ld de, wMaxPP
 	lb bc, 1, 2
 	call PrintNumber
 	call GetCurrentMove
-	hlcoord 2, 10
+	hlcoord 5, 6
 	predef PrintMoveType
 .moveDisabled
 	ld a, $1
@@ -3155,7 +3151,7 @@ DisabledText:
 	db "つかえない！@"
 
 TypeText:
-	db "TYPE@"
+	db "タイプ@"
 
 SelectEnemyMove:
 	ld a, [wLinkState]
@@ -7055,7 +7051,7 @@ PrintEXPBar:
 	jr .loop
 .skip
 	ld b, a
-	ld a, $c0
+	ld a, $63 ; 日本語化: 経験値バーは HP バーの画像で描く（$c0 はひらがなの位置）
 	add c
 .loop2
 	ld [hld], a
@@ -7064,7 +7060,7 @@ PrintEXPBar:
 	ld a, b
 	and a
 	jr nz, .loop
-	ld a, $c0
+	ld a, $63
 	jr .loop2
 
 CalcEXPBarPixelLength:
