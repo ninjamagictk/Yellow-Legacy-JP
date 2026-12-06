@@ -1,69 +1,73 @@
 _SSAnneKitchenCook1Text::
-	text "You, mon petit!"
-	line "We're busy here!"
-	cont "Out of the way!"
+	text "モン　プチ！"
+	line "いそがしいんだ！"
+	cont "どいた　どいた！"
 	done
 
 _SSAnneKitchenCook2Text::
-	text "I saw an odd ball"
-	line "in the trash."
+	text "ゴミばこに"
+	line "へんな　ボールが"
+	cont "あったよ。"
 	done
 
 _SSAnneKitchenCook3Text::
-	text "I'm so busy I'm"
-	line "getting dizzy!"
+	text "いそがしすぎて"
+	line "めが　まわりそうだ！"
 	done
 
 _SSAnneKitchenCook4Text::
-	text "Hum-de-hum-de-"
-	line "ho..."
+	text "ふんふん　ふーん"
+	line "ふふーん⋯"
 
-	para "I peel spuds"
-	line "every day!"
-	cont "Hum-hum..."
+	para "まいにち"
+	line "じゃがいもの"
+	cont "かわむきさ！"
+	cont "ふんふーん⋯"
 	done
 
 _SSAnneKitchenCook5Text::
-	text "Did you hear about"
-	line "SNORLAX?"
+	text "カビゴンの　はなしを"
+	line "きいた　ことある？"
 
-	para "All it does is"
-	line "eat and sleep!"
+	para "たべて　ねる"
+	line "だけ　なんだって！"
 	done
 
 _SSAnneKitchenCook6Text::
-	text "Snivel...Sniff..."
+	text "ぐすっ⋯　ぐすん⋯"
 
-	para "I only get to"
-	line "peel onions..."
-	cont "Snivel..."
+	para "たまねぎを"
+	line "むかされて　ばかり⋯"
+	cont "ぐすっ⋯"
 	done
 
 _SSAnneKitchenCook7MainCourseIsText::
-	text "Er-hem! Indeed I"
-	line "am le CHEF!"
+	text "オホン！　いかにも"
+	line "わたしが　シェフ！"
 
-	para "Le main course is"
+	para "ほんじつの"
+	line "メインディッシュは"
 	prompt
 
 SSAnneKitchenCook7SalmonDuSaladText::
-	text "Salade de Salmon!"
+	text "サーモンの　サラダ！"
 
-	para "Les guests may"
-	line "gripe it's fish"
-	cont "again, however!"
+	para "また　さかなかと"
+	line "おきゃくさまに"
+	cont "いわれそうだが！"
 	done
 
 SSAnneKitchenCook7EelsAuBarbecueText::
-	text "Eels au Barbecue!"
+	text "ウナギの　バーベキュー！"
 
-	para "Les guests will"
-	line "mutiny, I fear."
+	para "おきゃくさまが"
+	line "はんらんを　おこさないか"
+	cont "しんぱいだ。"
 	done
 
 SSAnneKitchenCook7PrimeBeefSteakText::
-	text "Prime Beef Steak!"
+	text "ビーフステーキ！"
 
-	para "But, have I enough"
-	line "fillets du beef?"
+	para "でも　ヒレにくは"
+	line "たりるだろうか？"
 	done

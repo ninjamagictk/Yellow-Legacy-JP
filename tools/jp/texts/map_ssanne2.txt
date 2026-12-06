@@ -1,0 +1,337 @@
+# サントアンヌごう　3かい・ちか・かんぱん・せんちょうしつ・ちゅうぼう
+@@ text/SSAnne3F.asm
+_SSAnne3FSailorText::
+	text "うちの　せんちょうは"
+	line "けんの　たつじん！"
+
+	para "ポケモンに"
+	line "いあいぎりも"
+	cont "おしえて　くれるんだ！"
+	done
+
+@@ text/SSAnneB1FRooms.asm
+_SSAnneB1FRoomsMachokeText::
+	text "ゴーリキー『グオッ！"
+	line "ゴゴッ！』@"
+	text_end
+
+_SSAnneB1FRoomsSailor1BattleText::
+	text "ふなのりは"
+	line "けんかっぱやいって"
+	cont "いうだろ！"
+	done
+
+_SSAnneB1FRoomsSailor1EndBattleText::
+	text "よし！"
+	line "いい　しょうぶだった！"
+	prompt
+
+_SSAnneB1FRoomsSailor1AfterBattleText::
+	text "ハハ！　きみも"
+	line "ふなのりに　ならないか？"
+	done
+
+_SSAnneB1FRoomsSailor2BattleText::
+	text "ふなのりの"
+	line "プライドに　かけて！"
+	done
+
+_SSAnneB1FRoomsSailor2EndBattleText::
+	text "きみの　きはくに"
+	line "しずめられた！"
+	prompt
+
+_SSAnneB1FRoomsSailor2AfterBattleText::
+	text "クチバシティの"
+	line "つりめいじんには"
+	cont "あったかい？"
+	done
+
+_SSAnneB1FRoomsSailor3BattleText::
+	text "ふなのりだって"
+	line "ポケモンを　もってるぞ！"
+	done
+
+_SSAnneB1FRoomsSailor3EndBattleText::
+	text "うん"
+	line "わるくないな。"
+	prompt
+
+_SSAnneB1FRoomsSailor3AfterBattleText::
+	text "おれたちの　ポケモンは"
+	line "みんな　うみで"
+	cont "つかまえたんだ！"
+	done
+
+_SSAnneB1FRoomsSailor4BattleText::
+	text "きみみたいな　げんきな"
+	line "こどもは　すきだぜ！@"
+	text_end
+
+_SSAnneB1FRoomsSailor4EndBattleText::
+	text "くそっ！"
+	line "まけた！"
+	prompt
+
+_SSAnneB1FRoomsSailor4AfterBattleText::
+	text "うみの　ポケモンは"
+	line "ふかい　ところに　いる。"
+	cont "つりざおが　いるぞ！"
+	done
+
+_SSAnneB1FRoomsSailor5BattleText::
+	text "まけたら"
+	line "うみに　つきおとして"
+	cont "やるからな！"
+	done
+
+_SSAnneB1FRoomsSailor5EndBattleText::
+	text "くそっ！"
+	line "こどもに　まけた！"
+	prompt
+
+_SSAnneB1FRoomsSailor5AfterBattleText::
+	text "ときどき　クラゲが"
+	line "ふねに　ながれこんで"
+	cont "くるんだ。"
+	done
+
+_SSAnneB1FRoomsFisherBattleText::
+	text "やあ　みない　かおだね！"
+	line "ちょっと　はなそうよ！"
+
+	para "おれの　ポケモンは"
+	line "みんな　うみの"
+	cont "ポケモンだ！"
+	done
+
+_SSAnneB1FRoomsFisherEndBattleText::
+	text "くそっ！"
+	line "にがした！"
+	prompt
+
+_SSAnneB1FRoomsFisherAfterBattleText::
+	text "きみを　じょしゅに"
+	line "しようと"
+	cont "おもってたのに！"
+	done
+
+_SSAnneB1FRoomsSuperNerdText::
+	text "あいぼうの"
+	line "ゴーリキーは"
+	cont "すごい　ちからもち！"
+
+	para "かいりきで"
+	line "おおきな　いわも"
+	cont "うごかせるんだ！"
+	done
+
+@@ text/SSAnneBow.asm
+_SSAnneBowSuperNerdText::
+	text "パーティは　おわった。"
+	line "ふねは　まもなく"
+	cont "しゅっこう　するよ。"
+	done
+
+_SSAnneBowSailor1Text::
+	text "かんぱんの"
+	line "そうじは　たいへんだ！"
+	done
+
+_SSAnneBowCooltrainerMText::
+	text "うっ　きもちわるい。"
+
+	para "そとの　くうきを"
+	line "すいに　きたんだ。"
+	done
+
+_SSAnneBowSailor2BattleText::
+	text "よう　きょうだい！"
+
+	para "いっちょう"
+	line "おどろうぜ！"
+	done
+
+_SSAnneBowSailor2EndBattleText::
+	text "やるじゃ"
+	line "ないか！"
+	prompt
+
+_SSAnneBowSailor2AfterBattleText::
+	text "ポケモンって"
+	line "なんしゅるい"
+	cont "いると　おもう？"
+	done
+
+_SSAnneBowSailor3BattleText::
+	text "おーい！"
+	line "ふなよい　したのか？"
+	done
+
+_SSAnneBowSailor3EndBattleText::
+	text "ちょっと"
+	line "ゆだん　しただけだ！"
+	prompt
+
+_SSAnneBowSailor3AfterBattleText::
+	text "おやじは　ポケモンは"
+	line "100しゅるい　いると"
+	cont "いってたけど"
+	cont "もっと　いると　おもう。"
+	done
+
+_SSAnneBowSuperNerd1Text::
+	text "これも"
+	line "ゲームの　うちさ！"
+	prompt
+
+_SSAnneBowSuperNerd2Text::
+	text "500円　てにいれた！"
+	done
+
+_SSAnneBowSuperNerd3Text::
+	text "これも"
+	line "ゲームの　うちさ！"
+	done
+
+@@ text/SSAnneCaptainsRoom.asm
+_SSAnneCaptainsRoomRubCaptainsBackText::
+	text "せんちょう『ううっ⋯"
+	line "きぶんが　わるい⋯"
+	cont "うっぷ！　ふなよいだ⋯』"
+
+	para "<PLAYER>は"
+	line "せんちょうの　せなかを"
+	cont "さすった！"
+
+	para "さすさす⋯"
+	line "さすさす⋯@"
+	text_end
+
+_SSAnneCaptainsRoomCaptainIFeelMuchBetterText::
+	text "せんちょう『ふう！"
+	line "ありがとう！"
+	cont "すっかり　よくなった！"
+
+	para "わしの　いあいぎりを"
+	line "みたいのかね？"
+
+	para "ぐあいが　よければ"
+	line "みせて　やるのだが⋯"
+
+	para "そうだ！"
+	line "これを　あげよう！"
+
+	para "ポケモンに"
+	line "おしえれば　いつでも"
+	cont "いあいぎりが"
+	cont "みられるぞ！』"
+	prompt
+
+_SSAnneCaptainsRoomCaptainReceivedHM01Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_SSAnneCaptainsRoomCaptainNotSickAnymoreText::
+	text "せんちょう『ふう！"
+
+	para "ふなよいも"
+	line "なおったし"
+	cont "そろそろ　しゅっこうだ。』"
+	done
+
+_SSAnneCaptainsRoomCaptainHM01NoRoomText::
+	text "おや！　にもつが"
+	line "いっぱいの　ようだな！"
+	done
+
+_SSAnneCaptainsRoomTrashText::
+	text "うえっ！"
+	line "みなきゃ　よかった！"
+	done
+
+_SSAnneCaptainsRoomSeasickBookText::
+	text "ふなよいに"
+	line "かつ　ほうほう⋯"
+	cont "せんちょうが"
+	cont "よんでいる　ほんだ！"
+	done
+
+@@ text/SSAnneKitchen.asm
+_SSAnneKitchenCook1Text::
+	text "モン　プチ！"
+	line "いそがしいんだ！"
+	cont "どいた　どいた！"
+	done
+
+_SSAnneKitchenCook2Text::
+	text "ゴミばこに"
+	line "へんな　ボールが"
+	cont "あったよ。"
+	done
+
+_SSAnneKitchenCook3Text::
+	text "いそがしすぎて"
+	line "めが　まわりそうだ！"
+	done
+
+_SSAnneKitchenCook4Text::
+	text "ふんふん　ふーん"
+	line "ふふーん⋯"
+
+	para "まいにち"
+	line "じゃがいもの"
+	cont "かわむきさ！"
+	cont "ふんふーん⋯"
+	done
+
+_SSAnneKitchenCook5Text::
+	text "カビゴンの　はなしを"
+	line "きいた　ことある？"
+
+	para "たべて　ねる"
+	line "だけ　なんだって！"
+	done
+
+_SSAnneKitchenCook6Text::
+	text "ぐすっ⋯　ぐすん⋯"
+
+	para "たまねぎを"
+	line "むかされて　ばかり⋯"
+	cont "ぐすっ⋯"
+	done
+
+_SSAnneKitchenCook7MainCourseIsText::
+	text "オホン！　いかにも"
+	line "わたしが　シェフ！"
+
+	para "ほんじつの"
+	line "メインディッシュは"
+	prompt
+
+SSAnneKitchenCook7SalmonDuSaladText::
+	text "サーモンの　サラダ！"
+
+	para "また　さかなかと"
+	line "おきゃくさまに"
+	cont "いわれそうだが！"
+	done
+
+SSAnneKitchenCook7EelsAuBarbecueText::
+	text "ウナギの　バーベキュー！"
+
+	para "おきゃくさまが"
+	line "はんらんを　おこさないか"
+	cont "しんぱいだ。"
+	done
+
+SSAnneKitchenCook7PrimeBeefSteakText::
+	text "ビーフステーキ！"
+
+	para "でも　ヒレにくは"
+	line "たりるだろうか？"
+	done

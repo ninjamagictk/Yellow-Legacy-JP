@@ -1,0 +1,316 @@
+# サントアンヌごう　1かい・2かい
+@@ text/SSAnne1F.asm
+_SSAnne1FWaiterText::
+	text "ボンジュール！"
+	line "わたくし　この　ふねの"
+	cont "ギャルソンで　ございます！"
+
+	para "なんなりと"
+	line "おもうしつけ"
+	cont "くださいませ！"
+
+	para "おや！　むくちな"
+	line "おかた　ですな！"
+	done
+
+_SSAnne1FSailorText::
+	text "おきゃくさんたちが"
+	line "そわそわ　してる！"
+
+	para "たいくつ　している"
+	line "ひとに　しょうぶを"
+	cont "いどまれる　かもな！"
+	done
+
+@@ text/SSAnne1FRooms.asm
+_SSAnne1FRoomsWigglytuffText::
+	text "プクリン『プップ"
+	line "ププー！』@"
+	text_end
+
+_SSAnne1FRoomsGentleman1BattleText::
+	text "わたしは　いつも"
+	line "ひとりたび！"
+
+	para "ポケモンだけが"
+	line "ともだち　なのだ！"
+	done
+
+_SSAnne1FRoomsGentleman1EndBattleText::
+	text "おお"
+	line "わが　ともよ⋯"
+	prompt
+
+_SSAnne1FRoomsGentleman1AfterBattleText::
+	text "ともだちは"
+	line "たいせつに　しなさい！"
+	done
+
+_SSAnne1FRoomsGentleman2BattleText::
+	text "こぞうめ！　かってに"
+	line "はいって　くるとは！"
+	done
+
+_SSAnne1FRoomsGentleman2EndBattleText::
+	text "ふん！"
+	line "しつれいな　こどもだ！"
+	prompt
+
+_SSAnne1FRoomsGentleman2AfterBattleText::
+	text "ひとりに　してくれ！"
+	line "でていけ！"
+	done
+
+_SSAnne1FRoomsYoungsterBattleText::
+	text "ぼく　ポケモンが"
+	line "だいすき！　きみは？"
+	done
+
+_SSAnne1FRoomsYoungsterEndBattleText::
+	text "わあ！"
+	line "すごいね！"
+	prompt
+
+_SSAnne1FRoomsYoungsterAfterBattleText::
+	text "ともだちに"
+	line "なって　くれる？"
+
+	para "そしたら　ポケモンを"
+	line "こうかん　できるね！"
+	done
+
+_SSAnne1FRoomsCooltrainerFBattleText::
+	text "この　ポケモンたちは"
+	line "せかいじゅうから"
+	cont "あつめたのよ！"
+	done
+
+_SSAnne1FRoomsCooltrainerFEndBattleText::
+	text "そんな！"
+	line "せかいを　まわって"
+	cont "あつめたのに！"
+	prompt
+
+_SSAnne1FRoomsCooltrainerFAfterBattleText::
+	text "わたしの　かわいい"
+	line "ポケモンたちが！"
+
+	para "ポケモンセンターで"
+	line "かいふく　させて"
+	cont "ちょうだい！"
+	done
+
+_SSAnne1FRoomsGirl1Text::
+	text "ルームサービス？"
+	line "チェリーパイを"
+	cont "おねがい！"
+	done
+
+_SSAnne1FRoomsMiddleAgedManText::
+	text "ふねの　たびは"
+	line "ゆうがで　くつろげるね！"
+	done
+
+_SSAnne1FRoomsLittleGirlText::
+	text "わたし　いつも"
+	line "プクリンと"
+	cont "いっしょに　たびするの！"
+	done
+
+_SSAnne1FRoomsGirl2Text::
+	text "わたしたち"
+	line "せかいいっしゅう"
+	cont "ちゅうなの。"
+	done
+
+_SSAnne1FRoomsGentleman3Text::
+	text "しっ！　わたしは"
+	line "こくさいけいさつの"
+	cont "そうさかんだ！"
+
+	para "ロケットだんを"
+	line "おっている！"
+	done
+
+@@ text/SSAnne2F.asm
+_SSAnne2FWaiterText::
+	text "この　ふねは"
+	line "トレーナーの　ための"
+	cont "ごうかきゃくせん！"
+
+	para "みなとに　つくたび"
+	line "トレーナーを　まねいて"
+	cont "パーティを　ひらくのです！"
+	done
+
+_SSAnne2FRivalText::
+	text "<RIVAL>『ボンジュール！"
+	line "<PLAYER>！"
+
+	para "こんな　ところで"
+	line "あうとはな！"
+
+	para "<PLAYER>　おまえ"
+	line "ほんとに"
+	cont "しょうたい　されたのか？"
+
+	para "ずかんは"
+	line "どうなってる？"
+
+	para "おれは　もう"
+	line "40しゅるい　つかまえたぜ！"
+
+	para "ポケモンは"
+	line "どこにでも　いるんだ！"
+
+	para "くさむらを"
+	line "はいまわって　みな！』"
+	done
+
+_SSAnne2FRivalDefeatedText::
+	text "ふん！"
+
+	para "いちおう　ポケモンは"
+	line "そだててる　みたいだな！"
+	prompt
+
+_SSAnne2FRivalVictoryText::
+	text "<PLAYER>！"
+	line "ふなよい　でもしたか？"
+
+	para "しっかり　しろよ！"
+	prompt
+
+_SSAnne2FRivalCutMasterText::
+	text "<RIVAL>『この　ふねに"
+	line "いあいぎりの　めいじんが"
+	cont "いるって　きいたんだ。"
+
+	para "でも　ただの"
+	line "ふなよいした"
+	cont "じいさん　だったぜ！"
+
+	para "でも　いあいぎりは"
+	line "ほんとに　べんりだ！"
+
+	para "あって　みろよ！"
+	line "あばよ！』"
+	done
+
+@@ text/SSAnne2FRooms.asm
+_SSAnne2FRoomsGentleman3Text::
+	text "いろいろ　たびを"
+	line "してきたが"
+	cont "こんなふうに　ねむる"
+	cont "ポケモンは　はじめてだ！"
+
+	para "こんな　かんじ"
+	line "だったよ！"
+	prompt
+
+_SSAnne2FRoomsGentleman4Text::
+	text "うむ　ひとを　のせて"
+	line "みずの　うえを　わたる"
+	cont "ポケモンを"
+	cont "みたことが　ある！"
+	done
+
+_SSAnne2FRoomsGrampsText::
+	text "ポケモンは"
+	line "いあいぎりで"
+	cont "ほそい　きを"
+	cont "きる　ことが　できる。"
+	done
+
+_SSAnne2FRoomsGentleman1BattleText::
+	text "わかものと"
+	line "たたかうと"
+	cont "わかがえる　のだ。"
+	done
+
+_SSAnne2FRoomsGentleman1EndBattleText::
+	text "いい"
+	line "しょうぶだった！"
+	cont "わかがえったよ！"
+	prompt
+
+_SSAnne2FRoomsGentleman1AfterBattleText::
+	text "15ねん　まえなら"
+	line "かっていたのだが！"
+	done
+
+_SSAnne2FRoomsFisherBattleText::
+	text "おれが　つりあげた"
+	line "ポケモンを　みてくれ！"
+	done
+
+_SSAnne2FRoomsFisherEndBattleText::
+	text "もう"
+	line "てだまが　ない！"
+	prompt
+
+_SSAnne2FRoomsFisherAfterBattleText::
+	text "パーティ？"
+
+	para "ふねの　パーティなら"
+	line "もう　おわってる"
+	cont "ころだな。"
+	done
+
+_SSAnne2FRoomsGentleman2BattleText::
+	text "つよい　ポケモンと"
+	line "めずらしい　ポケモン"
+	cont "どっちが　すきかね？"
+	done
+
+_SSAnne2FRoomsGentleman2EndBattleText::
+	text "けいい"
+	line "を　ひょうするよ！"
+	prompt
+
+_SSAnne2FRoomsGentleman2AfterBattleText::
+	text "わたしは　つよくて"
+	line "めずらしい　ポケモンが"
+	cont "すきだ。"
+	done
+
+_SSAnne2FRoomsCooltrainerFBattleText::
+	text "パーティでは"
+	line "みかけなかったわね。"
+	done
+
+_SSAnne2FRoomsCooltrainerFEndBattleText::
+	text "もう"
+	line "おてやわらかに！"
+	prompt
+
+_SSAnne2FRoomsCooltrainerFAfterBattleText::
+	text "あなたの　つよい"
+	line "ポケモン　すてき！"
+	done
+
+_SSAnne2FRoomsGentleman5Text::
+	text "セキチクシティの"
+	line "サファリゾーンへは"
+	cont "いったかね？"
+
+	para "めずらしい　ポケモンが"
+	line "たくさん　いたよ！"
+	done
+
+_SSAnne2FRoomsLittleBoyText::
+	text "ぼくと　パパは"
+	line "サファリゾーンが"
+	cont "だいすき！"
+	done
+
+_SSAnne2FRoomsBrunetteGirlText::
+	text "せんちょうさん"
+	line "すごく　かおいろが"
+	cont "わるかったわ！"
+	done
+
+_SSAnne2FRoomsBeautyText::
+	text "ふなよい　する　ひとが"
+	line "おおいんですって！"
+	done

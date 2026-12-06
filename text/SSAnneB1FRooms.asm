@@ -1,114 +1,115 @@
 _SSAnneB1FRoomsMachokeText::
-	text "MACHOKE: Gwoh!"
-	line "Goggoh!@"
+	text "ゴーリキー『グオッ！"
+	line "ゴゴッ！』@"
 	text_end
 
 _SSAnneB1FRoomsSailor1BattleText::
-	text "You know what they"
-	line "say about sailors"
-	cont "and fighting!"
+	text "ふなのりは"
+	line "けんかっぱやいって"
+	cont "いうだろ！"
 	done
 
 _SSAnneB1FRoomsSailor1EndBattleText::
-	text "Right!"
-	line "Good fight, mate!"
+	text "よし！"
+	line "いい　しょうぶだった！"
 	prompt
 
 _SSAnneB1FRoomsSailor1AfterBattleText::
-	text "Haha! Want to be"
-	line "a sailor, mate?"
+	text "ハハ！　きみも"
+	line "ふなのりに　ならないか？"
 	done
 
 _SSAnneB1FRoomsSailor2BattleText::
-	text "My sailor's pride"
-	line "is at stake!"
+	text "ふなのりの"
+	line "プライドに　かけて！"
 	done
 
 _SSAnneB1FRoomsSailor2EndBattleText::
-	text "Your"
-	line "spirit sank me!"
+	text "きみの　きはくに"
+	line "しずめられた！"
 	prompt
 
 _SSAnneB1FRoomsSailor2AfterBattleText::
-	text "Did you see the"
-	line "FISHING GURU in"
-	cont "VERMILION CITY?"
+	text "クチバシティの"
+	line "つりめいじんには"
+	cont "あったかい？"
 	done
 
 _SSAnneB1FRoomsSailor3BattleText::
-	text "Us sailors have"
-	line "#MON too!"
+	text "ふなのりだって"
+	line "ポケモンを　もってるぞ！"
 	done
 
 _SSAnneB1FRoomsSailor3EndBattleText::
-	text "OK, "
-	line "you're not bad."
+	text "うん"
+	line "わるくないな。"
 	prompt
 
 _SSAnneB1FRoomsSailor3AfterBattleText::
-	text "We caught all our"
-	line "#MON while"
-	cont "out at sea!"
+	text "おれたちの　ポケモンは"
+	line "みんな　うみで"
+	cont "つかまえたんだ！"
 	done
 
 _SSAnneB1FRoomsSailor4BattleText::
-	text "I like feisty"
-	line "kids like you!@"
+	text "きみみたいな　げんきな"
+	line "こどもは　すきだぜ！@"
 	text_end
 
 _SSAnneB1FRoomsSailor4EndBattleText::
-	text "Argh!"
-	line "Lost it!"
+	text "くそっ！"
+	line "まけた！"
 	prompt
 
 _SSAnneB1FRoomsSailor4AfterBattleText::
-	text "Sea #MON live"
-	line "in deep water."
-	cont "You'll need a ROD!"
+	text "うみの　ポケモンは"
+	line "ふかい　ところに　いる。"
+	cont "つりざおが　いるぞ！"
 	done
 
 _SSAnneB1FRoomsSailor5BattleText::
-	text "Matey, you're"
-	line "walking the plank"
-	cont "if you lose!"
+	text "まけたら"
+	line "うみに　つきおとして"
+	cont "やるからな！"
 	done
 
 _SSAnneB1FRoomsSailor5EndBattleText::
-	text "Argh!"
-	line "Beaten by a kid!"
+	text "くそっ！"
+	line "こどもに　まけた！"
 	prompt
 
 _SSAnneB1FRoomsSailor5AfterBattleText::
-	text "Jellyfish some-"
-	line "times drift into"
-	cont "the ship."
+	text "ときどき　クラゲが"
+	line "ふねに　ながれこんで"
+	cont "くるんだ。"
 	done
 
 _SSAnneB1FRoomsFisherBattleText::
-	text "Hello stranger!"
-	line "Stop and chat!"
+	text "やあ　みない　かおだね！"
+	line "ちょっと　はなそうよ！"
 
-	para "All my #MON"
-	line "are from the sea!"
+	para "おれの　ポケモンは"
+	line "みんな　うみの"
+	cont "ポケモンだ！"
 	done
 
 _SSAnneB1FRoomsFisherEndBattleText::
-	text "Darn!"
-	line "I let that one"
-	cont "get away!"
+	text "くそっ！"
+	line "にがした！"
 	prompt
 
 _SSAnneB1FRoomsFisherAfterBattleText::
-	text "I was going to"
-	line "make you my"
-	cont "assistant too!"
+	text "きみを　じょしゅに"
+	line "しようと"
+	cont "おもってたのに！"
 	done
 
 _SSAnneB1FRoomsSuperNerdText::
-	text "My buddy, MACHOKE,"
-	line "is super strong!"
+	text "あいぼうの"
+	line "ゴーリキーは"
+	cont "すごい　ちからもち！"
 
-	para "He has enough"
-	line "STRENGTH to move"
-	cont "big rocks!"
+	para "かいりきで"
+	line "おおきな　いわも"
+	cont "うごかせるんだ！"
 	done

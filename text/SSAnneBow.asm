@@ -1,66 +1,66 @@
 _SSAnneBowSuperNerdText::
-	text "The party's over."
-	line "The ship will be"
-	cont "departing soon."
+	text "パーティは　おわった。"
+	line "ふねは　まもなく"
+	cont "しゅっこう　するよ。"
 	done
 
 _SSAnneBowSailor1Text::
-	text "Scrubbing decks"
-	line "is hard work!"
+	text "かんぱんの"
+	line "そうじは　たいへんだ！"
 	done
 
 _SSAnneBowCooltrainerMText::
-	text "Urf. I feel ill."
+	text "うっ　きもちわるい。"
 
-	para "I stepped out to"
-	line "get some air."
+	para "そとの　くうきを"
+	line "すいに　きたんだ。"
 	done
 
 _SSAnneBowSailor2BattleText::
-	text "Hey matey!"
+	text "よう　きょうだい！"
 
-	para "Let's do a little"
-	line "jig!"
+	para "いっちょう"
+	line "おどろうぜ！"
 	done
 
 _SSAnneBowSailor2EndBattleText::
-	text "You're"
-	line "impressive!"
+	text "やるじゃ"
+	line "ないか！"
 	prompt
 
 _SSAnneBowSailor2AfterBattleText::
-	text "How many kinds of"
-	line "#MON do you"
-	cont "think there are?"
+	text "ポケモンって"
+	line "なんしゅるい"
+	cont "いると　おもう？"
 	done
 
 _SSAnneBowSailor3BattleText::
-	text "Ahoy there!"
-	line "Are you seasick?"
+	text "おーい！"
+	line "ふなよい　したのか？"
 	done
 
 _SSAnneBowSailor3EndBattleText::
-	text "I was"
-	line "just careless!"
+	text "ちょっと"
+	line "ゆだん　しただけだ！"
 	prompt
 
 _SSAnneBowSailor3AfterBattleText::
-	text "My Pa said there"
-	line "are 100 kinds of"
-	cont "#MON. I think"
-	cont "there are more."
+	text "おやじは　ポケモンは"
+	line "100しゅるい　いると"
+	cont "いってたけど"
+	cont "もっと　いると　おもう。"
 	done
 
 _SSAnneBowSuperNerd1Text::
-	text "It's part of the"
-	line "game!"
+	text "これも"
+	line "ゲームの　うちさ！"
 	prompt
 
 _SSAnneBowSuperNerd2Text::
-	text "You got ¥500."
+	text "500円　てにいれた！"
 	done
 
 _SSAnneBowSuperNerd3Text::
-	text "It's part of the"
-	line "game!"
+	text "これも"
+	line "ゲームの　うちさ！"
 	done

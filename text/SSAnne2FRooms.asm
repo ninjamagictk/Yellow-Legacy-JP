@@ -1,113 +1,116 @@
 _SSAnne2FRoomsGentleman3Text::
-	text "In all my travels,"
-	line "I've never seen"
-	cont "any #MON sleep"
-	cont "like this one!"
+	text "いろいろ　たびを"
+	line "してきたが"
+	cont "こんなふうに　ねむる"
+	cont "ポケモンは　はじめてだ！"
 
-	para "It was something"
-	line "like this!"
+	para "こんな　かんじ"
+	line "だったよ！"
 	prompt
 
 _SSAnne2FRoomsGentleman4Text::
-	text "Ah yes, I have"
-	line "seen some #MON"
-	cont "ferry people"
-	cont "across the water!"
+	text "うむ　ひとを　のせて"
+	line "みずの　うえを　わたる"
+	cont "ポケモンを"
+	cont "みたことが　ある！"
 	done
 
 _SSAnne2FRoomsGrampsText::
-	text "#MON can CUT"
-	line "down small bushes."
+	text "ポケモンは"
+	line "いあいぎりで"
+	cont "ほそい　きを"
+	cont "きる　ことが　できる。"
 	done
 
 _SSAnne2FRoomsGentleman1BattleText::
-	text "Competing against"
-	line "the young keeps"
-	cont "me youthful."
+	text "わかものと"
+	line "たたかうと"
+	cont "わかがえる　のだ。"
 	done
 
 _SSAnne2FRoomsGentleman1EndBattleText::
-	text "Good"
-	line "fight! Ah, I feel"
-	cont "young again!"
+	text "いい"
+	line "しょうぶだった！"
+	cont "わかがえったよ！"
 	prompt
 
 _SSAnne2FRoomsGentleman1AfterBattleText::
-	text "15 years ago, I"
-	line "would have won!"
+	text "15ねん　まえなら"
+	line "かっていたのだが！"
 	done
 
 _SSAnne2FRoomsFisherBattleText::
-	text "Check out what I"
-	line "fished up!"
+	text "おれが　つりあげた"
+	line "ポケモンを　みてくれ！"
 	done
 
 _SSAnne2FRoomsFisherEndBattleText::
-	text "I'm"
-	line "all out!"
+	text "もう"
+	line "てだまが　ない！"
 	prompt
 
 _SSAnne2FRoomsFisherAfterBattleText::
-	text "Party?"
+	text "パーティ？"
 
-	para "The cruise ship's"
-	line "party should be"
-	cont "over by now."
+	para "ふねの　パーティなら"
+	line "もう　おわってる"
+	cont "ころだな。"
 	done
 
 _SSAnne2FRoomsGentleman2BattleText::
-	text "Which do you like,"
-	line "a strong or a"
-	cont "rare #MON?"
+	text "つよい　ポケモンと"
+	line "めずらしい　ポケモン"
+	cont "どっちが　すきかね？"
 	done
 
 _SSAnne2FRoomsGentleman2EndBattleText::
-	text "I must"
-	line "salute you!"
+	text "けいい"
+	line "を　ひょうするよ！"
 	prompt
 
 _SSAnne2FRoomsGentleman2AfterBattleText::
-	text "I prefer strong"
-	line "and rare #MON."
+	text "わたしは　つよくて"
+	line "めずらしい　ポケモンが"
+	cont "すきだ。"
 	done
 
 _SSAnne2FRoomsCooltrainerFBattleText::
-	text "I never saw you"
-	line "at the party."
+	text "パーティでは"
+	line "みかけなかったわね。"
 	done
 
 _SSAnne2FRoomsCooltrainerFEndBattleText::
-	text "Take"
-	line "it easy!"
+	text "もう"
+	line "おてやわらかに！"
 	prompt
 
 _SSAnne2FRoomsCooltrainerFAfterBattleText::
-	text "Oh, I adore your"
-	line "strong #MON!"
+	text "あなたの　つよい"
+	line "ポケモン　すてき！"
 	done
 
 _SSAnne2FRoomsGentleman5Text::
-	text "Have you gone to"
-	line "the SAFARI ZONE"
-	cont "in FUCHSIA CITY?"
+	text "セキチクシティの"
+	line "サファリゾーンへは"
+	cont "いったかね？"
 
-	para "It had many rare"
-	line "kinds of #MON!!"
+	para "めずらしい　ポケモンが"
+	line "たくさん　いたよ！"
 	done
 
 _SSAnne2FRoomsLittleBoyText::
-	text "Me and my Daddy"
-	line "think the SAFARI"
-	cont "ZONE is awesome!"
+	text "ぼくと　パパは"
+	line "サファリゾーンが"
+	cont "だいすき！"
 	done
 
 _SSAnne2FRoomsBrunetteGirlText::
-	text "The CAPTAIN looked"
-	line "really sick and"
-	cont "pale!"
+	text "せんちょうさん"
+	line "すごく　かおいろが"
+	cont "わるかったわ！"
 	done
 
 _SSAnne2FRoomsBeautyText::
-	text "I hear many people"
-	line "get seasick!"
+	text "ふなよい　する　ひとが"
+	line "おおいんですって！"
 	done

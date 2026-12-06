@@ -1,5 +1,5 @@
 _Route22Rival1DefeatedText::
-	text "ちぇっ！"
+	text "ちっ！"
 	line "まぐれで　かったな！"
 	prompt
 

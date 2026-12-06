@@ -1,21 +1,21 @@
 _SSAnne1FWaiterText::
-	text "Bonjour!"
-	line "I am le waiter on"
-	cont "this ship!"
+	text "ボンジュール！"
+	line "わたくし　この　ふねの"
+	cont "ギャルソンで　ございます！"
 
-	para "I will be happy"
-	line "to serve you any-"
-	cont "thing you please!"
+	para "なんなりと"
+	line "おもうしつけ"
+	cont "くださいませ！"
 
-	para "Ah! Le strong"
-	line "silent type!"
+	para "おや！　むくちな"
+	line "おかた　ですな！"
 	done
 
 _SSAnne1FSailorText::
-	text "The passengers"
-	line "are restless!"
+	text "おきゃくさんたちが"
+	line "そわそわ　してる！"
 
-	para "You might be"
-	line "challenged by the"
-	cont "more bored ones!"
+	para "たいくつ　している"
+	line "ひとに　しょうぶを"
+	cont "いどまれる　かもな！"
 	done

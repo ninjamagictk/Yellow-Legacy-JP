@@ -1,63 +1,63 @@
 _SSAnne2FWaiterText::
-	text "This ship, she is"
-	line "a luxury liner"
-	cont "for trainers!"
+	text "この　ふねは"
+	line "トレーナーの　ための"
+	cont "ごうかきゃくせん！"
 
-	para "At every port, we"
-	line "hold parties with"
-	cont "invited trainers!"
+	para "みなとに　つくたび"
+	line "トレーナーを　まねいて"
+	cont "パーティを　ひらくのです！"
 	done
 
 _SSAnne2FRivalText::
-	text "<RIVAL>: Bonjour!"
-	line "<PLAYER>!"
+	text "<RIVAL>『ボンジュール！"
+	line "<PLAYER>！"
 
-	para "Imagine seeing"
-	line "you here!"
+	para "こんな　ところで"
+	line "あうとはな！"
 
-	para "<PLAYER>, were you"
-	line "really invited?"
+	para "<PLAYER>　おまえ"
+	line "ほんとに"
+	cont "しょうたい　されたのか？"
 
-	para "So how's your"
-	line "#DEX coming?"
+	para "ずかんは"
+	line "どうなってる？"
 
-	para "I already caught"
-	line "40 kinds, pal!"
+	para "おれは　もう"
+	line "40しゅるい　つかまえたぜ！"
 
-	para "Different kinds"
-	line "are everywhere!"
+	para "ポケモンは"
+	line "どこにでも　いるんだ！"
 
-	para "Crawl around in"
-	line "grassy areas!"
+	para "くさむらを"
+	line "はいまわって　みな！』"
 	done
 
 _SSAnne2FRivalDefeatedText::
-	text "Humph!"
+	text "ふん！"
 
-	para "At least you're"
-	line "raising your"
-	cont "#MON!"
+	para "いちおう　ポケモンは"
+	line "そだててる　みたいだな！"
 	prompt
 
 _SSAnne2FRivalVictoryText::
-	text "<PLAYER>! What are"
-	line "you, seasick?"
+	text "<PLAYER>！"
+	line "ふなよい　でもしたか？"
 
-	para "You should shape"
-	line "up, pal!"
+	para "しっかり　しろよ！"
 	prompt
 
 _SSAnne2FRivalCutMasterText::
-	text "<RIVAL>: I heard"
-	line "there was a CUT"
-	cont "master on board."
+	text "<RIVAL>『この　ふねに"
+	line "いあいぎりの　めいじんが"
+	cont "いるって　きいたんだ。"
 
-	para "But, he was just a"
-	line "seasick, old man!"
+	para "でも　ただの"
+	line "ふなよいした"
+	cont "じいさん　だったぜ！"
 
-	para "But, CUT itself is"
-	line "really useful!"
+	para "でも　いあいぎりは"
+	line "ほんとに　べんりだ！"
 
-	para "You should go see"
-	line "him! Smell ya!"
+	para "あって　みろよ！"
+	line "あばよ！』"
 	done

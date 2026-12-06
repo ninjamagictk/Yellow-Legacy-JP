@@ -1,64 +1,65 @@
 _SSAnneCaptainsRoomRubCaptainsBackText::
-	text "CAPTAIN: Ooargh..."
-	line "I feel hideous..."
-	cont "Urrp! Seasick..."
+	text "せんちょう『ううっ⋯"
+	line "きぶんが　わるい⋯"
+	cont "うっぷ！　ふなよいだ⋯』"
 
-	para "<PLAYER> rubbed"
-	line "the CAPTAIN's"
-	cont "back!"
+	para "<PLAYER>は"
+	line "せんちょうの　せなかを"
+	cont "さすった！"
 
-	para "Rub-rub..."
-	line "Rub-rub...@"
+	para "さすさす⋯"
+	line "さすさす⋯@"
 	text_end
 
 _SSAnneCaptainsRoomCaptainIFeelMuchBetterText::
-	text "CAPTAIN: Whew!"
-	line "Thank you! I"
-	cont "feel much better!"
+	text "せんちょう『ふう！"
+	line "ありがとう！"
+	cont "すっかり　よくなった！"
 
-	para "You want to see"
-	line "my CUT technique?"
+	para "わしの　いあいぎりを"
+	line "みたいのかね？"
 
-	para "I could show you"
-	line "if I wasn't ill..."
+	para "ぐあいが　よければ"
+	line "みせて　やるのだが⋯"
 
-	para "I know! You can"
-	line "have this!"
+	para "そうだ！"
+	line "これを　あげよう！"
 
-	para "Teach it to your"
-	line "#MON and you"
-	cont "can see it CUT"
-	cont "anytime!"
+	para "ポケモンに"
+	line "おしえれば　いつでも"
+	cont "いあいぎりが"
+	cont "みられるぞ！』"
 	prompt
 
 _SSAnneCaptainsRoomCaptainReceivedHM01Text::
-	text "<PLAYER> got"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _SSAnneCaptainsRoomCaptainNotSickAnymoreText::
-	text "CAPTAIN: Whew!"
+	text "せんちょう『ふう！"
 
-	para "Now that I'm not"
-	line "sick anymore, I"
-	cont "guess it's time."
+	para "ふなよいも"
+	line "なおったし"
+	cont "そろそろ　しゅっこうだ。』"
 	done
 
 _SSAnneCaptainsRoomCaptainHM01NoRoomText::
-	text "Oh no! You have"
-	line "no room for this!"
+	text "おや！　にもつが"
+	line "いっぱいの　ようだな！"
 	done
 
 _SSAnneCaptainsRoomTrashText::
-	text "Yuck! Shouldn't"
-	line "have looked!"
+	text "うえっ！"
+	line "みなきゃ　よかった！"
 	done
 
 _SSAnneCaptainsRoomSeasickBookText::
-	text "How to Conquer"
-	line "Seasickness..."
-	cont "The CAPTAIN's"
-	cont "reading this!"
+	text "ふなよいに"
+	line "かつ　ほうほう⋯"
+	cont "せんちょうが"
+	cont "よんでいる　ほんだ！"
 	done

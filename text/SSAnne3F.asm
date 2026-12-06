@@ -1,7 +1,8 @@
 _SSAnne3FSailorText::
-	text "Our CAPTAIN is a"
-	line "sword master!"
+	text "うちの　せんちょうは"
+	line "けんの　たつじん！"
 
-	para "He even teaches"
-	line "CUT to #MON!"
+	para "ポケモンに"
+	line "いあいぎりも"
+	cont "おしえて　くれるんだ！"
 	done

@@ -1,7 +1,7 @@
 # 22ばんどうろ・トキワのもり
 @@ text/Route22.asm
 _Route22Rival1DefeatedText::
-	text "ちぇっ！"
+	text "ちっ！"
 	line "まぐれで　かったな！"
 	prompt
 

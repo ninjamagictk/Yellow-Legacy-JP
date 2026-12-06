@@ -1,106 +1,108 @@
 _SSAnne1FRoomsWigglytuffText::
-	text "WIGGLYTUFF: Puup"
-	line "pupuu!@"
+	text "プクリン『プップ"
+	line "ププー！』@"
 	text_end
 
 _SSAnne1FRoomsGentleman1BattleText::
-	text "I travel alone"
-	line "on my journeys!"
+	text "わたしは　いつも"
+	line "ひとりたび！"
 
-	para "My #MON are my"
-	line "only friends!"
+	para "ポケモンだけが"
+	line "ともだち　なのだ！"
 	done
 
 _SSAnne1FRoomsGentleman1EndBattleText::
-	text "My, my"
-	line "friends..."
+	text "おお"
+	line "わが　ともよ⋯"
 	prompt
 
 _SSAnne1FRoomsGentleman1AfterBattleText::
-	text "You should be"
-	line "nice to friends!"
+	text "ともだちは"
+	line "たいせつに　しなさい！"
 	done
 
 _SSAnne1FRoomsGentleman2BattleText::
-	text "You pup! How dare"
-	line "you barge in!"
+	text "こぞうめ！　かってに"
+	line "はいって　くるとは！"
 	done
 
 _SSAnne1FRoomsGentleman2EndBattleText::
-	text "Humph!"
-	line "You rude child!"
+	text "ふん！"
+	line "しつれいな　こどもだ！"
 	prompt
 
 _SSAnne1FRoomsGentleman2AfterBattleText::
-	text "I wish to be left"
-	line "alone! Get out!"
+	text "ひとりに　してくれ！"
+	line "でていけ！"
 	done
 
 _SSAnne1FRoomsYoungsterBattleText::
-	text "I love #MON!"
-	line "Do you?"
+	text "ぼく　ポケモンが"
+	line "だいすき！　きみは？"
 	done
 
 _SSAnne1FRoomsYoungsterEndBattleText::
-	text "Wow! "
-	line "You're great!"
+	text "わあ！"
+	line "すごいね！"
 	prompt
 
 _SSAnne1FRoomsYoungsterAfterBattleText::
-	text "Let me be your"
-	line "friend, OK?"
+	text "ともだちに"
+	line "なって　くれる？"
 
-	para "Then we can trade"
-	line "#MON!"
+	para "そしたら　ポケモンを"
+	line "こうかん　できるね！"
 	done
 
 _SSAnne1FRoomsCooltrainerFBattleText::
-	text "I collected these"
-	line "#MON from all"
-	cont "around the world!"
+	text "この　ポケモンたちは"
+	line "せかいじゅうから"
+	cont "あつめたのよ！"
 	done
 
 _SSAnne1FRoomsCooltrainerFEndBattleText::
-	text "Oh no!"
-	line "I went around the"
-	cont "world for these!"
+	text "そんな！"
+	line "せかいを　まわって"
+	cont "あつめたのに！"
 	prompt
 
 _SSAnne1FRoomsCooltrainerFAfterBattleText::
-	text "You hurt my poor"
-	line "worldly #MON!"
+	text "わたしの　かわいい"
+	line "ポケモンたちが！"
 
-	para "I demand that you"
-	line "heal them at a"
-	cont "#MON CENTER!"
+	para "ポケモンセンターで"
+	line "かいふく　させて"
+	cont "ちょうだい！"
 	done
 
 _SSAnne1FRoomsGirl1Text::
-	text "Room service, I"
-	line "would like a"
-	cont "cherry pie,"
-	cont "please!"
+	text "ルームサービス？"
+	line "チェリーパイを"
+	cont "おねがい！"
 	done
 
 _SSAnne1FRoomsMiddleAgedManText::
-	text "A cruise is so"
-	line "elegant yet cozy!"
+	text "ふねの　たびは"
+	line "ゆうがで　くつろげるね！"
 	done
 
 _SSAnne1FRoomsLittleGirlText::
-	text "I always travel"
-	line "with WIGGLYTUFF!"
+	text "わたし　いつも"
+	line "プクリンと"
+	cont "いっしょに　たびするの！"
 	done
 
 _SSAnne1FRoomsGirl2Text::
-	text "We are cruising"
-	line "around the world."
+	text "わたしたち"
+	line "せかいいっしゅう"
+	cont "ちゅうなの。"
 	done
 
 _SSAnne1FRoomsGentleman3Text::
-	text "Ssh! I'm a GLOBAL"
-	line "POLICE agent!"
+	text "しっ！　わたしは"
+	line "こくさいけいさつの"
+	cont "そうさかんだ！"
 
-	para "I'm on the trail"
-	line "of TEAM ROCKET!"
+	para "ロケットだんを"
+	line "おっている！"
 	done
