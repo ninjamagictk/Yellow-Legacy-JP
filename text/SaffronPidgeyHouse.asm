@@ -1,27 +1,28 @@
 _SaffronPidgeyHouseBrunetteGirlText::
-	text "Thank you for"
-	line "writing. I hope"
-	cont "to see you soon!"
+	text "おてがみ"
+	line "ありがとう。"
+	cont "はやく　あいたいな！"
 
-	para "Hey! Don't look"
-	line "at my letter!"
+	para "ちょっと！"
+	line "てがみを　みないで！"
 	done
 
 _SaffronPidgeyHousePidgeyText::
-	text "PIDGEY: Kurukkoo!@"
+	text "ポッポ『クルックー！』@"
 	text_end
 
 _SaffronPidgeyHouseYoungsterText::
-	text "The COPYCAT is"
-	line "cute! I'm getting"
-	cont "her a # DOLL!"
+	text "ものまねむすめって"
+	line "かわいいよね！"
+	cont "ピッピにんぎょうを"
+	cont "プレゼント　するんだ！"
 	done
 
 _SaffronPidgeyHousePaperText::
-	text "I was given a PP"
-	line "UP as a gift."
+	text "ポイントアップを"
+	line "プレゼントに"
+	cont "もらった。"
 
-	para "It's used for"
-	line "increasing the PP"
-	cont "of techniques!"
+	para "わざの　ポイントを"
+	line "ふやす　どうぐだ！"
 	done

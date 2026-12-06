@@ -42,8 +42,8 @@ def check(path):
             print(f'{path}:{no}: {cur}文字 {label} {l.strip()}')
         if m and re.search(r'[ぁ-んァ-ヶ]', m.group(2)) and re.search(r'[A-Za-z:;()\[\]]', re.sub(r'<[^>]+>', '', m.group(2))):
             print(f'{path}:{no}: 英字・半角記号（日本語フォントでは化ける） {label} {l.strip()}')
-        if m and re.search(r'[ぁぃぅぇぉ（）]', m.group(2)):
-            print(f'{path}:{no}: フォントにない文字（小さいぁぃぅぇぉ・全角かっこ） {label} {l.strip()}')
+        if m and re.search(r'[ぁぃぅぇぉ（）Ａ-Ｚ]', m.group(2)):
+            print(f'{path}:{no}: フォントにない文字（小さいぁぃぅぇぉ・全角かっこ・全角英字） {label} {l.strip()}')
 
 for p in sys.argv[1:]:
     check(p)

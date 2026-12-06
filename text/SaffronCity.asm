@@ -1,152 +1,157 @@
 _SaffronCityRocket1Text::
-	text "What do you want?"
-	line "Get lost!"
+	text "なんの　ようだ？"
+	line "うせろ！"
 	done
 
 _SaffronCityRocket2Text::
-	text "BOSS said he'll"
-	line "take this town!"
+	text "ボスが　この　まちを"
+	line "てに　いれるって"
+	cont "いってたぜ！"
 	done
 
 _SaffronCityRocket3Text::
-	text "Get out of the"
-	line "way!"
+	text "じゃまだ"
+	line "どけ！"
 	done
 
 _SaffronCityRocket4Text::
-	text "SAFFRON belongs"
-	line "to TEAM ROCKET!"
+	text "ヤマブキは"
+	line "ロケットだんの　ものだ！"
 	done
 
 _SaffronCityRocket5Text::
-	text "Being evil makes"
-	line "me feel so alive!"
+	text "わるい　ことを　すると"
+	line "いきてるって"
+	cont "かんじが　するぜ！"
 	done
 
 _SaffronCityRocket6Text::
-	text "Ow! Watch where"
-	line "you're walking!"
+	text "いてっ！　どこ　みて"
+	line "あるいてんだ！"
 	done
 
 _SaffronCityRocket7Text::
-	text "With SILPH under"
-	line "control, we can"
-	cont "exploit #MON"
-	cont "around the world!"
+	text "シルフを　しはいすれば"
+	line "せかいじゅうの"
+	cont "ポケモンを"
+	cont "くいものに　できる！"
 	done
 
 _SaffronCityScientistText::
-	text "You beat TEAM"
-	line "ROCKET all alone?"
-	cont "That's amazing!"
+	text "ひとりで"
+	line "ロケットだんを"
+	cont "やっつけたのか？"
+	cont "すごいな！"
 	done
 
 _SaffronCitySilphWorkerMText::
-	text "Yeah! TEAM ROCKET"
-	line "is gone!"
-	cont "It's safe to go"
-	cont "out again!"
+	text "やった！"
+	line "ロケットだんが"
+	cont "いなくなった！"
+	cont "これで　あんしんして"
+	cont "そとに　でられる！"
 	done
 
 _SaffronCitySilphWorkerFText::
-	text "People should be"
-	line "flocking back to"
-	cont "SAFFRON now."
+	text "これで　ヤマブキにも"
+	line "ひとが　もどって"
+	cont "くるわね。"
 	done
 
 _SaffronCityGentlemanText::
-	text "I flew here on my"
-	line "PIDGEOT when I"
-	cont "read about SILPH."
+	text "シルフの　きじを　よんで"
+	line "ピジョットに　のって"
+	cont "とんで　きたのだが。"
 
-	para "It's already over?"
-	line "I missed the"
-	cont "media action."
+	para "もう　おわったのか？"
+	line "そうどうを"
+	cont "みのがして　しまった。"
 	done
 
 _SaffronCityPidgeotText::
-	text "PIDGEOT: Bi bibii!@"
+	text "ピジョット『ピッ"
+	line "ピピー！』@"
 	text_end
 
 _SaffronCityRockerText::
-	text "I saw ROCKET"
-	line "BOSS escaping"
-	cont "SILPH's building."
+	text "ロケットだんの　ボスが"
+	line "シルフの　ビルから"
+	cont "にげるのを　みたぜ。"
 	done
 
 _SaffronCityRocket8Text::
-	text "I'm a security"
-	line "guard."
+	text "おれは　けいびいんだ。"
 
-	para "Suspicious kids I"
-	line "don't allow in!"
+	para "あやしい　こどもは"
+	line "とおさないぞ！"
 	done
 
 _SaffronCityRocket9Text::
-	text "..."
-	line "Snore..."
+	text "⋯"
+	line "グーグー⋯"
 
-	para "Hah! He's taking"
-	line "a snooze!"
+	para "はっ！"
+	line "いねむり　してる！"
 	done
 
 _SaffronCitySignText::
-	text "SAFFRON CITY"
-	line "Shining, Golden"
-	cont "Land of Commerce"
+	text "ヤマブキシティ"
+	line "かがやく　こがねいろの"
+	cont "しょうぎょうの　まち"
 	done
 
 _SaffronCityFightingDojoSignText::
-	text "FIGHTING DOJO"
+	text "かくとう　どうじょう"
 	done
 
 _SaffronCityGymSignText::
-	text "SAFFRON CITY"
-	line "#MON GYM"
-	cont "LEADER: SABRINA"
+	text "ヤマブキシティ"
+	line "ポケモンジム"
+	cont "リーダー　ナツメ"
 
-	para "The Master of"
-	line "Psychic #MON!"
+	para "エスパー　ポケモンの"
+	line "たつじん！"
 	done
 
 _SaffronCityTrainerTips1Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "FULL HEAL cures"
-	line "all ailments like"
-	cont "sleep and burns."
+	para "なんでもなおしは"
+	line "ねむりや　やけどなど"
+	cont "すべての　じょうたいを"
+	cont "なおす。"
 
-	para "It costs a bit"
-	line "more, but it's"
-	cont "more convenient."
+	para "すこし　たかいけど"
+	line "べんりだぞ。"
 	done
 
 _SaffronCityTrainerTips2Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "New GREAT BALL"
-	line "offers improved"
-	cont "capture rates."
+	para "あたらしい"
+	line "スーパーボールは"
+	cont "つかまえやすさが"
+	cont "アップ！"
 
-	para "Try it on those"
-	line "hard-to-catch"
-	cont "#MON."
+	para "なかなか"
+	line "つかまらない"
+	cont "ポケモンに　つかおう。"
 	done
 
 _SaffronCitySilphCoSignText::
-	text "SILPH CO."
-	line "OFFICE BUILDING"
+	text "シルフカンパニー"
+	line "ほんしゃビル"
 	done
 
 _SaffronCityMrPsychicsHouseSignText::
-	text "MR.PSYCHIC's"
-	line "HOUSE"
+	text "エスパーおやじの"
+	line "いえ"
 	done
 
 _SaffronCitySilphCoLatestProductSignText::
-	text "SILPH's latest"
-	line "product!"
+	text "シルフの"
+	line "さいしん　せいひん！"
 
-	para "Release to be"
-	line "determined..."
+	para "はつばいびは"
+	line "みてい⋯"
 	done

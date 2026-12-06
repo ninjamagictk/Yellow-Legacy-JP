@@ -1,26 +1,28 @@
 _MrPsychicsHouseMrPsychicYouWantedThisText::
-	text "...Wait! Don't"
-	line "say a word!"
+	text "⋯まて！"
+	line "なにも　いうな！"
 
-	para "You wanted this!"
+	para "これが"
+	line "ほしかったんだろう！"
 	prompt
 
 _MrPsychicsHouseMrPsychicReceivedTM29Text::
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _MrPsychicsHouseMrPsychicTM29ExplanationText::
-	text "TM29 is PSYCHIC!"
+	text "わざマシン29は"
+	line "サイコキネシス！"
 
-	para "It can lower the"
-	line "target's SPECIAL"
-	cont "abilities."
+	para "あいての　とくしゅを"
+	line "さげる　ことが　ある。"
 	done
 
 _MrPsychicsHouseMrPsychicTM29NoRoomText::
-	text "Where do you plan"
-	line "to put this?"
+	text "どこに　しまう"
+	line "つもりだ？"
 	done

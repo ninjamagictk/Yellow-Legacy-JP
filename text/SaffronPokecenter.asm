@@ -1,12 +1,14 @@
 _SaffronPokecenterBeautyText::
-	text "#MON growth"
-	line "rates differ from"
-	cont "specie to specie."
+	text "ポケモンの"
+	line "そだつ　はやさは"
+	cont "しゅるいに　よって"
+	cont "ちがうのよ。"
 	done
 
 _SaffronPokecenterGentlemanText::
-	text "SILPH CO. is very"
-	line "famous. That's"
-	cont "why it attracted"
-	cont "TEAM ROCKET!"
+	text "シルフカンパニーは"
+	line "とても　ゆうめいだ。"
+	cont "だから"
+	cont "ロケットだんに"
+	cont "ねらわれたのだ！"
 	done

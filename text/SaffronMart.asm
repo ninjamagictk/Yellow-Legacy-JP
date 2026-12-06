@@ -1,13 +1,14 @@
 _SaffronMartSuperNerdText::
-	text "MAX REPEL lasts"
-	line "longer than SUPER"
-	cont "REPEL for keeping"
-	cont "weaker #MON"
-	cont "away!"
+	text "ゴールドスプレーは"
+	line "シルバースプレーより"
+	cont "ながく　よわい"
+	cont "ポケモンを"
+	cont "よせつけないよ！"
 	done
 
 _SaffronMartCooltrainerFText::
-	text "REVIVE is costly,"
-	line "but it revives"
-	cont "fainted #MON!"
+	text "げんきのかけらは"
+	line "たかいけど"
+	cont "ひんしの　ポケモンが"
+	cont "げんきに　なるのよ！"
 	done
