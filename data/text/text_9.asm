@@ -1,447 +1,450 @@
 _ItemUseBallText00::
-	text "It dodged the"
-	line "thrown BALL!"
+	text "ボールを　はじかれた！"
 
-	para "This #MON"
-	line "can't be caught!"
+	para "この　ポケモンは"
+	line "つかまえられない！"
 	prompt
 
 _ItemUseBallText01::
-	text "You missed the"
-	line "#MON!"
+	text "ポケモンに"
+	line "あたらなかった！"
 	prompt
 
 _ItemUseBallText02::
-	text "Darn! The #MON"
-	line "broke free!"
+	text "だめだ！　ポケモンが"
+	line "ボールから　でてしまった！"
 	prompt
 
 _ItemUseBallText03::
-	text "Aww! It appeared"
-	line "to be caught! "
+	text "ああ！"
+	line "つかまえたと　おもったのに！"
 	prompt
 
 _ItemUseBallText04::
-	text "Shoot! It was so"
-	line "close too!"
+	text "ざんねん！"
+	line "もうすこしで　つかまえられたのに！"
 	prompt
 
 _ItemUseBallText05::
-	text "All right!"
+	text "やったー！"
 	line "@"
 	text_ram wEnemyMonNick
-	text " was"
-	cont "caught!@"
+	text "を"
+	cont "つかまえたぞ！@"
 	text_end
 
 _ItemUseBallText07::
 	text_ram wBoxMonNicks
-	text " was"
-	line "transferred to"
-	cont "BILL's PC!"
+	text "は"
+	line "マサキの　パソコンに"
+	cont "てんそうされた！"
 	prompt
 
 _ItemUseBallText08::
 	text_ram wBoxMonNicks
-	text " was"
-	line "transferred to"
-	cont "someone's PC!"
+	text "は"
+	line "だれかの　パソコンに"
+	cont "てんそうされた！"
 	prompt
 
 _ItemUseBallText06::
-	text "New #DEX data"
-	line "will be added for"
-	cont "@"
+	text "@"
 	text_ram wEnemyMonNick
-	text "!@"
+	text "の　データが"
+	line "あたらしく　ポケモンずかんに"
+	cont "とうろく　されます！@"
 	text_end
 
 _SurfingGotOnText::
-	text "<PLAYER> got on"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wcd6d
-	text "!"
+	text "に　のった！"
 	prompt
 
 _SurfingNoPlaceToGetOffText::
-	text "There's no place"
-	line "to get off!"
+	text "ここでは"
+	line "おりられない！"
 	prompt
 
 _RefusingText::
 	text_ram wcd6d
-	text_start
-	line "is refusing!"
+	text "は"
+	line "いやがっている！"
 	prompt
 
 _VitaminStatRoseText::
 	text_ram wcd6d
-	text "'s"
+	text "の"
 	line "@"
 	text_ram wStringBuffer
-	text " rose."
+	text "の　きそポイントが"
+	cont "あがった！"
 	prompt
 
 _VitaminNoEffectText::
-	text "It won't have any"
-	line "effect."
+	text "つかっても"
+	line "こうかが　ないよ。"
 	prompt
 
 _ThrewBaitText::
-	text "<PLAYER> threw"
-	line "some BAIT."
+	text "<PLAYER>は"
+	line "エサを　なげた！"
 	done
 
 _ThrewRockText::
-	text "<PLAYER> threw a"
-	line "ROCK."
+	text "<PLAYER>は"
+	line "いしを　なげた！"
 	done
 
 _PlayedFluteNoEffectText::
-	text "Played the #"
-	line "FLUTE."
+	text "ポケモンのふえを"
+	line "ふいた！"
 
-	para "Now, that's a"
-	line "catchy tune!"
+	para "うーん！"
+	line "すてきな　ねいろ！"
 	prompt
 
 _FluteWokeUpText::
-	text "All sleeping"
-	line "#MON woke up."
+	text "ねむっていた　ポケモンが"
+	line "みんな　めを　さました！"
 	prompt
 
 _PlayedFluteHadEffectText::
-	text "<PLAYER> played the"
-	line "# FLUTE.@"
+	text "<PLAYER>は"
+	line "ポケモンのふえを　ふいた！@"
 	text_end
 
 _CoinCaseNumCoinsText::
-	text "Coins"
+	text "コインの　かず"
 	line "@"
 	text_bcd wPlayerCoins, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text " "
+	text "まい"
 	prompt
 
 _ItemfinderFoundItemText::
-	text "Yes! ITEMFINDER"
-	line "indicates there's"
-	cont "an item nearby."
+	text "ダウジングマシンが"
+	line "はんのうした！"
+	cont "ちかくに　どうぐが　あるぞ！"
 	prompt
 
 _ItemfinderFoundNothingText::
-	text "Nope! ITEMFINDER"
-	line "isn't responding."
+	text "ダウジングマシンは"
+	line "はんのうしない⋯"
 	prompt
 
 _RaisePPWhichTechniqueText::
-	text "Raise PP of which"
-	line "technique?"
+	text "どの　わざの"
+	line "ポイントを　ふやしますか？"
 	done
 
 _RestorePPWhichTechniqueText::
-	text "Restore PP of"
-	line "which technique?"
+	text "どの　わざの"
+	line "ポイントを　かいふくしますか？"
 	done
 
 _PPMaxedOutText::
 	text_ram wStringBuffer
-	text "'s PP"
-	line "is maxed out."
+	text "の"
+	line "ポイントは　もう　ふやせない！"
 	prompt
 
 _PPIncreasedText::
 	text_ram wStringBuffer
-	text "'s PP"
-	line "increased."
+	text "の"
+	line "ポイントが　ふえた！"
 	prompt
 
 _PPRestoredText::
-	text "PP was restored."
+	text "ポイントが　かいふくした！"
 	prompt
 
 _BootedUpTMText::
-	text "Booted up a TM!"
+	text "わざマシンを　きどうした！"
 	prompt
 
 _BootedUpHMText::
-	text "Booted up an HM!"
+	text "ひでんマシンを　きどうした！"
 	prompt
 
 _TeachMachineMoveText::
-	text "It contained"
+	text "なかには"
 	line "@"
 	text_ram wStringBuffer
-	text "!"
+	text "が"
+	cont "きろくされていた！"
 
-	para "Teach @"
+	para "@"
 	text_ram wStringBuffer
-	text_start
-	line "to a #MON?"
+	text "を"
+	line "ポケモンに　おぼえさせますか？"
 	done
 
 _MonCannotLearnMachineMoveText::
 	text_ram wcd6d
-	text " is not"
-	line "compatible with"
-	cont "@"
-	text_ram wStringBuffer
-	text "."
-
-	para "It can't learn"
+	text "と"
 	line "@"
 	text_ram wStringBuffer
-	text "."
+	text "は"
+	cont "あいしょうが　わるかった！"
+
+	para "@"
+	text_ram wStringBuffer
+	text "は"
+	line "おぼえられない！"
 	prompt
 
 _ItemUseNotTimeText::
-	text "OAK: <PLAYER>!"
-	line "This isn't the"
-	cont "time to use that! "
+	text "オーキド『<PLAYER>！"
+	line "こういうものには"
+	cont "つかいどきが　あるのじゃ！』"
 	prompt
 
 _ItemUseNotYoursToUseText::
-	text "This isn't yours"
-	line "to use!"
+	text "それは　あなたの"
+	line "ものでは　ありません！"
 	prompt
 
 _ItemUseNoEffectText::
-	text "It won't have any"
-	line "effect."
+	text "つかっても"
+	line "こうかが　ないよ。"
 	prompt
 
 _ThrowBallAtTrainerMonText1::
-	text "The trainer"
-	line "blocked the BALL!"
+	text "トレーナーに"
+	line "ボールを　はじかれた！"
 	prompt
 
 _ThrowBallAtTrainerMonText2::
-	text "Don't be a thief!"
+	text "ひとの　ものを"
+	line "とったら　どろぼう！"
 	prompt
 
 _NoCyclingAllowedHereText::
-	text "No cycling"
-	next "allowed here."
+	text "ここでは"
+	next "じてんしゃに　のれません。"
 	prompt
 
 _NoSurfingHereText::
-	text "No SURFing on"
+	text "ここでは"
 	line "@"
 	text_ram wcd6d
-	text " here!"
+	text "で"
+	cont "なみのりは　できない！"
 	prompt
 
 _BoxFullCannotThrowBallText::
-	text "The #MON BOX"
-	line "is full! Can't"
-	cont "use that item!"
+	text "ボックスが　いっぱいなので"
+	line "その　どうぐは"
+	cont "つかえません！"
 	prompt
 
 _DontHavePokemonText::
-	text "You don't have a "
-	line "#MON!"
+	text "ポケモンを"
+	line "もっていません！"
 	prompt
 
 _ItemUseText001::
-	text "<PLAYER> used@"
+	text "<PLAYER>は@"
 	text_end
 
 _ItemUseText002::
 	text_ram wStringBuffer
-	text "!"
+	text "を　つかった！"
 	done
 
 _GotOnBicycleText1::
-	text "<PLAYER> got on the@"
+	text "<PLAYER>は@"
 	text_end
 
 _GotOnBicycleText2::
 	text_ram wStringBuffer
-	text "!"
+	text "に　のった！"
 	prompt
 
 _GotOffBicycleText1::
-	text "<PLAYER> got off@"
+	text "<PLAYER>は@"
 	text_end
 
 _GotOffBicycleText2::
-	text "the @"
 	text_ram wStringBuffer
-	text "."
+	text "から　おりた。"
 	prompt
 
 _ThrewAwayItemText::
-	text "Threw away"
-	line "@"
+	text "@"
 	text_ram wcd6d
-	text "."
+	text "を"
+	line "すてた。"
 	prompt
 
 _IsItOKToTossItemText::
-	text "Is it OK to toss"
-	line "@"
+	text "@"
 	text_ram wStringBuffer
-	text "?"
+	text "を"
+	line "すてても　いいですか？"
 	prompt
 
 _TooImportantToTossText::
-	text "That's too impor-"
-	line "tant to toss!"
+	text "それは　とても　たいせつな"
+	line "ものです！　すてられません！"
 	prompt
 
 _TooImportantToDepositText::
-	text "That's too impor-"
-	line "tant to deposit!"
+	text "それは　とても　たいせつな"
+	line "ものです！　あずけられません！"
 	prompt
 
 _AlreadyKnowsText::
 	text_ram wcd6d
-	text " knows"
-	line "@"
+	text "は"
+	line "もう　@"
 	text_ram wStringBuffer
-	text "!"
+	text "を"
+	cont "おぼえている！"
 	prompt
 
 _ConnectCableText::
-	text "Okay, connect the"
-	line "cable like so!"
+	text "それじゃ　こんなふうに"
+	line "ケーブルを　つないで！"
 	prompt
 
 _TradedForText::
-	text "<PLAYER> traded"
-	line "@"
+	text "<PLAYER>は　@"
 	text_ram wInGameTradeGiveMonName
-	text " for"
-	cont "@"
+	text "と"
+	line "@"
 	text_ram wInGameTradeReceiveMonName
-	text "!@"
+	text "を"
+	cont "こうかんした！@"
 	text_end
 
 _WannaTrade1Text::
-	text "I'm looking for"
-	line "@"
+	text "ぼく　@"
 	text_ram wInGameTradeGiveMonName
-	text "! Wanna"
+	text "が"
+	line "ほしいんだ！"
 
-	para "trade one for"
-	line "@"
+	para "ぼくの　@"
 	text_ram wInGameTradeReceiveMonName
-	text "? "
+	text "と"
+	line "こうかんしない？"
 	done
 
 _NoTrade1Text::
-	text "Awww!"
-	line "Oh well..."
+	text "えー！"
+	line "しかたないなあ⋯"
 	done
 
 _WrongMon1Text::
-	text "What? That's not"
+	text "あれっ？　それ"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "!"
+	text "じゃないよ！"
 
-	para "If you get one,"
-	line "come back here!"
+	para "てにいれたら"
+	line "また　きてね！"
 	done
 
 _Thanks1Text::
-	text "Hey thanks!"
+	text "ありがとう！"
 	done
 
 _AfterTrade1Text::
-	text "Isn't my old"
+	text "まえに　ぼくが　もってた"
 	line "@"
 	text_ram wInGameTradeReceiveMonName
-	text " great?"
+	text "　いいでしょ？"
 	done
 
 _WannaTrade2Text::
-	text "Hello there! Do"
-	line "you want to trade"
-
-	para "your @"
+	text "こんにちは！"
+	line "あなたの　@"
 	text_ram wInGameTradeGiveMonName
-	text_start
-	line "for @"
+	text "と"
+
+	para "わたしの　@"
 	text_ram wInGameTradeReceiveMonName
-	text "?"
+	text "を"
+	line "こうかんしませんか？"
 	done
 
 _NoTrade2Text::
-	text "Well, if you"
-	line "don't want to..."
+	text "そう⋯"
+	line "いやなら　しかたないわね。"
 	done
 
 _WrongMon2Text::
-	text "Hmmm? This isn't"
+	text "あら？　これは"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "."
+	text "じゃないわ。"
 
-	para "Think of me when"
-	line "you get one."
+	para "てにいれたら"
+	line "わたしを　おもいだしてね。"
 	done
 
 _Thanks2Text::
-	text "Thanks!"
+	text "ありがとう！"
 	done
 
 _AfterTrade2Text::
-	text "Hello there! Your"
-	line "old @"
+	text "こんにちは！"
+	line "もらった　@"
 	text_ram wInGameTradeGiveMonName
-	text " is"
-	cont "magnificent!"
+	text "は"
+	cont "とっても　すてきよ！"
 	done
 
 _WannaTrade3Text::
-	text "Hi! Do you have"
+	text "やあ！　きみ"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "?"
+	text "を　もってる？"
 
-	para "Want to trade it"
-	line "for @"
+	para "おれの　@"
 	text_ram wInGameTradeReceiveMonName
-	text "?"
+	text "と"
+	line "こうかんしないか？"
 	done
 
 _NoTrade3Text::
-	text "That's too bad."
+	text "そいつは　ざんねんだ。"
 	done
 
 _WrongMon3Text::
-	text "...This is no"
+	text "⋯これは"
 	line "@"
 	text_ram wInGameTradeGiveMonName
-	text "."
+	text "じゃないな。"
 
-	para "If you get one,"
-	line "trade it with me!"
+	para "てにいれたら"
+	line "おれと　こうかんしてくれよ！"
 	done
 
 _Thanks3Text::
-	text "Thanks, pal!"
+	text "ありがとな！"
 	done
 
 _AfterTrade3Text::
-	text "How is my old"
+	text "まえに　おれが　もってた"
 	line "@"
 	text_ram wInGameTradeReceiveMonName
-	text "?"
+	text "は　げんきか？"
 
-	para "My @"
+	para "もらった　@"
 	text_ram wInGameTradeGiveMonName
-	text " is"
-	line "doing great!"
+	text "は"
+	line "げんきに　してるぜ！"
 	done
 
 _NothingToCutText::
-	text "There isn't"
-	line "anything to CUT!"
+	text "ここには　きれるものが"
+	line "なにもない！"
 	prompt
 
 _UsedCutText::
 	text_ram wcd6d
-	text " hacked"
-	line "away with CUT!"
+	text "の"
+	line "いあいぎり！"
 	prompt

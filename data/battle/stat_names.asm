@@ -2,9 +2,9 @@
 
 VitaminStats:
 	list_start VitaminStats
-	li "HEALTH"
-	li "ATTACK"
-	li "DEFENSE"
-	li "SPEED"
-	li "SPECIAL"
+	li "たいりょく"
+	li "こうげき"
+	li "ぼうぎょ"
+	li "すばやさ"
+	li "とくしゅ"
 	assert_list_length NUM_STATS

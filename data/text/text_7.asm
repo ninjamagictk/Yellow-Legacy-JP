@@ -1,201 +1,205 @@
 _PokemonText::
-	text "#MON!"
+	text "ポケモン！"
 	done
 
 _PokemartGreetingText::
-	text "Hi there!"
-	next "May I help you?"
+	text "いらっしゃいませ！"
+	next "なにに　いたしましょう？"
 	done
 
 _PokemonFaintedText::
 	text_ram wcd6d
-	text_start
-	line "fainted!"
+	text "は"
+	line "たおれた！"
 	done
 
 _PlayerBlackedOutText::
-	text "<PLAYER> is out of"
-	line "useable #MON!"
+	text "<PLAYER>の　てもとには"
+	line "たたかえる　ポケモンが"
+	cont "いない！"
 
-	para "<PLAYER> blacked"
-	line "out!"
+	para "<PLAYER>は"
+	line "めのまえが　まっくらに　なった！"
 	prompt
 
 _RepelWoreOffText::
-	text "Repel's effect"
-	line "wore off."
+	text "むしよけスプレーの"
+	line "こうかが　きれた！"
 	done
 
 _RepelWoreOffUseAnotherText::
 	text_ram wStringBuffer
-	text "'s"
-	line "effect wore off."
+	text "の"
+	line "こうかが　きれた！"
 
-	para "Use another?"
+	para "もうひとつ　つかいますか？"
 	done
 
 _PokemartBuyingGreetingText::
-	text "Take your time."
+	text "ごゆっくり　どうぞ！"
 	done
 
 _PokemartTellBuyPriceText::
 	text_ram wStringBuffer
-	text "?"
-	line "That will be"
-	cont "¥@"
+	text "ですね？"
+	line "ぜんぶで　@"
 	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text ". OK?"
+	text "円に"
+	cont "なります。よろしいですか？"
 	done
 
 _PokemartBoughtItemText::
-	text "Here you are!"
-	line "Thank you!"
+	text "はい　どうぞ！"
+	line "まいど　ありがとう"
+	cont "ございます！"
 	prompt
 
 _PokemartNotEnoughMoneyText::
-	text "You don't have"
-	line "enough money."
+	text "おかねが"
+	line "たりない　ようです。"
 	prompt
 
 _PokemartItemBagFullText::
-	text "You can't carry"
-	line "any more items."
+	text "これいじょう"
+	line "どうぐを　もてません。"
 	prompt
 
 _PokemonSellingGreetingText::
-	text "What would you"
-	line "like to sell?"
+	text "なにを　うって"
+	line "いただけますか？"
 	done
 
 _PokemartTellSellPriceText::
-	text "I can pay you"
-	line "¥@"
+	text "そうですね⋯"
+	line "@"
 	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text " for that."
+	text "円で　いかがでしょう？"
 	done
 
 _PokemartItemBagEmptyText::
-	text "You don't have"
-	line "anything to sell."
+	text "うれるものを"
+	line "なにも　もっていません。"
 	prompt
 
 _PokemartUnsellableItemText::
-	text "I can't put a"
-	line "price on that."
+	text "それには　ねだんを"
+	line "つけられません。"
 	prompt
 
 _PokemartThankYouText::
-	text "Thank you!"
+	text "まいど　ありがとう　ございます！"
 	done
 
 _PokemartAnythingElseText::
-	text "Is there anything"
-	line "else I can do?"
+	text "ほかにも　なにか"
+	line "ございますか？"
 	done
 
 _LearnedMove1Text::
 	text_ram wLearnMoveMonName
-	text " learned"
-	line "@"
+	text "は"
+	line "あたらしく　@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "おぼえた！@"
 	text_end
 
 _WhichMoveToForgetText::
-	text "Which move should"
-	next "be forgotten?"
+	text "どの　わざを"
+	next "わすれさせますか？"
 	done
 
 _AbandonLearningText::
-	text "Abandon learning"
-	line "@"
+	text "それでは⋯　@"
 	text_ram wStringBuffer
-	text "?"
+	text "を"
+	line "おぼえるのを　あきらめますか？"
 	done
 
 _DidNotLearnText::
 	text_ram wLearnMoveMonName
-	text_start
-	line "did not learn"
-	cont "@"
+	text "は"
+	line "@"
 	text_ram wStringBuffer
-	text "!"
+	text "を"
+	cont "おぼえずに　おわった！"
 	prompt
 
 _TryingToLearnText::
 	text_ram wLearnMoveMonName
-	text " is"
-	line "trying to learn"
-	cont "@"
+	text "は"
+	line "あたらしく　@"
 	text_ram wStringBuffer
-	text "!"
+	text "を"
+	cont "おぼえたい⋯！"
 
-	para "But, @"
+	para "しかし　@"
 	text_ram wLearnMoveMonName
-	text_start
-	line "can't learn more"
-	cont "than 4 moves!"
+	text "は"
+	line "わざを　4つ　おぼえるので"
+	cont "せいいっぱいだ！"
 
-	para "Delete an older"
-	line "move to make room"
-	cont "for @"
+	para "@"
 	text_ram wStringBuffer
-	text "?"
+	text "の　かわりに"
+	line "ほかの　わざを"
+	cont "わすれさせますか？"
 	done
 
 _OneTwoAndText::
-	text "1, 2 and...@"
+	text "1　2の⋯@"
 	text_end
 
 _PoofText::
-	text " Poof!@"
+	text "　ポカン！@"
 	text_end
 
 _ForgotAndText::
 	text_start
 	para "@"
 	text_ram wLearnMoveMonName
-	text " forgot"
+	text "は"
 	line "@"
 	text_ram wcd6d
-	text "!"
+	text "の"
+	cont "つかいかたを　きれいに　わすれた！"
 
-	para "And..."
+	para "そして⋯"
 	prompt
 
 _HMCantDeleteText::
-	text "HM techniques"
-	line "can't be deleted!"
+	text "ひでんの　わざは"
+	line "わすれさせられません！"
 	prompt
 
 _PokemonCenterWelcomeText::
-	text "Welcome to our"
-	line "#MON CENTER!"
+	text "ポケモンセンターに"
+	line "ようこそ！"
 
-	para "We heal your"
-	line "#MON back to"
-	cont "perfect health!"
+	para "ここでは　ポケモンの"
+	line "たいりょくを"
+	cont "かいふく　いたします！"
 	prompt
 
 _ShallWeHealYourPokemonText::
-	text "Shall we heal your"
-	line "#MON?"
+	text "あなたの　ポケモンを"
+	line "やすませてあげますか？"
 	done
 
 _NeedYourPokemonText::
-	text "OK. We'll need"
-	line "your #MON."
+	text "それでは"
+	line "おあずかり　いたします！"
 	done
 
 _TemPokemonOuNao::
-	text "You don't have"
-	line "any #MON!"
+	text "ポケモンを"
+	line "もっていないようですね。"
 	done
 
 _PokemonFightingFitText::
-	text "Thank you!"
-	line "Your #MON are"
-	cont "fighting fit!"
+	text "おまちどおさまでした！"
+	line "おあずかりした　ポケモンは"
+	cont "みんな　げんきに　なりました！"
 	prompt
 
 ; _PokemonFightingFitShortText::
@@ -204,31 +208,31 @@ _PokemonFightingFitText::
 ; 	done
 
 _PokemonCenterFarewellText::
-	text "We hope to see"
-	line "you again!"
+	text "またの　ごりようを"
+	line "おまちしてます！"
 	done
 
 _LooksContentText::
-	text "It looks very"
-	line "content asleep."
+	text "きもちよさそうに"
+	line "ねむっている。"
 	done
 
 _CableClubNPCAreaReservedFor2FriendsLinkedByCableText::
-	text "This area is"
-	line "reserved for 2"
-	cont "friends who are"
-	cont "linked by cable."
+	text "ここは"
+	line "つうしんケーブルで"
+	cont "つながった　ふたりの"
+	cont "ための　ばしょです。"
 	done
 
 _CableClubNPCWelcomeText::
-	text "Welcome to the"
-	line "Cable Club!"
+	text "ケーブルクラブへ"
+	line "ようこそ！"
 	done
 
 _CableClubNPCPleaseApplyHereHaveToSaveText::
-	text "Please apply here."
+	text "こちらで　うけつけます。"
 
-	para "Before opening"
-	line "the link, we have"
-	cont "to save the game."
+	para "つうしんの　まえに"
+	line "レポートを　かかせて"
+	cont "いただきます。"
 	done

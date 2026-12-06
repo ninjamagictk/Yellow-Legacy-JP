@@ -1,0 +1,442 @@
+# 戦闘中のメッセージ（data/text/text_2.asm）
+@@ data/text/text_2.asm
+_AIBattleWithdrawText::
+	text_ram wTrainerName
+	text "は"
+	line "@"
+	text_ram wEnemyMonNick
+	text "を　ひっこめた！"
+	prompt
+
+_AIBattleUseItemText::
+	text_ram wTrainerName
+	text "は"
+	line "@"
+	text_ram wEnemyMonNick
+	text "に"
+	cont "@"
+	text_ram wcd6d
+	text "を　つかった！"
+	prompt
+
+_OutOfSafariBallsText::
+	text "アナウンス『ピンポーン！"
+
+	para "サファリボールが"
+	line "なくなりました！』"
+	prompt
+
+_WildRanText::
+	text "やせいの　@"
+	text_ram wEnemyMonNick
+	text "は"
+	line "にげだした！"
+	prompt
+
+_EnemyRanText::
+	text "てきの　@"
+	text_ram wEnemyMonNick
+	text "は"
+	line "にげだした！"
+	prompt
+
+_HurtByPoisonText::
+	text "<USER>は"
+	line "どくの　ダメージを　うけた！"
+	prompt
+
+_HurtByBurnText::
+	text "<USER>は"
+	line "やけどの　ダメージを　うけた！"
+	prompt
+
+_HurtByLeechSeedText::
+	text "やどりぎが　<USER>の"
+	line "たいりょくを　うばう！"
+	prompt
+
+_EnemyMonFaintedText::
+	text "てきの　@"
+	text_ram wEnemyMonNick
+	text "は"
+	line "たおれた！"
+	prompt
+
+_MoneyForWinningText::
+	text "<PLAYER>は　しょうきんとして"
+	line "@"
+	text_bcd wAmountMoneyWon, 3 | LEADING_ZEROES | LEFT_ALIGN
+	text "円　てにいれた！"
+	prompt
+
+_TrainerDefeatedText::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wTrainerName
+	text "に　かった！"
+	prompt
+
+_PlayerMonFaintedText::
+	text_ram wBattleMonNick
+	text "は"
+	line "たおれた！"
+	prompt
+
+_UseNextMonText::
+	text "つぎの　ポケモンを　つかいますか？"
+	done
+
+_Rival1WinText::
+	text "<RIVAL>『やったぜ！"
+	line "おれって　すごくない？』"
+	prompt
+
+_PlayerBlackedOutText2::
+	text "<PLAYER>の　てもとには"
+	line "たたかえる　ポケモンが"
+	cont "いない！"
+
+	para "<PLAYER>は"
+	line "めのまえが　まっくらに　なった！"
+	prompt
+
+_LinkBattleLostText::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wTrainerName
+	text "に　まけた！"
+	prompt
+
+_TrainerAboutToUseText::
+	text_ram wTrainerName
+	text "は"
+	line "@"
+	text_ram wEnemyMonNick
+	text "を　くりだそうと"
+	cont "している！"
+
+	para "<PLAYER>も　ポケモンを"
+	line "いれかえますか？"
+	done
+
+_TrainerSentOutText::
+	text_ram wTrainerName
+	text "は"
+	line "@"
+	text_ram wEnemyMonNick
+	text "を　くりだした！"
+	done
+
+_NoWillText::
+	text "たたかう　きりょくが　ない！"
+	prompt
+
+_CantEscapeText::
+	text "にげられない！"
+	prompt
+
+_NoRunningText::
+	text "だめだ！"
+	line "トレーナーとの　しょうぶから"
+	cont "にげることは　できない！"
+	prompt
+
+_GotAwayText::
+	text "うまく　にげきれた！"
+	prompt
+
+_RunAwayText::
+	text "いそいで　にげろ！"
+	prompt
+
+_ItemsCantBeUsedHereText::
+	text "ここでは　どうぐを"
+	line "つかうことが　できない！"
+	prompt
+
+_AlreadyOutText::
+	text_ram wBattleMonNick
+	text "は"
+	line "もう　でている！"
+	prompt
+
+_MoveNoPPText::
+	text "わざの　のこりポイントが　ない！"
+	prompt
+
+_MoveDisabledText::
+	text "その　わざは"
+	line "ふうじられている！"
+	prompt
+
+_NoMovesLeftText::
+	text_ram wBattleMonNick
+	text "は"
+	line "だせる　わざが　ない！"
+	done
+
+_MultiHitText::
+	text "てきに　@"
+	text_decimal wPlayerNumHits, 1, 1
+	text "かい　あたった！"
+	prompt
+
+_ScaredText::
+	text_ram wBattleMonNick
+	text "は　こわくて"
+	line "うごけない！"
+	prompt
+
+_GetOutText::
+	text "ゆうれい『でていけ⋯"
+	line "でていけ⋯』"
+	prompt
+
+_FastAsleepText::
+	text "<USER>は"
+	line "ぐうぐう　ねむっている！"
+	prompt
+
+_WokeUpText::
+	text "<USER>は"
+	line "めを　さました！"
+	prompt
+
+_IsFrozenText::
+	text "<USER>は"
+	line "こおって　しまって　うごけない！"
+	prompt
+
+_FullyParalyzedText::
+	text "<USER>は"
+	line "からだが　しびれて　うごけない！"
+	prompt
+
+_FlinchedText::
+	text "<USER>は"
+	line "ひるんだ！"
+	prompt
+
+_MustRechargeText::
+	text "<USER>は"
+	line "はんどうで　うごけない！"
+	prompt
+
+_DisabledNoMoreText::
+	text "<USER>の"
+	line "かなしばりが　とけた！"
+	prompt
+
+_IsConfusedText::
+	text "<USER>は"
+	line "こんらんしている！"
+	prompt
+
+_HurtItselfText::
+	text "わけも　わからず"
+	line "じぶんを　こうげきした！"
+	prompt
+
+_ConfusedNoMoreText::
+	text "<USER>の"
+	line "こんらんが　とけた！"
+	prompt
+
+_SavingEnergyText::
+	text "<USER>は"
+	line "がまんしている！"
+	prompt
+
+_UnleashedEnergyText::
+	text "<USER>の"
+	line "がまんが　とかれた！"
+	prompt
+
+_ThrashingAboutText::
+	text "<USER>は"
+	line "あばれている！"
+	done
+
+_AttackContinuesText::
+	text "<USER>の"
+	line "こうげきは　まだ　つづいている！"
+	done
+
+_CantMoveText::
+	text "<USER>は"
+	line "うごけない！"
+	prompt
+
+_MoveIsDisabledText::
+	text "<USER>は　かなしばりで"
+	line "@"
+	text_ram wcd6d
+	text "が　だせない！"
+	prompt
+
+_MonName1Text::
+	text "<USER>の@"
+	text_end
+
+_UsedText::
+	text_start
+	line "@"
+	text_end
+
+_InsteadText::
+	text "かってな　@"
+	text_end
+
+_ExclamationPointText::
+	text "！"
+	done
+
+_AttackMissedText::
+	text "<USER>の"
+	line "こうげきは　はずれた！"
+	prompt
+
+_KeptGoingAndCrashedText::
+	text "<USER>は"
+	line "いきおいあまって"
+	cont "じめんに　ぶつかった！"
+	prompt
+
+_UnaffectedText::
+	text "<TARGET>には"
+	line "こうかが　ないようだ⋯"
+	prompt
+
+_DoesntAffectMonText::
+	text "<TARGET>には"
+	line "こうかが　ないみたいだ⋯"
+	prompt
+
+_CriticalHitText::
+	text "きゅうしょに　あたった！"
+	prompt
+
+_OHKOText::
+	text "いちげき　ひっさつ！"
+	prompt
+
+_LoafingAroundText::
+	text_ram wBattleMonNick
+	text "は"
+	line "なまけている。"
+	prompt
+
+_BeganToNapText::
+	text_ram wBattleMonNick
+	text "は"
+	line "ひるねを　はじめた！"
+	prompt
+
+_WontObeyText::
+	text_ram wBattleMonNick
+	text "は"
+	line "いうことを　きかない！"
+	prompt
+
+_TurnedAwayText::
+	text_ram wBattleMonNick
+	text "は"
+	line "そっぽを　むいた！"
+	prompt
+
+_IgnoredOrdersText::
+	text_ram wBattleMonNick
+	text "は"
+	line "めいれいを　むしした！"
+	prompt
+
+_SubstituteTookDamageText::
+	text "<TARGET>の　かわりに"
+	line "みがわりが　こうげきを　うけた！"
+	prompt
+
+_SubstituteBrokeText::
+	text "<TARGET>の"
+	line "みがわりは　きえてしまった！"
+	prompt
+
+_BuildingRageText::
+	text "<USER>の"
+	line "いかりの　ボルテージが　あがる！"
+	prompt
+
+_MirrorMoveFailedText::
+	text "しかし　オウムがえしは"
+	next "しっぱいした！"
+	prompt
+
+_HitXTimesText::
+	text_decimal wEnemyNumHits, 1, 1
+	text "かい　あたった！"
+	prompt
+
+_GainedText::
+	text_ram wcd6d
+	text "は"
+	line "@"
+	text_end
+
+_WithExpAllText::
+	text "てもちの　ポケモンは"
+	line "@"
+	text_end
+
+_BoostedText::
+	text "おおめに"
+	cont "@"
+	text_end
+
+_ExpPointsText::
+	text_decimal wExpAmountGained, 2, 4
+	text "　けいけんちを　もらった！"
+	prompt
+
+_GrewLevelText::
+	text_ram wcd6d
+	text "は"
+	line "レベル　@"
+	text_decimal wCurEnemyLVL, 1, 3
+	text "に　あがった！@"
+	text_end
+
+_SuperEffectiveText::
+	text "こうかは　ばつぐんだ！"
+	prompt
+
+_NotVeryEffectiveText::
+	text "こうかは　いまひとつの　ようだ⋯"
+	prompt
+
+_SafariZoneEatingText::
+	text "やせいの　@"
+	text_ram wEnemyMonNick
+	text "は"
+	line "エサを　たべている！"
+	prompt
+
+_SafariZoneAngryText::
+	text "やせいの　@"
+	text_ram wEnemyMonNick
+	text "は"
+	line "おこっている！"
+	prompt
+
+_WildMonAppearedText::
+	text "あっ！　やせいの"
+	line "@"
+	text_ram wEnemyMonNick
+	text "が　とびだしてきた！"
+	prompt
+
+_HookedMonAttackedText::
+	text "つりあげた"
+	line "@"
+	text_ram wEnemyMonNick
+	text "が"
+	cont "おそいかかってきた！"
+	prompt

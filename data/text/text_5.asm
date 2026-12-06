@@ -1,88 +1,88 @@
 _IsEvolvingText::
-	text "What? @"
+	text "おや？　@"
 	text_ram wStringBuffer
-	text_start
-	line "is evolving!"
+	text "の"
+	line "ようすが　おかしい⋯！"
 	done
 
 _FellAsleepText::
-	text "<TARGET>"
-	line "fell asleep!"
+	text "<TARGET>は"
+	line "ねむってしまった！"
 	prompt
 
 _AlreadyAsleepText::
-	text "<TARGET>'s"
-	line "already asleep!"
+	text "<TARGET>は"
+	line "すでに　ねむっている！"
 	prompt
 
 _PoisonedText::
-	text "<TARGET>"
-	line "was poisoned!"
+	text "<TARGET>は"
+	line "どくを　あびた！"
 	prompt
 
 _BadlyPoisonedText::
-	text "<TARGET>'s"
-	line "badly poisoned!"
+	text "<TARGET>は"
+	line "もうどくを　あびた！"
 	prompt
 
 _BurnedText::
-	text "<TARGET>"
-	line "was burned!"
+	text "<TARGET>は"
+	line "やけどを　おった！"
 	prompt
 
 _FrozenText::
-	text "<TARGET>"
-	line "was frozen solid!"
+	text "<TARGET>は"
+	line "こおりついた！"
 	prompt
 
 _FireDefrostedText::
-	text "Fire defrosted"
-	line "<TARGET>!"
+	text "ほのおで　<TARGET>の"
+	line "こおりが　とけた！"
 	prompt
 
 _MonsStatsRoseText::
-	text "<USER>'s"
+	text "<USER>の"
 	line "@"
 	text_ram wStringBuffer
-	text "@"
+	text "が@"
 	text_end
 
 _GreatlyRoseText::
-	text "<SCROLL>greatly@"
+	text "<SCROLL>ぐーんと@"
 	text_end
 
 _RoseText::
-	text " rose!"
+	text "　あがった！"
 	prompt
 
 _MonsStatsFellText::
-	text "<TARGET>'s"
+	text "<TARGET>の"
 	line "@"
 	text_ram wStringBuffer
-	text "@"
+	text "が@"
 	text_end
 
 _GreatlyFellText::
-	text "<SCROLL>greatly@"
+	text "<SCROLL>がくっと@"
 	text_end
 
 _FellText::
-	text " fell!"
+	text "　さがった！"
 	prompt
 
 _RanFromBattleText::
-	text "<USER>"
-	line "ran from battle!"
+	text "<USER>は"
+	line "せんとうから　にげだした！"
 	prompt
 
 _RanAwayScaredText::
-	text "<TARGET>"
-	line "ran away scared!"
+	text "<TARGET>は"
+	line "おびえて　にげだした！"
 	prompt
 
 _WasBlownAwayText::
-	text "<TARGET>"
-	line "was blown away!"
+	text "<TARGET>は"
+	line "ふきとばされた！"
 	prompt
 
 _ChargeMoveEffectText::
@@ -90,188 +90,188 @@ _ChargeMoveEffectText::
 	text_end
 
 _MadeWhirlwindText::
-	text_start
-	line "made a whirlwind!"
+	text "の　まわりで"
+	line "くうきが　うずを　まく！"
 	prompt
 
 _TookInSunlightText::
-	text_start
-	line "took in sunlight!"
+	text "は"
+	line "ひかりを　きゅうしゅうした！"
 	prompt
 
 _LoweredItsHeadText::
-	text_start
-	line "lowered its head!"
+	text "は"
+	line "くびを　ひっこめた！"
 	prompt
 
 _SkyAttackGlowingText::
-	text_start
-	line "is glowing!"
+	text "を"
+	line "はげしい　ひかりが　つつむ！"
 	prompt
 
 _FlewUpHighText::
-	text_start
-	line "flew up high!"
+	text "は"
+	line "そらたかく　とびあがった！"
 	prompt
 
 _DugAHoleText::
-	text_start
-	line "dug a hole!"
+	text "は"
+	line "あなを　ほって　もぐった！"
 	prompt
 
 _BecameConfusedText::
-	text "<TARGET>"
-	line "became confused!"
+	text "<TARGET>は"
+	line "こんらんした！"
 	prompt
 
 _MimicLearnedMoveText::
-	text "<USER>"
-	line "learned"
-	cont "@"
+	text "<USER>は"
+	line "@"
 	text_ram wcd6d
-	text "!"
+	text "を"
+	cont "おぼえた！"
 	prompt
 
 _MoveWasDisabledText::
-	text "<TARGET>'s"
+	text "<TARGET>の"
 	line "@"
 	text_ram wcd6d
-	text " was"
-	cont "disabled!"
+	text "を"
+	cont "ふうじた！"
 	prompt
 
 _NothingHappenedText::
-	text "Nothing happened!"
+	text "しかし　なにも　おこらない！"
 	prompt
 
 _NoEffectText::
-	text "No effect!"
+	text "こうかが　ない！"
 	prompt
 
 _ButItFailedText::
-	text "But, it failed! "
+	text "しかし　うまく　きまらなかった！"
 	prompt
 
 _DidntAffectText::
-	text "It didn't affect"
-	line "<TARGET>!"
+	text "<TARGET>には"
+	line "きかなかった！"
 	prompt
 
 _IsUnaffectedText::
-	text "<TARGET>"
-	line "is unaffected!"
+	text "<TARGET>には"
+	line "なんの　えいきょうも　ない！"
 	prompt
 
 _ParalyzedMayNotAttackText::
-	text "<TARGET>'s"
-	line "paralyzed! It may"
-	cont "not attack!"
+	text "<TARGET>は　まひして"
+	line "わざが　でにくくなった！"
 	prompt
 
 _SubstituteText::
-	text "It created a"
-	line "SUBSTITUTE!"
+	text "<USER>の"
+	line "みがわりが　あらわれた！"
 	prompt
 
 _HasSubstituteText::
-	text "<USER>"
-	line "has a SUBSTITUTE!"
+	text "<USER>の"
+	line "みがわりは　もう　でている！"
 	prompt
 
 _TooWeakSubstituteText::
-	text "Too weak to make"
-	line "a SUBSTITUTE!"
+	text "みがわりを　だすには"
+	line "たいりょくが　たりない！"
 	prompt
 
 _WasSeededText::
-	text "<TARGET>"
-	line "was seeded!"
+	text "<TARGET>に"
+	line "たねを　うえつけた！"
 	prompt
 
 _EvadedAttackText::
-	text "<TARGET>"
-	line "evaded attack!"
+	text "<TARGET>は"
+	line "こうげきを　かわした！"
 	prompt
 
 _HitWithRecoilText::
-	text "<USER>'s"
-	line "hit with recoil!"
+	text "<USER>は"
+	line "はんどうで　ダメージを　うけた！"
 	prompt
 
 _ConvertedTypeText::
-	text "Converted type to"
-	line "<TARGET>'s!"
+	text "<TARGET>と"
+	line "おなじ　タイプに　なった！"
 	prompt
 
 _StatusChangesEliminatedText::
-	text "All STATUS changes"
-	line "are eliminated!"
+	text "すべての　のうりょくの"
+	line "へんかが　もとに　もどった！"
 	prompt
 
 _GettingPumpedText::
-	text "<USER>'s"
-	line "getting pumped!"
+	text "<USER>は"
+	line "はりきっている！"
 	prompt
 
 _StartedSleepingEffect::
-	text "<USER>"
-	line "started sleeping!"
+	text "<USER>は"
+	line "ねむりはじめた！"
 	done
 
 _FellAsleepBecameHealthyText::
-	text "<USER>"
-	line "fell asleep and"
-	cont "became healthy!"
+	text "<USER>は"
+	line "ねむって　げんきに"
+	cont "なった！"
 	done
 
 _RegainedHealthText::
-	text "<USER>"
-	line "regained health!"
+	text "<USER>は"
+	line "たいりょくを　かいふくした！"
 	prompt
 
 _TransformedText::
-	text "<USER>"
-	line "transformed into"
-	cont "@"
+	text "<USER>は"
+	line "@"
 	text_ram wcd6d
-	text "!"
+	text "に"
+	cont "へんしんした！"
 	prompt
 
 _LightScreenProtectedText::
-	text "<USER>'s"
-	line "protected against"
-	cont "special attacks!"
+	text "<USER>は"
+	line "とくしゅこうげきに"
+	cont "つよくなった！"
 	prompt
 
 _ReflectGainedArmorText::
-	text "<USER>"
-	line "gained armor!"
+	text "<USER>は"
+	line "ぶつりこうげきに"
+	cont "つよくなった！"
 	prompt
 
 _ShroudedInMistText::
-	text "<USER>'s"
-	line "shrouded in mist!"
+	text "<USER>は"
+	line "しろい　きりに　つつまれた！"
 	prompt
 
 _CoinsScatteredText::
-	text "Coins scattered"
-	line "everywhere!"
+	text "こばんが"
+	line "あたりに　ちらばった！"
 	prompt
 
 _SuckedHealthText::
-	text "Sucked health from"
-	line "<TARGET>!"
+	text "<TARGET>から"
+	line "たいりょくを　すいとった！"
 	prompt
 
 _DreamWasEatenText::
-	text "<TARGET>'s"
-	line "dream was eaten!"
+	text "<TARGET>の"
+	line "ゆめを　くった！"
 	prompt
 
 _TradeCenterOpponentText::
-	text "!"
+	text "！"
 	done
 
 _ColosseumOpponentText::
-	text "!"
+	text "！"
 	done

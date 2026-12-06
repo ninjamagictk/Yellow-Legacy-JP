@@ -1,81 +1,81 @@
 _EnemyAppearedText::
 	text_ram wEnemyMonNick
-	text_start
-	line "appeared!"
+	text "が"
+	line "あらわれた！"
 	prompt
 
 _TrainerWantsToFightText::
 	text_ram wTrainerName
-	text " wants"
-	line "to fight!"
+	text "が"
+	line "しょうぶを　しかけてきた！"
 	prompt
 
 _UnveiledGhostText::
-	text "SILPH SCOPE"
-	line "unveiled the"
-	cont "GHOST's identity!"
+	text "シルフスコープで"
+	line "ゆうれいの　しょうたいを"
+	cont "みやぶった！"
 	prompt
 
 _GhostCantBeIDdText::
-	text "Darn! The GHOST"
-	line "can't be ID'd!"
+	text "だめだ！　ゆうれいの"
+	line "しょうたいが　わからない！"
 	prompt
 
 _GoText::
-	text "Go! @"
+	text "ゆけっ！　@"
 	text_end
 
 _DoItText::
-	text "Do it! @"
+	text "いってこい！　@"
 	text_end
 
 _GetmText::
-	text "Get'm! @"
+	text "がんばれ！　@"
 	text_end
 
 _EnemysWeakText::
-	text "The enemy's weak!"
-	line "Get'm! @"
+	text "あいては　よわっている！"
+	line "チャンスだ！　@"
 	text_end
 
 _PlayerMon1Text::
 	text_ram wBattleMonNick
-	text "!"
+	text "！"
 	done
 
 _PlayerMon2Text::
 	text_ram wBattleMonNick
-	text " @"
+	text "　@"
 	text_end
 
 _EnoughText::
-	text "enough!@"
+	text "もういい！@"
 	text_end
 
 _OKExclamationText::
-	text "OK!@"
+	text "よくやった！@"
 	text_end
 
 _GoodText::
-	text "good!@"
+	text "いいぞ！@"
 	text_end
 
 _ComeBackText::
 	text_start
-	line "Come back!"
+	line "もどれ！"
 	done
 
 ; money related
 _PickUpPayDayMoneyText::
-	text "<PLAYER> picked up"
-	line "¥@"
+	text "<PLAYER>は"
+	line "@"
 	text_bcd wTotalPayDayMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
-	text "!"
+	text "円　ひろった！"
 	prompt
 
 _ClearSaveDataText::
-	text "Clear all saved"
-	line "data?"
+	text "セーブデータを"
+	line "すべて　けしますか？"
 	done
 
 _WhichFloorText::

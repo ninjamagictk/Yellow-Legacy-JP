@@ -1,0 +1,316 @@
+# 戦闘の始まり・入れ替え（data/text/text_3.asm の先頭）
+@@ data/text/text_3.asm
+_EnemyAppearedText::
+	text_ram wEnemyMonNick
+	text "が"
+	line "あらわれた！"
+	prompt
+
+_TrainerWantsToFightText::
+	text_ram wTrainerName
+	text "が"
+	line "しょうぶを　しかけてきた！"
+	prompt
+
+_UnveiledGhostText::
+	text "シルフスコープで"
+	line "ゆうれいの　しょうたいを"
+	cont "みやぶった！"
+	prompt
+
+_GhostCantBeIDdText::
+	text "だめだ！　ゆうれいの"
+	line "しょうたいが　わからない！"
+	prompt
+
+_GoText::
+	text "ゆけっ！　@"
+	text_end
+
+_DoItText::
+	text "いってこい！　@"
+	text_end
+
+_GetmText::
+	text "がんばれ！　@"
+	text_end
+
+_EnemysWeakText::
+	text "あいては　よわっている！"
+	line "チャンスだ！　@"
+	text_end
+
+_PlayerMon1Text::
+	text_ram wBattleMonNick
+	text "！"
+	done
+
+_PlayerMon2Text::
+	text_ram wBattleMonNick
+	text "　@"
+	text_end
+
+_EnoughText::
+	text "もういい！@"
+	text_end
+
+_OKExclamationText::
+	text "よくやった！@"
+	text_end
+
+_GoodText::
+	text "いいぞ！@"
+	text_end
+
+_ComeBackText::
+	text_start
+	line "もどれ！"
+	done
+
+_PickUpPayDayMoneyText::
+	text "<PLAYER>は"
+	line "@"
+	text_bcd wTotalPayDayMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
+	text "円　ひろった！"
+	prompt
+
+_ClearSaveDataText::
+	text "セーブデータを"
+	line "すべて　けしますか？"
+	done
+
+# お店・ポケモンセンター・技を覚える（data/text/text_7.asm）
+@@ data/text/text_7.asm
+_PokemonText::
+	text "ポケモン！"
+	done
+
+_PokemartGreetingText::
+	text "いらっしゃいませ！"
+	next "なにに　いたしましょう？"
+	done
+
+_PokemonFaintedText::
+	text_ram wcd6d
+	text "は"
+	line "たおれた！"
+	done
+
+_PlayerBlackedOutText::
+	text "<PLAYER>の　てもとには"
+	line "たたかえる　ポケモンが"
+	cont "いない！"
+
+	para "<PLAYER>は"
+	line "めのまえが　まっくらに　なった！"
+	prompt
+
+_RepelWoreOffText::
+	text "むしよけスプレーの"
+	line "こうかが　きれた！"
+	done
+
+_RepelWoreOffUseAnotherText::
+	text_ram wStringBuffer
+	text "の"
+	line "こうかが　きれた！"
+
+	para "もうひとつ　つかいますか？"
+	done
+
+_PokemartBuyingGreetingText::
+	text "ごゆっくり　どうぞ！"
+	done
+
+_PokemartTellBuyPriceText::
+	text_ram wStringBuffer
+	text "ですね？"
+	line "ぜんぶで　@"
+	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
+	text "円に"
+	cont "なります。よろしいですか？"
+	done
+
+_PokemartBoughtItemText::
+	text "はい　どうぞ！"
+	line "まいど　ありがとう"
+	cont "ございます！"
+	prompt
+
+_PokemartNotEnoughMoneyText::
+	text "おかねが"
+	line "たりない　ようです。"
+	prompt
+
+_PokemartItemBagFullText::
+	text "これいじょう"
+	line "どうぐを　もてません。"
+	prompt
+
+_PokemonSellingGreetingText::
+	text "なにを　うって"
+	line "いただけますか？"
+	done
+
+_PokemartTellSellPriceText::
+	text "そうですね⋯"
+	line "@"
+	text_bcd hMoney, 3 | LEADING_ZEROES | LEFT_ALIGN
+	text "円で　いかがでしょう？"
+	done
+
+_PokemartItemBagEmptyText::
+	text "うれるものを"
+	line "なにも　もっていません。"
+	prompt
+
+_PokemartUnsellableItemText::
+	text "それには　ねだんを"
+	line "つけられません。"
+	prompt
+
+_PokemartThankYouText::
+	text "まいど　ありがとう　ございます！"
+	done
+
+_PokemartAnythingElseText::
+	text "ほかにも　なにか"
+	line "ございますか？"
+	done
+
+_LearnedMove1Text::
+	text_ram wLearnMoveMonName
+	text "は"
+	line "あたらしく　@"
+	text_ram wStringBuffer
+	text "を"
+	cont "おぼえた！@"
+	text_end
+
+_WhichMoveToForgetText::
+	text "どの　わざを"
+	next "わすれさせますか？"
+	done
+
+_AbandonLearningText::
+	text "それでは⋯　@"
+	text_ram wStringBuffer
+	text "を"
+	line "おぼえるのを　あきらめますか？"
+	done
+
+_DidNotLearnText::
+	text_ram wLearnMoveMonName
+	text "は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "おぼえずに　おわった！"
+	prompt
+
+_TryingToLearnText::
+	text_ram wLearnMoveMonName
+	text "は"
+	line "あたらしく　@"
+	text_ram wStringBuffer
+	text "を"
+	cont "おぼえたい⋯！"
+
+	para "しかし　@"
+	text_ram wLearnMoveMonName
+	text "は"
+	line "わざを　4つ　おぼえるので"
+	cont "せいいっぱいだ！"
+
+	para "@"
+	text_ram wStringBuffer
+	text "の　かわりに"
+	line "ほかの　わざを"
+	cont "わすれさせますか？"
+	done
+
+_OneTwoAndText::
+	text "1　2の⋯@"
+	text_end
+
+_PoofText::
+	text "　ポカン！@"
+	text_end
+
+_ForgotAndText::
+	text_start
+	para "@"
+	text_ram wLearnMoveMonName
+	text "は"
+	line "@"
+	text_ram wcd6d
+	text "の"
+	cont "つかいかたを　きれいに　わすれた！"
+
+	para "そして⋯"
+	prompt
+
+_HMCantDeleteText::
+	text "ひでんの　わざは"
+	line "わすれさせられません！"
+	prompt
+
+_PokemonCenterWelcomeText::
+	text "ポケモンセンターに"
+	line "ようこそ！"
+
+	para "ここでは　ポケモンの"
+	line "たいりょくを"
+	cont "かいふく　いたします！"
+	prompt
+
+_ShallWeHealYourPokemonText::
+	text "あなたの　ポケモンを"
+	line "やすませてあげますか？"
+	done
+
+_NeedYourPokemonText::
+	text "それでは"
+	line "おあずかり　いたします！"
+	done
+
+_TemPokemonOuNao::
+	text "ポケモンを"
+	line "もっていないようですね。"
+	done
+
+_PokemonFightingFitText::
+	text "おまちどおさまでした！"
+	line "おあずかりした　ポケモンは"
+	cont "みんな　げんきに　なりました！"
+	prompt
+
+_PokemonCenterFarewellText::
+	text "またの　ごりようを"
+	line "おまちしてます！"
+	done
+
+_LooksContentText::
+	text "きもちよさそうに"
+	line "ねむっている。"
+	done
+
+_CableClubNPCAreaReservedFor2FriendsLinkedByCableText::
+	text "ここは"
+	line "つうしんケーブルで"
+	cont "つながった　ふたりの"
+	cont "ための　ばしょです。"
+	done
+
+_CableClubNPCWelcomeText::
+	text "ケーブルクラブへ"
+	line "ようこそ！"
+	done
+
+_CableClubNPCPleaseApplyHereHaveToSaveText::
+	text "こちらで　うけつけます。"
+
+	para "つうしんの　まえに"
+	line "レポートを　かかせて"
+	cont "いただきます。"
+	done
