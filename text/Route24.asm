@@ -1,184 +1,183 @@
 _Route24CooltrainerM1YouBeatOurContestText::
-	text "Congratulations!"
-	line "You beat our 5"
-	cont "contest trainers!@"
+	text "おめでとう！"
+	line "5にんの　トレーナーに"
+	cont "かちぬいたね！@"
 	text_end
 
 _Route24CooltrainerM1YouJustEarnedAPrizeText::
 	text_start
 
-	para "You just earned a"
-	line "fabulous prize!"
+	para "すてきな　しょうひんを"
+	line "プレゼント　しよう！"
 	prompt
 
 _Route24CooltrainerM1ReceivedNuggetText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER>は"
+	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を　もらった！@"
 	text_end
 
 _Route24CooltrainerM1NoRoomText::
-	text "You don't have"
-	line "any room!"
+	text "にもつが"
+	line "いっぱいだね！"
 	done
 
 _Route24CooltrainerM1JoinTeamRocketText::
-	text "By the way, would"
-	line "you like to join"
-	cont "TEAM ROCKET?"
+	text "ところで　きみ"
+	line "ロケットだんに"
+	cont "はいらないか？"
 
-	para "We're a group"
-	line "dedicated to evil"
-	cont "using #MON!"
+	para "ポケモンを　つかって"
+	line "わるい　ことを　する"
+	cont "グループさ！"
 
-	para "Want to join?"
+	para "はいりたいだろ？"
 
-	para "Are you sure?"
+	para "ほんとうに　いやか？"
 
-	para "Come on, join us!"
+	para "いいから　はいれよ！"
 
-	para "I'm telling you"
-	line "to join!"
+	para "はいれと"
+	line "いってるんだ！"
 
-	para "OK, you need"
-	line "convincing!"
-
-	para "I'll make you an"
-	line "offer you can't"
-	cont "refuse!"
+	para "よし　わからないなら"
+	line "ちからずくで"
+	cont "わからせて　やる！"
 	done
 
 _Route24CooltrainerM1DefeatedText::
-	text "Arrgh!"
-	line "You are good!"
+	text "くそっ！"
+	line "つよいな！"
 	prompt
 
 _Route24CooltrainerM1YouCouldBecomeATopLeaderText::
-	text "With your ability,"
-	line "you could become"
-	cont "a top leader in"
-	cont "TEAM ROCKET!"
+	text "きみの　うでなら"
+	line "ロケットだんの"
+	cont "かんぶにも"
+	cont "なれるのに！"
 	done
 
 _Route24CooltrainerM2BattleText::
-	text "I saw your feat"
-	line "from the grass!"
+	text "くさむらから"
+	line "きみの　かつやくを"
+	cont "みていたよ！"
 	done
 
 _Route24CooltrainerM2EndBattleText::
-	text "I"
-	line "thought not!"
+	text "やっぱり"
+	line "だめか！"
 	prompt
 
 _Route24CooltrainerM2AfterBattleText::
-	text "I hid because the"
-	line "people on the"
-	cont "bridge scared me!"
+	text "はしの　うえの"
+	line "ひとたちが　こわくて"
+	cont "かくれてたんだ！"
 	done
 
 _Route24CooltrainerM3BattleText::
-	text "OK! I'm No. 5!"
-	line "I'll stomp you!"
+	text "よし！　5ばんめは"
+	line "おれだ！　ふみつぶす！"
 	done
 
 _Route24CooltrainerM3EndBattleText::
-	text "Whoa!"
-	line "Too much!"
+	text "うわっ！"
+	line "つよすぎる！"
 	prompt
 
 _Route24CooltrainerM3AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "ぜんりょくを　つくした！"
+	line "くいは　ない！"
 	done
 
 _Route24CooltrainerF1BattleText::
-	text "I'm No. 4!"
-	line "Getting tired?"
+	text "4ばんめは　わたし！"
+	line "つかれて　きた？"
 	done
 
 _Route24CooltrainerF1EndBattleText::
-	text "I lost"
-	line "too!"
+	text "わたしも"
+	line "まけちゃった！"
 	prompt
 
 _Route24CooltrainerF1AfterBattleText::
-	text "I did my best, so"
-	line "I've no regrets!"
+	text "ぜんりょくを　だしたから"
+	line "くいは　ないわ！"
 	done
 
 _Route24Youngster1BattleText::
-	text "Here's No. 3!"
-	line "I won't be easy!"
+	text "3ばんめは　ぼく！"
+	line "かんたんには　いかないよ！"
 	done
 
 _Route24Youngster1EndBattleText::
-	text "Ow!"
-	line "Stomped flat!"
+	text "いてっ！"
+	line "ぺしゃんこだ！"
 	prompt
 
 _Route24Youngster1AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "ぜんりょくを　つくした！"
+	line "くいは　ないよ！"
 	done
 
 _Route24CooltrainerF2BattleText::
-	text "I'm second!"
-	line "Now it's serious!"
+	text "2ばんめは　わたし！"
+	line "ここからは　ほんきよ！"
 	done
 
 _Route24CooltrainerF2EndBattleText::
-	text "How could I"
-	line "lose?"
+	text "どうして"
+	line "まけたの？"
 	prompt
 
 _Route24CooltrainerF2AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "ぜんりょくを　つくした！"
+	line "くいは　ないわ！"
 	done
 
 _Route24Youngster2BattleText::
-	text "This is NUGGET"
-	line "BRIDGE! Beat us 5"
-	cont "trainers and win"
-	cont "a fabulous prize!"
+	text "ここは"
+	line "ゴールデンボールブリッジ！"
 
-	para "Think you got"
-	line "what it takes?"
+	para "5にんの　トレーナーに"
+	line "かてば　すてきな"
+	cont "しょうひんが　もらえる！"
+
+	para "きみに　できるかな？"
 	done
 
 _Route24Youngster2EndBattleText::
-	text "Whoo!"
-	line "Good stuff!"
+	text "わあ！"
+	line "なかなか　やるね！"
 	prompt
 
 _Route24Youngster2AfterBattleText::
-	text "I did my best, I"
-	line "have no regrets!"
+	text "ぜんりょくを　つくした！"
+	line "くいは　ないよ！"
 	done
 
 _Route24DamianText1::
-	text "I should release"
-	line "my CHARMANDER"
-	cont "because it's"
-	cont "weak!"
+	text "この　ヒトカゲ"
+	line "よわいから"
+	cont "にがそうと"
+	cont "おもってるんだ！"
 
-	para "If you want it,"
-	line "it's yours."
+	para "ほしいなら"
+	line "あげるよ。"
 	done
 
 _Route24DamianText2::
-	text "Good luck with"
-	line "that.@"
+	text "せいぜい"
+	line "がんばってね。@"
 	text_end
 
 _Route24DamianText3::
-	text "Oh... I'd better"
-	line "release it then."
+	text "そう⋯　じゃあ"
+	line "にがすとするか。"
 	done
 
 _Route24DamianText4::
-	text "How's that weak"
-	line "old CHARMANDER"
-	cont "doing?"
+	text "あの　よわっちい"
+	line "ヒトカゲは"
+	cont "げんきに　してる？"
 	done

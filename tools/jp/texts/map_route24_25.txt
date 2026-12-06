@@ -1,0 +1,523 @@
+# 24ばんどうろ・25ばんどうろ
+@@ text/Route24.asm
+_Route24CooltrainerM1YouBeatOurContestText::
+	text "おめでとう！"
+	line "5にんの　トレーナーに"
+	cont "かちぬいたね！@"
+	text_end
+
+_Route24CooltrainerM1YouJustEarnedAPrizeText::
+	text_start
+
+	para "すてきな　しょうひんを"
+	line "プレゼント　しよう！"
+	prompt
+
+_Route24CooltrainerM1ReceivedNuggetText::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を　もらった！@"
+	text_end
+
+_Route24CooltrainerM1NoRoomText::
+	text "にもつが"
+	line "いっぱいだね！"
+	done
+
+_Route24CooltrainerM1JoinTeamRocketText::
+	text "ところで　きみ"
+	line "ロケットだんに"
+	cont "はいらないか？"
+
+	para "ポケモンを　つかって"
+	line "わるい　ことを　する"
+	cont "グループさ！"
+
+	para "はいりたいだろ？"
+
+	para "ほんとうに　いやか？"
+
+	para "いいから　はいれよ！"
+
+	para "はいれと"
+	line "いってるんだ！"
+
+	para "よし　わからないなら"
+	line "ちからずくで"
+	cont "わからせて　やる！"
+	done
+
+_Route24CooltrainerM1DefeatedText::
+	text "くそっ！"
+	line "つよいな！"
+	prompt
+
+_Route24CooltrainerM1YouCouldBecomeATopLeaderText::
+	text "きみの　うでなら"
+	line "ロケットだんの"
+	cont "かんぶにも"
+	cont "なれるのに！"
+	done
+
+_Route24CooltrainerM2BattleText::
+	text "くさむらから"
+	line "きみの　かつやくを"
+	cont "みていたよ！"
+	done
+
+_Route24CooltrainerM2EndBattleText::
+	text "やっぱり"
+	line "だめか！"
+	prompt
+
+_Route24CooltrainerM2AfterBattleText::
+	text "はしの　うえの"
+	line "ひとたちが　こわくて"
+	cont "かくれてたんだ！"
+	done
+
+_Route24CooltrainerM3BattleText::
+	text "よし！　5ばんめは"
+	line "おれだ！　ふみつぶす！"
+	done
+
+_Route24CooltrainerM3EndBattleText::
+	text "うわっ！"
+	line "つよすぎる！"
+	prompt
+
+_Route24CooltrainerM3AfterBattleText::
+	text "ぜんりょくを　つくした！"
+	line "くいは　ない！"
+	done
+
+_Route24CooltrainerF1BattleText::
+	text "4ばんめは　わたし！"
+	line "つかれて　きた？"
+	done
+
+_Route24CooltrainerF1EndBattleText::
+	text "わたしも"
+	line "まけちゃった！"
+	prompt
+
+_Route24CooltrainerF1AfterBattleText::
+	text "ぜんりょくを　だしたから"
+	line "くいは　ないわ！"
+	done
+
+_Route24Youngster1BattleText::
+	text "3ばんめは　ぼく！"
+	line "かんたんには　いかないよ！"
+	done
+
+_Route24Youngster1EndBattleText::
+	text "いてっ！"
+	line "ぺしゃんこだ！"
+	prompt
+
+_Route24Youngster1AfterBattleText::
+	text "ぜんりょくを　つくした！"
+	line "くいは　ないよ！"
+	done
+
+_Route24CooltrainerF2BattleText::
+	text "2ばんめは　わたし！"
+	line "ここからは　ほんきよ！"
+	done
+
+_Route24CooltrainerF2EndBattleText::
+	text "どうして"
+	line "まけたの？"
+	prompt
+
+_Route24CooltrainerF2AfterBattleText::
+	text "ぜんりょくを　つくした！"
+	line "くいは　ないわ！"
+	done
+
+_Route24Youngster2BattleText::
+	text "ここは"
+	line "ゴールデンボールブリッジ！"
+
+	para "5にんの　トレーナーに"
+	line "かてば　すてきな"
+	cont "しょうひんが　もらえる！"
+
+	para "きみに　できるかな？"
+	done
+
+_Route24Youngster2EndBattleText::
+	text "わあ！"
+	line "なかなか　やるね！"
+	prompt
+
+_Route24Youngster2AfterBattleText::
+	text "ぜんりょくを　つくした！"
+	line "くいは　ないよ！"
+	done
+
+_Route24DamianText1::
+	text "この　ヒトカゲ"
+	line "よわいから"
+	cont "にがそうと"
+	cont "おもってるんだ！"
+
+	para "ほしいなら"
+	line "あげるよ。"
+	done
+
+_Route24DamianText2::
+	text "せいぜい"
+	line "がんばってね。@"
+	text_end
+
+_Route24DamianText3::
+	text "そう⋯　じゃあ"
+	line "にがすとするか。"
+	done
+
+_Route24DamianText4::
+	text "あの　よわっちい"
+	line "ヒトカゲは"
+	cont "げんきに　してる？"
+	done
+
+@@ text/Route25.asm
+_Route25Youngster1BattleText::
+	text "この　あたりの"
+	line "トレーナーは"
+	cont "ここで　れんしゅう"
+	cont "するんだ！"
+	done
+
+_Route25Youngster1EndBattleText::
+	text "なかなか"
+	line "やるね。"
+	prompt
+
+_Route25Youngster1AfterBattleText::
+	text "どんな　ポケモンにも"
+	line "じゃくてんは　ある。"
+
+	para "いろんな　しゅるいを"
+	line "そだてると　いいよ。"
+	done
+
+_Route25Youngster2BattleText::
+	text "パパが　クチバシティの"
+	line "サントアンヌごうの"
+	cont "パーティに　つれていって"
+	cont "くれたんだ！"
+	done
+
+_Route25Youngster2EndBattleText::
+	text "べつに"
+	line "おこってないよ！"
+	prompt
+
+_Route25Youngster2AfterBattleText::
+	text "サントアンヌごうには"
+	line "せかいじゅうの"
+	cont "トレーナーが　いたよ。"
+	done
+
+_Route25CooltrainerMBattleText::
+	text "おれは　イケてる。"
+	line "かのじょも　いるぜ！"
+	done
+
+_Route25CooltrainerMEndBattleText::
+	text "あーあ"
+	line "くそ⋯"
+	prompt
+
+_Route25CooltrainerMAfterBattleText::
+	text "まあ　いいさ。"
+	line "かのじょが"
+	cont "なぐさめて　くれる。"
+	done
+
+_Route25CooltrainerF1BattleText::
+	text "ねえ！　わたしの"
+	line "かれし　かっこいいの！"
+	done
+
+_Route25CooltrainerF1EndBattleText::
+	text "スランプ"
+	line "なのよ！"
+	prompt
+
+_Route25CooltrainerF1AfterBattleText::
+	text "かれも　あなたくらい"
+	line "つよければ　いいのに！"
+	done
+
+_Route25Youngster3BattleText::
+	text "きみとは　たたかう"
+	line "うんめいだと"
+	cont "おもってた！"
+	done
+
+_Route25Youngster3EndBattleText::
+	text "まけるのも"
+	line "わかってた！"
+	prompt
+
+_Route25Youngster3AfterBattleText::
+	text "ポケモンが"
+	line "こんらんしたり"
+	cont "ねむったりしたら"
+	cont "いれかえよう！"
+	done
+
+_Route25CooltrainerF2BattleText::
+	text "ともだちが"
+	line "かわいい　ポケモンを"
+	cont "もってるの。"
+	cont "うらやましい！"
+	done
+
+_Route25CooltrainerF2EndBattleText::
+	text "もう"
+	line "うらやましくない！"
+	prompt
+
+_Route25CooltrainerF2AfterBattleText::
+	text "おつきみやまから"
+	line "きたの？"
+	cont "ピッピ　ちょうだい？"
+	done
+
+_Route25Hiker1BattleText::
+	text "おつきみやまから"
+	line "おりてきた　ところだが"
+	cont "じゅんびは　できてるぞ！"
+	done
+
+_Route25Hiker1EndBattleText::
+	text "よく"
+	line "がんばったな！"
+	prompt
+
+_Route25Hiker1AfterBattleText::
+	text "ちくしょう！"
+	line "やまの　なかで"
+	cont "ズバットに"
+	cont "かまれたんだ。"
+	done
+
+_Route25Hiker2BattleText::
+	text "みさきに　すんでいる"
+	line "ポケモンマニアに"
+	cont "あいに　いくんだ！"
+	done
+
+_Route25Hiker2EndBattleText::
+	text "やられた！"
+	line "まいったな。"
+	prompt
+
+_Route25Hiker2AfterBattleText::
+	text "あの　マニアは"
+	line "めずらしい　ポケモンを"
+	cont "たくさん　もってるんだ。"
+	done
+
+_Route25Hiker3BattleText::
+	text "マサキに　あいに"
+	line "いくのか？"
+	cont "そのまえに　しょうぶだ！"
+	done
+
+_Route25Hiker3EndBattleText::
+	text "たいした"
+	line "もんだ。"
+	prompt
+
+_Route25Hiker3AfterBattleText::
+	text "したの　みちは"
+	line "ハナダシティへの"
+	cont "ちかみちだ。"
+	done
+
+_Route25BillSignText::
+	text "みさきの　こや"
+	line "マサキの　いえ"
+	done
+
+@@ text/BillsHouse.asm
+_BillsHouseBillDontLeaveText::
+	text "ちょっと！"
+	line "いかんといて！　まって！"
+	done
+
+_BillsHouseBillImNotAPokemonText::
+	text "やあ！　ぼくは"
+	line "ポケモン⋯"
+	cont "⋯ちゃうちゃう！"
+
+	para "ぼくは　マサキ！"
+	line "ほんまもんの"
+	cont "ポケモンマニアや！"
+
+	para "なんや　その"
+	line "うたがう　めは！"
+
+	para "ほんまやで！"
+	line "じっけんに　しっぱいして"
+	cont "ポケモンと"
+	cont "まざって　しもたんや！"
+
+	para "なあ　たのむわ！"
+	line "てつだって　くれへん？"
+	done
+
+_BillsHouseBillUseSeparationSystemText::
+	text "ぼくが"
+	line "テレポーターに　はいったら"
+	cont "パソコンで"
+	cont "ぶんりシステムを"
+	cont "うごかして　な！"
+	done
+
+_BillsHouseBillNoYouGottaHelpText::
+	text "えっ　いやや！？"
+	line "こまってる　ひとを"
+	cont "みすてるんか？"
+
+	para "なあ　たのむわ！"
+	line "ええやろ？"
+	cont "よっしゃ　きまりや！"
+	prompt
+
+_BillsHouseBillThankYouText::
+	text "マサキ『やったー！"
+	line "おおきに！"
+	cont "たすかったわ！』"
+
+	para "ぼくの　ポケモン"
+	line "コレクションを"
+	cont "みに　きたんか？"
+	cont "ちゃう？"
+	cont "なんや　ざんねんやな。"
+
+	para "おれいを　せな⋯"
+	line "そや　これなんか"
+	cont "どうやろ。"
+	prompt
+
+_SSTicketReceivedText::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_SSTicketNoRoomText::
+	text "にもつが"
+	line "いっぱいやで！"
+	done
+
+_BillsHouseBillWhyDontYouGoInsteadOfMeText::
+	text "クチバシティに"
+	line "サントアンヌごうって"
+	cont "ふねが　きてるんや。"
+
+	para "のっとる　きゃくは"
+	line "みんな　トレーナーや！"
+
+	para "パーティに"
+	line "よばれたんやけど"
+	cont "かたくるしいのは"
+	cont "にがてでな。"
+
+	para "かわりに"
+	line "いってきて　くれへん？"
+	done
+
+_BillsHouseBillCheckOutMyRarePokemonText::
+	text "マサキ『ほな"
+	line "ぼくの　パソコンで"
+	cont "めずらしい　ポケモンを"
+	cont "みていって　な！』"
+	done
+
+@@ text/BikeShop.asm
+_BikeShopClerkWelcomeText::
+	text "いらっしゃいませ！"
+	line "じてんしゃやへ　ようこそ！"
+
+	para "あなたに　ぴったりの"
+	line "じてんしゃが"
+	cont "ありますよ！"
+	prompt
+
+_BikeShopClerkDoYouLikeItText::
+	text "かっこいい　でしょう！"
+	line "いかがですか？"
+	done
+
+_BikeShopCantAffordText::
+	text "すみません！"
+	line "おかねが　たりませんね！"
+	prompt
+
+_BikeShopClerkOhThatsAVoucherText::
+	text "おや　それは⋯"
+
+	para "じてんしゃの"
+	line "ひきかえけん！"
+
+	para "はい！　どうぞ！"
+	prompt
+
+_BikeShopExchangedVoucherText::
+	text "<PLAYER>は"
+	line "ひきかえけんを"
+	cont "じてんしゃと"
+	cont "こうかんした！@"
+	text_end
+
+_BikeShopComeAgainText::
+	text "また　どうぞ！"
+	done
+
+_BikeShopClerkHowDoYouLikeYourBicycleText::
+	text "あたらしい"
+	line "じてんしゃは"
+	cont "いかがですか？"
+
+	para "サイクリングロードや"
+	line "どうくつの　なかでも"
+	cont "のれますよ！"
+	done
+
+_BikeShopBagFullText::
+	text "にもつを"
+	line "かたづけて　きてね！"
+	done
+
+_BikeShopMiddleAgedWomanText::
+	text "わたしは　ふつうの"
+	line "ママチャリで"
+	cont "じゅうぶんよ！"
+
+	para "マウンテンバイクには"
+	line "かいものかごが"
+	cont "つけられないもの！"
+	done
+
+_BikeShopYoungsterTheseBikesAreExpensiveText::
+	text "ここの　じてんしゃ"
+	line "かっこいいけど"
+	cont "すごく　たかいんだ！"
+	done
+
+_BikeShopYoungsterCoolBikeText::
+	text "わあ　きみの"
+	line "じてんしゃ"
+	cont "すごく　かっこいい！"
+	done

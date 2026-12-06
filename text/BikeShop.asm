@@ -1,71 +1,75 @@
 _BikeShopClerkWelcomeText::
-	text "Hi! Welcome to"
-	line "our BIKE SHOP."
+	text "いらっしゃいませ！"
+	line "じてんしゃやへ　ようこそ！"
 
-	para "Have we got just"
-	line "the BIKE for you!"
+	para "あなたに　ぴったりの"
+	line "じてんしゃが"
+	cont "ありますよ！"
 	prompt
 
 _BikeShopClerkDoYouLikeItText::
-	text "It's a cool BIKE!"
-	line "Do you want it?"
+	text "かっこいい　でしょう！"
+	line "いかがですか？"
 	done
 
 _BikeShopCantAffordText::
-	text "Sorry! You can't"
-	line "afford it!"
+	text "すみません！"
+	line "おかねが　たりませんね！"
 	prompt
 
 _BikeShopClerkOhThatsAVoucherText::
-	text "Oh, that's..."
+	text "おや　それは⋯"
 
-	para "A BIKE VOUCHER!"
+	para "じてんしゃの"
+	line "ひきかえけん！"
 
-	para "OK! Here you go!"
+	para "はい！　どうぞ！"
 	prompt
 
 _BikeShopExchangedVoucherText::
-	text "<PLAYER> exchanged"
-	line "the BIKE VOUCHER"
-	cont "for a BICYCLE.@"
+	text "<PLAYER>は"
+	line "ひきかえけんを"
+	cont "じてんしゃと"
+	cont "こうかんした！@"
 	text_end
 
 _BikeShopComeAgainText::
-	text "Come back again"
-	line "sometime!"
+	text "また　どうぞ！"
 	done
 
 _BikeShopClerkHowDoYouLikeYourBicycleText::
-	text "How do you like"
-	line "your new BICYCLE?"
+	text "あたらしい"
+	line "じてんしゃは"
+	cont "いかがですか？"
 
-	para "You can take it"
-	line "on CYCLING ROAD"
-	cont "and in caves!"
+	para "サイクリングロードや"
+	line "どうくつの　なかでも"
+	cont "のれますよ！"
 	done
 
 _BikeShopBagFullText::
-	text "You better make"
-	line "room for this!"
+	text "にもつを"
+	line "かたづけて　きてね！"
 	done
 
 _BikeShopMiddleAgedWomanText::
-	text "A plain city BIKE"
-	line "is good enough"
-	cont "for me!"
+	text "わたしは　ふつうの"
+	line "ママチャリで"
+	cont "じゅうぶんよ！"
 
-	para "You can't put a"
-	line "shopping basket"
-	cont "on an MTB!"
+	para "マウンテンバイクには"
+	line "かいものかごが"
+	cont "つけられないもの！"
 	done
 
 _BikeShopYoungsterTheseBikesAreExpensiveText::
-	text "These BIKEs are"
-	line "cool, but they're"
-	cont "way expensive!"
+	text "ここの　じてんしゃ"
+	line "かっこいいけど"
+	cont "すごく　たかいんだ！"
 	done
 
 _BikeShopYoungsterCoolBikeText::
-	text "Wow. Your BIKE is"
-	line "really cool!"
+	text "わあ　きみの"
+	line "じてんしゃ"
+	cont "すごく　かっこいい！"
 	done

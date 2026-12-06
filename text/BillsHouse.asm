@@ -1,93 +1,96 @@
 _BillsHouseBillDontLeaveText::
-	text "Whoa, don't go"
-	line "anywhere, wait!"
+	text "ちょっと！"
+	line "いかんといて！　まって！"
 	done
 
 _BillsHouseBillImNotAPokemonText::
-	text "Hiya! I'm a"
-	line "#MON..."
-	cont "...No I'm not!"
+	text "やあ！　ぼくは"
+	line "ポケモン⋯"
+	cont "⋯ちゃうちゃう！"
 
-	para "Call me BILL!"
-	line "I'm a true blue"
-	cont "#MANIAC! Hey!"
-	cont "What's with that"
-	cont "skeptical look?"
+	para "ぼくは　マサキ！"
+	line "ほんまもんの"
+	cont "ポケモンマニアや！"
 
-	para "I'm not joshing"
-	line "you, I screwed up"
-	cont "an experiment and"
-	cont "got combined with"
-	cont "a #MON!"
+	para "なんや　その"
+	line "うたがう　めは！"
 
-	para "So, how about it?"
-	line "Help me out here!"
+	para "ほんまやで！"
+	line "じっけんに　しっぱいして"
+	cont "ポケモンと"
+	cont "まざって　しもたんや！"
+
+	para "なあ　たのむわ！"
+	line "てつだって　くれへん？"
 	done
 
 _BillsHouseBillUseSeparationSystemText::
-	text "When I'm in the"
-	line "TELEPORTER, go to"
-	cont "my PC and run the"
-	cont "Cell Separation"
-	cont "System!"
+	text "ぼくが"
+	line "テレポーターに　はいったら"
+	cont "パソコンで"
+	cont "ぶんりシステムを"
+	cont "うごかして　な！"
 	done
 
 _BillsHouseBillNoYouGottaHelpText::
-	text "No!? Come on, you"
-	line "gotta help a guy"
-	cont "in deep trouble!"
+	text "えっ　いやや！？"
+	line "こまってる　ひとを"
+	cont "みすてるんか？"
 
-	para "What do you say,"
-	line "chief? Please?"
-	cont "OK? All right!"
+	para "なあ　たのむわ！"
+	line "ええやろ？"
+	cont "よっしゃ　きまりや！"
 	prompt
 
 _BillsHouseBillThankYouText::
-	text "BILL: Yeehah!"
-	line "Thanks, bud! I"
-	cont "owe you one!"
+	text "マサキ『やったー！"
+	line "おおきに！"
+	cont "たすかったわ！』"
 
-	para "So, did you come"
-	line "to see my #MON"
-	cont "collection?"
-	cont "You didn't?"
-	cont "That's a bummer."
+	para "ぼくの　ポケモン"
+	line "コレクションを"
+	cont "みに　きたんか？"
+	cont "ちゃう？"
+	cont "なんや　ざんねんやな。"
 
-	para "I've got to thank"
-	line "you... Oh here,"
-	cont "maybe this'll do."
+	para "おれいを　せな⋯"
+	line "そや　これなんか"
+	cont "どうやろ。"
 	prompt
 
 _SSTicketReceivedText::
-	text "<PLAYER> received"
-	line "an @"
+	text "<PLAYER>は"
+	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _SSTicketNoRoomText::
-	text "You've got too"
-	line "much stuff, bud!"
+	text "にもつが"
+	line "いっぱいやで！"
 	done
 
 _BillsHouseBillWhyDontYouGoInsteadOfMeText::
-	text "That cruise ship,"
-	line "S.S.ANNE, is in"
-	cont "VERMILION CITY."
-	cont "Its passengers"
-	cont "are all trainers!"
+	text "クチバシティに"
+	line "サントアンヌごうって"
+	cont "ふねが　きてるんや。"
 
-	para "They invited me"
-	line "to their party,"
-	cont "but I can't stand"
-	cont "fancy do's. Why"
-	cont "don't you go"
-	cont "instead of me?"
+	para "のっとる　きゃくは"
+	line "みんな　トレーナーや！"
+
+	para "パーティに"
+	line "よばれたんやけど"
+	cont "かたくるしいのは"
+	cont "にがてでな。"
+
+	para "かわりに"
+	line "いってきて　くれへん？"
 	done
 
 _BillsHouseBillCheckOutMyRarePokemonText::
-	text "BILL: Look, bud,"
-	line "just check out"
-	cont "some of my rare"
-	cont "#MON on my PC!"
+	text "マサキ『ほな"
+	line "ぼくの　パソコンで"
+	cont "めずらしい　ポケモンを"
+	cont "みていって　な！』"
 	done

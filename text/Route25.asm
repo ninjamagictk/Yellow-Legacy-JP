@@ -1,156 +1,161 @@
 _Route25Youngster1BattleText::
-	text "Local trainers"
-	line "come here to"
-	cont "practice!"
+	text "この　あたりの"
+	line "トレーナーは"
+	cont "ここで　れんしゅう"
+	cont "するんだ！"
 	done
 
 _Route25Youngster1EndBattleText::
-	text "You're"
-	line "decent."
+	text "なかなか"
+	line "やるね。"
 	prompt
 
 _Route25Youngster1AfterBattleText::
-	text "All #MON have"
-	line "weaknesses. It's"
-	cont "best to raise"
-	cont "different kinds."
+	text "どんな　ポケモンにも"
+	line "じゃくてんは　ある。"
+
+	para "いろんな　しゅるいを"
+	line "そだてると　いいよ。"
 	done
 
 _Route25Youngster2BattleText::
-	text "Dad took me to a"
-	line "great party on"
-	cont "S.S.ANNE at"
-	cont "VERMILION CITY!"
+	text "パパが　クチバシティの"
+	line "サントアンヌごうの"
+	cont "パーティに　つれていって"
+	cont "くれたんだ！"
 	done
 
 _Route25Youngster2EndBattleText::
-	text "I'm"
-	line "not mad!"
+	text "べつに"
+	line "おこってないよ！"
 	prompt
 
 _Route25Youngster2AfterBattleText::
-	text "On S.S.ANNE, I"
-	line "saw trainers from"
-	cont "around the world."
+	text "サントアンヌごうには"
+	line "せかいじゅうの"
+	cont "トレーナーが　いたよ。"
 	done
 
 _Route25CooltrainerMBattleText::
-	text "I'm a cool guy."
-	line "I've got a girl"
-	cont "friend!"
+	text "おれは　イケてる。"
+	line "かのじょも　いるぜ！"
 	done
 
 _Route25CooltrainerMEndBattleText::
-	text "Aww,"
-	line "darn..."
+	text "あーあ"
+	line "くそ⋯"
 	prompt
 
 _Route25CooltrainerMAfterBattleText::
-	text "Oh well. My girl"
-	line "will cheer me up."
+	text "まあ　いいさ。"
+	line "かのじょが"
+	cont "なぐさめて　くれる。"
 	done
 
 _Route25CooltrainerF1BattleText::
-	text "Hi! My boy"
-	line "friend is cool!"
+	text "ねえ！　わたしの"
+	line "かれし　かっこいいの！"
 	done
 
 _Route25CooltrainerF1EndBattleText::
-	text "I'm in"
-	line "a slump!"
+	text "スランプ"
+	line "なのよ！"
 	prompt
 
 _Route25CooltrainerF1AfterBattleText::
-	text "I wish my guy was"
-	line "as good as you!"
+	text "かれも　あなたくらい"
+	line "つよければ　いいのに！"
 	done
 
 _Route25Youngster3BattleText::
-	text "I knew I had to"
-	line "fight you!"
+	text "きみとは　たたかう"
+	line "うんめいだと"
+	cont "おもってた！"
 	done
 
 _Route25Youngster3EndBattleText::
-	text "I knew"
-	line "I'd lose too!"
+	text "まけるのも"
+	line "わかってた！"
 	prompt
 
 _Route25Youngster3AfterBattleText::
-	text "If your #MON"
-	line "gets confused or"
-	cont "falls asleep,"
-	cont "switch it!"
+	text "ポケモンが"
+	line "こんらんしたり"
+	cont "ねむったりしたら"
+	cont "いれかえよう！"
 	done
 
 _Route25CooltrainerF2BattleText::
-	text "My friend has a"
-	line "cute #MON."
-	cont "I'm so jealous!"
+	text "ともだちが"
+	line "かわいい　ポケモンを"
+	cont "もってるの。"
+	cont "うらやましい！"
 	done
 
 _Route25CooltrainerF2EndBattleText::
-	text "I'm"
-	line "not so jealous!"
+	text "もう"
+	line "うらやましくない！"
 	prompt
 
 _Route25CooltrainerF2AfterBattleText::
-	text "You came from MT."
-	line "MOON? May I have"
-	cont "a CLEFAIRY?"
+	text "おつきみやまから"
+	line "きたの？"
+	cont "ピッピ　ちょうだい？"
 	done
 
 _Route25Hiker1BattleText::
-	text "I just got down"
-	line "from MT.MOON,"
-	cont "but I'm ready!"
+	text "おつきみやまから"
+	line "おりてきた　ところだが"
+	cont "じゅんびは　できてるぞ！"
 	done
 
 _Route25Hiker1EndBattleText::
-	text "You"
-	line "worked hard!"
+	text "よく"
+	line "がんばったな！"
 	prompt
 
 _Route25Hiker1AfterBattleText::
-	text "Drat!"
-	line "A ZUBAT bit me"
-	cont "back in there."
+	text "ちくしょう！"
+	line "やまの　なかで"
+	cont "ズバットに"
+	cont "かまれたんだ。"
 	done
 
 _Route25Hiker2BattleText::
-	text "I'm off to see a"
-	line "#MON collector"
-	cont "at the cape!"
+	text "みさきに　すんでいる"
+	line "ポケモンマニアに"
+	cont "あいに　いくんだ！"
 	done
 
 _Route25Hiker2EndBattleText::
-	text "You"
-	line "got me."
+	text "やられた！"
+	line "まいったな。"
 	prompt
 
 _Route25Hiker2AfterBattleText::
-	text "The collector has"
-	line "many rare kinds"
-	cont "of #MON."
+	text "あの　マニアは"
+	line "めずらしい　ポケモンを"
+	cont "たくさん　もってるんだ。"
 	done
 
 _Route25Hiker3BattleText::
-	text "You're going to"
-	line "see BILL? First,"
-	cont "let's fight!"
+	text "マサキに　あいに"
+	line "いくのか？"
+	cont "そのまえに　しょうぶだ！"
 	done
 
 _Route25Hiker3EndBattleText::
-	text "You're"
-	line "something."
+	text "たいした"
+	line "もんだ。"
 	prompt
 
 _Route25Hiker3AfterBattleText::
-	text "The trail below"
-	line "is a shortcut to"
-	cont "CERULEAN CITY."
+	text "したの　みちは"
+	line "ハナダシティへの"
+	cont "ちかみちだ。"
 	done
 
 _Route25BillSignText::
-	text "SEA COTTAGE"
-	line "BILL lives here!"
+	text "みさきの　こや"
+	line "マサキの　いえ"
 	done
