@@ -1,61 +1,62 @@
 _PokemonTower6FGhostWasCubonesMotherText::
-	text "The GHOST was the"
-	line "restless soul of"
-	cont "CUBONE's mother!"
+	text "ゆうれいの　しょうたいは"
+	line "カラカラの　おかあさんの"
+	cont "さまよう　たましい"
+	cont "だった！"
 	done
 
 _PokemonTower6FSoulWasCalmedText::
-	text "The mother's soul"
-	line "was calmed."
+	text "おかあさんの"
+	line "たましいは　しずまった。"
 
-	para "It departed to"
-	line "the afterlife!"
+	para "そして　てんごくへ"
+	line "たびだって　いった！"
 	done
 
 _PokemonTower6FChanneler1BattleText::
-	text "Give...me..."
-	line "blood..."
+	text "ち⋯　を⋯"
+	line "よこせ⋯"
 	done
 
 _PokemonTower6FChanneler1EndBattleText::
-	text "Groan!"
+	text "うう！"
 	prompt
 
 _PokemonTower6FChanneler1AfterBattleText::
-	text "I feel anemic and"
-	line "weak..."
+	text "ひんけつで"
+	line "ふらふらする⋯"
 	done
 
 _PokemonTower6FChanneler2BattleText::
-	text "Urff... Kwaah!"
+	text "うぐ⋯　くわあー！"
 	done
 
 _PokemonTower6FChanneler2EndBattleText::
-	text "Some-"
-	line "thing fell out!"
+	text "なにかが"
+	line "ぬけおちた！"
 	prompt
 
 _PokemonTower6FChanneler2AfterBattleText::
-	text "Hair didn't fall"
-	line "out! It was an"
-	cont "evil spirit!"
+	text "かみのけじゃ"
+	line "ないわよ！"
+	cont "あくりょうよ！"
 	done
 
 _PokemonTower6FChanneler3BattleText::
-	text "Ke..ke...ke..."
-	line "ke..ke...ke!!"
+	text "け⋯け⋯け⋯"
+	line "け⋯け⋯け！！"
 	done
 
 _PokemonTower6FChanneler3EndBattleText::
-	text "Keee!"
+	text "けーっ！"
 	prompt
 
 _PokemonTower6FChanneler3AfterBattleText::
-	text "What's going on"
-	line "here?"
+	text "いったい"
+	line "どうなってるの？"
 	done
 
 _PokemonTower6FBeGoneText::
-	text "Be gone..."
-	line "Intruders..."
+	text "たちされ⋯"
+	line "しんにゅうしゃよ⋯"
 	done

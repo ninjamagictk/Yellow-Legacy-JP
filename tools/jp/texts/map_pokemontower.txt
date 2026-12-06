@@ -1,0 +1,392 @@
+# ポケモンタワー
+@@ text/PokemonTower1F.asm
+_PokemonTower1FReceptionistText::
+	text "ポケモンタワーは"
+	line "なくなった　ポケモンを"
+	cont "くようする　ために"
+	cont "たてられたのです。"
+	done
+
+_PokemonTower1FMiddleAgedWomanText::
+	text "おまいりに"
+	line "きたの？"
+	cont "えらいわね！"
+	done
+
+_PokemonTower1FBaldingGuyText::
+	text "ピッピの　ために"
+	line "おいのりに　きたんだ。"
+
+	para "ぐすっ！　なみだが"
+	line "とまらない⋯"
+	done
+
+_PokemonTower1FGirlText::
+	text "わたしの　ガーディ⋯"
+	line "どうして　しんじゃったの？"
+	done
+
+_PokemonTower1FChannelerText::
+	text "わたしは"
+	line "きとうしです！"
+	cont "あくりょうが"
+	cont "いたずらを　している！"
+
+	para "ゴーストタイプの"
+	line "ポケモンは"
+	cont "からだに　ふれずに"
+	cont "とくしゅな　ダメージを"
+	cont "あたえて　くるのです！"
+	done
+
+@@ text/PokemonTower2F.asm
+_PokemonTower2FRivalWhatBringsYouHereText::
+	text "<RIVAL>『よう"
+	line "<PLAYER>！　なにしに"
+	cont "きたんだ？"
+	cont "おまえの　ポケモン"
+	cont "しんでないだろ！"
+
+	para "まあ　ひんしには"
+	line "してやれるけどな！"
+	cont "いくぜ！』"
+	done
+
+_PokemonTower2FRivalDefeatedText::
+	text "なに？"
+	line "この　やろう！"
+
+	para "てかげん　して"
+	line "やったのに！"
+	prompt
+
+_PokemonTower2FRivalVictoryText::
+	text "<RIVAL>『おいおい"
+	line "よわっちい　ポケモン"
+	cont "ばっかりだな！"
+
+	para "もっと"
+	line "きたえて　こいよ！"
+
+	para "それと"
+	line "ゴーストタイプの　わざに"
+	cont "きを　つけな！"
+
+	para "ノーマルタイプには"
+	line "あたらないけど"
+	cont "とくしゅな　わざは"
+	cont "いたいぞ！』"
+	prompt
+
+_PokemonTower2FRivalHowsYourDexText::
+	text "ずかんは"
+	line "どうなってる？"
+	cont "おれは　カラカラを"
+	cont "つかまえたぜ！"
+
+	para "おとなの　ガラガラは"
+	line "まだ　みつからない！"
+
+	para "もう　いないのかもな！"
+	line "さて　そろそろ　いくか！"
+	cont "やることが"
+	cont "たくさん　あるんでね！"
+
+	para "あばよ！"
+	done
+
+_PokemonTower2FChannelerText::
+	text "わたしたちにも"
+	line "さまよう　ゆうれいの"
+	cont "しょうたいが"
+	cont "わからない！"
+
+	para "シルフスコープなら"
+	line "しょうたいを"
+	cont "みやぶれるかも。"
+	done
+
+@@ text/PokemonTower3F.asm
+_PokemonTower3FChanneler1BattleText::
+	text "うう⋯　あわわ⋯"
+	line "ふふ⋯　ぐああ⋯"
+	done
+
+_PokemonTower3FChanneler1EndBattleText::
+	text "はっ！"
+	line "たすかった！"
+	prompt
+
+_PokemonTower3FChanneler1AfterBattleText::
+	text "シルフスコープで"
+	line "ゆうれいの　しょうたいが"
+	cont "わかるのです。"
+	done
+
+_PokemonTower3FChanneler2BattleText::
+	text "けけけ⋯"
+	line "くわあー！"
+	done
+
+_PokemonTower3FChanneler2EndBattleText::
+	text "ん？"
+	line "わたしは　なにを？"
+	prompt
+
+_PokemonTower3FChanneler2AfterBattleText::
+	text "ごめんなさい！"
+	line "とりつかれて　いたの！"
+	done
+
+_PokemonTower3FChanneler3BattleText::
+	text "たちされ！"
+	line "あくりょう！"
+	done
+
+_PokemonTower3FChanneler3EndBattleText::
+	text "ふう！"
+	line "れいが　はなれた！"
+	prompt
+
+_PokemonTower3FChanneler3AfterBattleText::
+	text "なかまも"
+	line "とりつかれていたの！"
+	done
+
+@@ text/PokemonTower4F.asm
+_PokemonTower4FChanneler1BattleText::
+	text "ゆうれい！　いやー！"
+	line "くわあー！"
+	done
+
+_PokemonTower4FChanneler1EndBattleText::
+	text "ゆうれいは"
+	line "どこ？"
+	prompt
+
+_PokemonTower4FChanneler1AfterBattleText::
+	text "ゆめを　みて"
+	line "いたのかしら⋯"
+	done
+
+_PokemonTower4FChanneler2BattleText::
+	text "ともに　のろわれよ！"
+	line "くわあー！"
+	done
+
+_PokemonTower4FChanneler2EndBattleText::
+	text "なんと！"
+	prompt
+
+_PokemonTower4FChanneler2AfterBattleText::
+	text "ゆうれいの"
+	line "しょうたいが"
+	cont "つかめないのです。"
+	done
+
+_PokemonTower4FChanneler3BattleText::
+	text "ふふふ⋯"
+	line "わたしに　かつでない！"
+	done
+
+_PokemonTower4FChanneler3EndBattleText::
+	text "え？"
+	line "だれ？　なに？"
+	prompt
+
+_PokemonTower4FChanneler3AfterBattleText::
+	text "なくなった　ポケモンの"
+	line "たましいが"
+	cont "やすらかに　ねむれますように⋯"
+	done
+
+@@ text/PokemonTower5F.asm
+_PokemonTower5FChanneler1Text::
+	text "こちらへ　おいで！"
+	line "ここは　しろい　まほうで"
+	cont "まもられて　いる！"
+
+	para "ここで　やすむが　よい！"
+	done
+
+_PokemonTower5FChanneler2BattleText::
+	text "おまえの⋯"
+	line "たましいを⋯　よこせ⋯"
+	done
+
+_PokemonTower5FChanneler2EndBattleText::
+	text "はっ！"
+	prompt
+
+_PokemonTower5FChanneler2AfterBattleText::
+	text "とりつかれて"
+	line "いたのです！"
+	done
+
+_PokemonTower5FChanneler3BattleText::
+	text "おまえも⋯"
+	line "なかまに⋯　なれ⋯"
+	done
+
+_PokemonTower5FChanneler3EndBattleText::
+	text "なんて"
+	line "あくむ！"
+	prompt
+
+_PokemonTower5FChanneler3AfterBattleText::
+	text "とりつかれていた！"
+	done
+
+_PokemonTower5FChanneler4BattleText::
+	text "ゾンビよ！"
+	done
+
+_PokemonTower5FChanneler4EndBattleText::
+	text "は？"
+	prompt
+
+_PokemonTower5FChanneler4AfterBattleText::
+	text "しょうきに"
+	line "もどったわ！"
+	done
+
+_PokemonTower5FChanneler5BattleText::
+	text "うがあ⋯"
+	line "うぐぐ⋯"
+	done
+
+_PokemonTower5FChanneler5EndBattleText::
+	text "ひゃあ！"
+	prompt
+
+_PokemonTower5FChanneler5AfterBattleText::
+	text "しゅぎょう　したのに"
+	line "あくりょうに"
+	cont "まけて　しまった！"
+	done
+
+_PokemonTower5FPurifiedZoneText::
+	text "きよめられた"
+	line "けっかいに　はいった！"
+
+	para "<PLAYER>の　ポケモンは"
+	line "げんきに　なった！"
+	done
+
+@@ text/PokemonTower6F.asm
+_PokemonTower6FGhostWasCubonesMotherText::
+	text "ゆうれいの　しょうたいは"
+	line "カラカラの　おかあさんの"
+	cont "さまよう　たましい"
+	cont "だった！"
+	done
+
+_PokemonTower6FSoulWasCalmedText::
+	text "おかあさんの"
+	line "たましいは　しずまった。"
+
+	para "そして　てんごくへ"
+	line "たびだって　いった！"
+	done
+
+_PokemonTower6FChanneler1BattleText::
+	text "ち⋯　を⋯"
+	line "よこせ⋯"
+	done
+
+_PokemonTower6FChanneler1EndBattleText::
+	text "うう！"
+	prompt
+
+_PokemonTower6FChanneler1AfterBattleText::
+	text "ひんけつで"
+	line "ふらふらする⋯"
+	done
+
+_PokemonTower6FChanneler2BattleText::
+	text "うぐ⋯　くわあー！"
+	done
+
+_PokemonTower6FChanneler2EndBattleText::
+	text "なにかが"
+	line "ぬけおちた！"
+	prompt
+
+_PokemonTower6FChanneler2AfterBattleText::
+	text "かみのけじゃ"
+	line "ないわよ！"
+	cont "あくりょうよ！"
+	done
+
+_PokemonTower6FChanneler3BattleText::
+	text "け⋯け⋯け⋯"
+	line "け⋯け⋯け！！"
+	done
+
+_PokemonTower6FChanneler3EndBattleText::
+	text "けーっ！"
+	prompt
+
+_PokemonTower6FChanneler3AfterBattleText::
+	text "いったい"
+	line "どうなってるの？"
+	done
+
+_PokemonTower6FBeGoneText::
+	text "たちされ⋯"
+	line "しんにゅうしゃよ⋯"
+	done
+
+@@ text/PokemonTower7F.asm
+_PokemonTowerJessieJamesText1::
+	text "そこまでよ！@"
+	text_end
+
+_PokemonTowerJessieJamesText2::
+	text "この　じいさんが"
+	line "もんくを　いうから"
+	cont "わからせて　やってる"
+	cont "ところさ。"
+
+	para "みなかった　ことに"
+	line "して　きえるか"
+	cont "それとも　たたかうか！"
+	done
+
+_PokemonTowerJessieJamesText3::
+	text "おぼえて"
+	line "なさいよ！"
+	prompt
+
+_PokemonTowerJessieJamesText4::
+	text "ロケットだんは"
+	line "また　ひかりの　はやさで"
+	cont "さっていくー！@"
+	text_end
+
+_PokemonTower7FMrFujiRescueText::
+	text "フジ『ん？　わたしを"
+	line "たすけに　きたのか？"
+
+	para "ありがとう。　だが"
+	line "わたしは　じぶんの"
+	cont "いしで　ここに"
+	cont "きたのだよ。"
+
+	para "カラカラの"
+	line "おかあさんの　たましいを"
+	cont "しずめに　きたのだ。"
+
+	para "ガラガラの"
+	line "たましいは　てんごくへ"
+	cont "いったようだ。"
+
+	para "しんぱい　してくれて"
+	line "ほんとうに"
+	cont "ありがとう！"
+
+	para "タワーの　ふもとの"
+	line "わたしの　いえ"
+	cont "ボランティアハウスまで"
+	cont "ついて　きなさい。』"
+	done

@@ -1,51 +1,52 @@
 _PokemonTowerJessieJamesText1::
-	text "Stop right there!@"
+	text "そこまでよ！@"
 	text_end
 
 _PokemonTowerJessieJamesText2::
-	text "Grampa here wanted"
-	line "to complain, so"
-	cont "we're setting him"
-	cont "straight."
+	text "この　じいさんが"
+	line "もんくを　いうから"
+	cont "わからせて　やってる"
+	cont "ところさ。"
 
-	para "So render yourself"
-	line "invisible, or"
-	cont "prepare to fight!"
+	para "みなかった　ことに"
+	line "して　きえるか"
+	cont "それとも　たたかうか！"
 	done
 
 _PokemonTowerJessieJamesText3::
-	text "You"
-	line "will regret this!"
+	text "おぼえて"
+	line "なさいよ！"
 	prompt
 
 _PokemonTowerJessieJamesText4::
-	text "Looks like TEAM"
-	line "ROCKET's blasting"
-	cont "off again!@"
+	text "ロケットだんは"
+	line "また　ひかりの　はやさで"
+	cont "さっていくー！@"
 	text_end
 
 _PokemonTower7FMrFujiRescueText::
-	text "MR.FUJI: Heh? You"
-	line "came to save me?"
+	text "フジ『ん？　わたしを"
+	line "たすけに　きたのか？"
 
-	para "Thank you. But, I"
-	line "came here of my"
-	cont "own free will."
+	para "ありがとう。　だが"
+	line "わたしは　じぶんの"
+	cont "いしで　ここに"
+	cont "きたのだよ。"
 
-	para "I came to calm"
-	line "the soul of"
-	cont "CUBONE's mother."
+	para "カラカラの"
+	line "おかあさんの　たましいを"
+	cont "しずめに　きたのだ。"
 
-	para "I think MAROWAK's"
-	line "spirit has gone"
-	cont "to the afterlife."
+	para "ガラガラの"
+	line "たましいは　てんごくへ"
+	cont "いったようだ。"
 
-	para "I must thank you"
-	line "for your kind"
-	cont "concern!"
+	para "しんぱい　してくれて"
+	line "ほんとうに"
+	cont "ありがとう！"
 
-	para "Follow me to my"
-	line "home, #MON"
-	cont "HOUSE at the foot"
-	cont "of this tower."
+	para "タワーの　ふもとの"
+	line "わたしの　いえ"
+	cont "ボランティアハウスまで"
+	cont "ついて　きなさい。』"
 	done

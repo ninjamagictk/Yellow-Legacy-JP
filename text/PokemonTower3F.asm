@@ -1,45 +1,45 @@
 _PokemonTower3FChanneler1BattleText::
-	text "Urrg...Awaa..."
-	line "Huhu...graa.."
+	text "うう⋯　あわわ⋯"
+	line "ふふ⋯　ぐああ⋯"
 	done
 
 _PokemonTower3FChanneler1EndBattleText::
-	text "Hwa!"
-	line "I'm saved!"
+	text "はっ！"
+	line "たすかった！"
 	prompt
 
 _PokemonTower3FChanneler1AfterBattleText::
-	text "The GHOSTs can be"
-	line "identified by the"
-	cont "SILPH SCOPE."
+	text "シルフスコープで"
+	line "ゆうれいの　しょうたいが"
+	cont "わかるのです。"
 	done
 
 _PokemonTower3FChanneler2BattleText::
-	text "Kekeke...."
-	line "Kwaaah!"
+	text "けけけ⋯"
+	line "くわあー！"
 	done
 
 _PokemonTower3FChanneler2EndBattleText::
-	text "Hmm?"
-	line "What am I doing?"
+	text "ん？"
+	line "わたしは　なにを？"
 	prompt
 
 _PokemonTower3FChanneler2AfterBattleText::
-	text "Sorry! I was"
-	line "possessed!"
+	text "ごめんなさい！"
+	line "とりつかれて　いたの！"
 	done
 
 _PokemonTower3FChanneler3BattleText::
-	text "Be gone!"
-	line "Evil spirit!"
+	text "たちされ！"
+	line "あくりょう！"
 	done
 
 _PokemonTower3FChanneler3EndBattleText::
-	text "Whew!"
-	line "The spirit left!"
+	text "ふう！"
+	line "れいが　はなれた！"
 	prompt
 
 _PokemonTower3FChanneler3AfterBattleText::
-	text "My friends were"
-	line "possessed too!"
+	text "なかまも"
+	line "とりつかれていたの！"
 	done

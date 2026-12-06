@@ -1,71 +1,71 @@
 _PokemonTower5FChanneler1Text::
-	text "Come, child! I"
-	line "sealed this space"
-	cont "with white magic!"
+	text "こちらへ　おいで！"
+	line "ここは　しろい　まほうで"
+	cont "まもられて　いる！"
 
-	para "You can rest here!"
+	para "ここで　やすむが　よい！"
 	done
 
 _PokemonTower5FChanneler2BattleText::
-	text "Give...me..."
-	line "your...soul..."
+	text "おまえの⋯"
+	line "たましいを⋯　よこせ⋯"
 	done
 
 _PokemonTower5FChanneler2EndBattleText::
-	text "Gasp!"
+	text "はっ！"
 	prompt
 
 _PokemonTower5FChanneler2AfterBattleText::
-	text "I was under"
-	line "possession!"
+	text "とりつかれて"
+	line "いたのです！"
 	done
 
 _PokemonTower5FChanneler3BattleText::
-	text "You...shall..."
-	line "join...us..."
+	text "おまえも⋯"
+	line "なかまに⋯　なれ⋯"
 	done
 
 _PokemonTower5FChanneler3EndBattleText::
-	text "What"
-	line "a nightmare!"
+	text "なんて"
+	line "あくむ！"
 	prompt
 
 _PokemonTower5FChanneler3AfterBattleText::
-	text "I was possessed!"
+	text "とりつかれていた！"
 	done
 
 _PokemonTower5FChanneler4BattleText::
-	text "Zombies!"
+	text "ゾンビよ！"
 	done
 
 _PokemonTower5FChanneler4EndBattleText::
-	text "Ha?"
+	text "は？"
 	prompt
 
 _PokemonTower5FChanneler4AfterBattleText::
-	text "I regained my"
-	line "senses!"
+	text "しょうきに"
+	line "もどったわ！"
 	done
 
 _PokemonTower5FChanneler5BattleText::
-	text "Urgah..."
-	line "Urff...."
+	text "うがあ⋯"
+	line "うぐぐ⋯"
 	done
 
 _PokemonTower5FChanneler5EndBattleText::
-	text "Whoo!"
+	text "ひゃあ！"
 	prompt
 
 _PokemonTower5FChanneler5AfterBattleText::
-	text "I fell to evil"
-	line "spirits despite"
-	cont "my training!"
+	text "しゅぎょう　したのに"
+	line "あくりょうに"
+	cont "まけて　しまった！"
 	done
 
 _PokemonTower5FPurifiedZoneText::
-	text "Entered purified,"
-	line "protected zone!"
+	text "きよめられた"
+	line "けっかいに　はいった！"
 
-	para "<PLAYER>'s #MON"
-	line "are fully healed!"
+	para "<PLAYER>の　ポケモンは"
+	line "げんきに　なった！"
 	done

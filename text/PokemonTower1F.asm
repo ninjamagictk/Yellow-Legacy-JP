@@ -1,38 +1,38 @@
 _PokemonTower1FReceptionistText::
-	text "#MON TOWER was"
-	line "erected in the"
-	cont "memory of #MON"
-	cont "that had died."
+	text "ポケモンタワーは"
+	line "なくなった　ポケモンを"
+	cont "くようする　ために"
+	cont "たてられたのです。"
 	done
 
 _PokemonTower1FMiddleAgedWomanText::
-	text "Did you come to"
-	line "pay respects?"
-	cont "Bless you!"
+	text "おまいりに"
+	line "きたの？"
+	cont "えらいわね！"
 	done
 
 _PokemonTower1FBaldingGuyText::
-	text "I came to pray"
-	line "for my CLEFAIRY."
+	text "ピッピの　ために"
+	line "おいのりに　きたんだ。"
 
-	para "Sniff! I can't"
-	line "stop crying..."
+	para "ぐすっ！　なみだが"
+	line "とまらない⋯"
 	done
 
 _PokemonTower1FGirlText::
-	text "My GROWLITHE..."
-	line "Why did you die?"
+	text "わたしの　ガーディ⋯"
+	line "どうして　しんじゃったの？"
 	done
 
 _PokemonTower1FChannelerText::
-	text "I am a CHANNELER!"
-	line "There are spirits"
-	cont "up to mischief!"
+	text "わたしは"
+	line "きとうしです！"
+	cont "あくりょうが"
+	cont "いたずらを　している！"
 
-	para "Ghost-type"
-	line "#MON don't"
-	cont "make physical"
-	cont "contact, but"
-	cont "instead land"
-	cont "SPECIAL damage!"
+	para "ゴーストタイプの"
+	line "ポケモンは"
+	cont "からだに　ふれずに"
+	cont "とくしゅな　ダメージを"
+	cont "あたえて　くるのです！"
 	done

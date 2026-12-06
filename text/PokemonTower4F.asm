@@ -1,45 +1,45 @@
 _PokemonTower4FChanneler1BattleText::
-	text "GHOST! No!"
-	line "Kwaaah!"
+	text "ゆうれい！　いやー！"
+	line "くわあー！"
 	done
 
 _PokemonTower4FChanneler1EndBattleText::
-	text "Where"
-	line "is the GHOST?"
+	text "ゆうれいは"
+	line "どこ？"
 	prompt
 
 _PokemonTower4FChanneler1AfterBattleText::
-	text "I must have been"
-	line "dreaming..."
+	text "ゆめを　みて"
+	line "いたのかしら⋯"
 	done
 
 _PokemonTower4FChanneler2BattleText::
-	text "Be cursed with"
-	line "me! Kwaaah!"
+	text "ともに　のろわれよ！"
+	line "くわあー！"
 	done
 
 _PokemonTower4FChanneler2EndBattleText::
-	text "What!"
+	text "なんと！"
 	prompt
 
 _PokemonTower4FChanneler2AfterBattleText::
-	text "We can't crack"
-	line "the identity of"
-	cont "the GHOSTs."
+	text "ゆうれいの"
+	line "しょうたいが"
+	cont "つかめないのです。"
 	done
 
 _PokemonTower4FChanneler3BattleText::
-	text "Huhuhu..."
-	line "Beat me not!"
+	text "ふふふ⋯"
+	line "わたしに　かつでない！"
 	done
 
 _PokemonTower4FChanneler3EndBattleText::
-	text "Huh?"
-	line "Who? What?"
+	text "え？"
+	line "だれ？　なに？"
 	prompt
 
 _PokemonTower4FChanneler3AfterBattleText::
-	text "May the departed"
-	line "souls of #MON"
-	cont "rest in peace..."
+	text "なくなった　ポケモンの"
+	line "たましいが"
+	cont "やすらかに　ねむれますように⋯"
 	done

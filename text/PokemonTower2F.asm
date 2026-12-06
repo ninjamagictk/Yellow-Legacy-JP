@@ -1,67 +1,65 @@
 _PokemonTower2FRivalWhatBringsYouHereText::
-	text "<RIVAL>: Hey,"
-	line "<PLAYER>! What"
-	cont "brings you here?"
-	cont "Your #MON"
-	cont "don't look dead!"
+	text "<RIVAL>『よう"
+	line "<PLAYER>！　なにしに"
+	cont "きたんだ？"
+	cont "おまえの　ポケモン"
+	cont "しんでないだろ！"
 
-	para "I can at least"
-	line "make them faint!"
-	cont "Let's go, pal!"
+	para "まあ　ひんしには"
+	line "してやれるけどな！"
+	cont "いくぜ！』"
 	done
 
 _PokemonTower2FRivalDefeatedText::
-	text "What?"
-	line "You stinker!"
+	text "なに？"
+	line "この　やろう！"
 
-	para "I took it easy on"
-	line "you too!"
+	para "てかげん　して"
+	line "やったのに！"
 	prompt
 
 _PokemonTower2FRivalVictoryText::
-	text "<RIVAL>: Well,"
-	line "look at all your"
-	cont "wimpy #MON!"
+	text "<RIVAL>『おいおい"
+	line "よわっちい　ポケモン"
+	cont "ばっかりだな！"
 
-	para "Toughen them up a"
-	line "bit more!"
+	para "もっと"
+	line "きたえて　こいよ！"
 
-	para "Also watch out"
-	line "for ghost-type"
-	cont "moves!"
+	para "それと"
+	line "ゴーストタイプの　わざに"
+	cont "きを　つけな！"
 
-	para "They may not hit"
-	line "normal-types,"
-	cont "but non-physical"
-	cont "moves can still"
-	cont "hit hard!"
+	para "ノーマルタイプには"
+	line "あたらないけど"
+	cont "とくしゅな　わざは"
+	cont "いたいぞ！』"
 	prompt
 
 _PokemonTower2FRivalHowsYourDexText::
-	text "How's your #DEX"
-	line "coming, pal?"
-	cont "I just caught a"
-	cont "CUBONE!"
+	text "ずかんは"
+	line "どうなってる？"
+	cont "おれは　カラカラを"
+	cont "つかまえたぜ！"
 
-	para "I can't find the"
-	line "grown-up MAROWAK"
-	cont "yet!"
+	para "おとなの　ガラガラは"
+	line "まだ　みつからない！"
 
-	para "I doubt there are"
-	line "any left! Well, I"
-	cont "better get going!"
-	cont "I've got a lot to"
-	cont "accomplish, pal!"
+	para "もう　いないのかもな！"
+	line "さて　そろそろ　いくか！"
+	cont "やることが"
+	cont "たくさん　あるんでね！"
 
-	para "Smell ya later!"
+	para "あばよ！"
 	done
 
 _PokemonTower2FChannelerText::
-	text "Even we could not"
-	line "identify the"
-	cont "wayward GHOSTs!"
+	text "わたしたちにも"
+	line "さまよう　ゆうれいの"
+	cont "しょうたいが"
+	cont "わからない！"
 
-	para "A SILPH SCOPE"
-	line "might be able to"
-	cont "unmask them."
+	para "シルフスコープなら"
+	line "しょうたいを"
+	cont "みやぶれるかも。"
 	done
