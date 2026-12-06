@@ -1,0 +1,268 @@
+# ニビシティの建物・はくぶつかん
+@@ text/PewterMart.asm
+_PewterMartYoungsterText::
+	text "あやしい　おじさんに"
+	line "すっごく　へんな"
+	cont "さかなの　ポケモンを"
+	cont "かわされたんだ！"
+
+	para "めちゃくちゃ　よわいのに"
+	line "500円も　したんだよ！"
+	done
+
+_PewterMartSuperNerdText::
+	text "よわい　ポケモンでも"
+	line "こつこつ　そだてれば"
+	cont "いいことが"
+	cont "あるかもしれないよ！"
+	done
+
+@@ text/PewterNidoranHouse.asm
+_PewterNidoranHouseNidoranText::
+	text "ニドラン『ギュギュ！@"
+	text_end
+
+_PewterNidoranHouseLittleBoyText::
+	text "ニドラン　おすわり！"
+	done
+
+_PewterNidoranHouseMiddleAgedManText::
+	text "うちの　ポケモンは"
+	line "よそものだから"
+	cont "あつかいが　むずかしい。"
+
+	para "よそもの　ってのは"
+	line "こうかんで　もらった"
+	cont "ポケモンの　ことさ。"
+
+	para "そだつのは　はやいけど"
+	line "うでの　ない　トレーナーの"
+	cont "いうことは　しょうぶで"
+	cont "きかないことも　ある！"
+
+	para "バッジが　あればなあ⋯"
+	done
+
+@@ text/PewterPokecenter.asm
+_PewterPokecenterGentlemanText::
+	text "なに！？"
+
+	para "ロケットだんが"
+	line "おつきみやまに？　ん？"
+	cont "いま　でんわちゅうだ！"
+
+	para "あっちへ　いけ！"
+	done
+
+_PewterPokecenterText3::
+	text "ポケモンセンターって"
+	line "すばらしいわ！"
+
+	para "ポケモンを"
+	line "すっかり　げんきに"
+	cont "してくれるの。"
+
+	para "ねむりや　やけどや"
+	line "どくなんかも"
+	cont "なおしてくれるのよ。"
+	done
+
+_PewterPokecenterJigglypuffText::
+	text "プリン『プゥ"
+	line "ププゥ！』"
+	done
+
+@@ text/PewterSpeechHouse.asm
+_PewterSpeechHouseGamblerText::
+	text "ポケモンは"
+	line "そだつと　あたらしい"
+	cont "わざを　おぼえる！"
+
+	para "でも　トレーナーが"
+	line "おしえなきゃ　いけない"
+	cont "わざも　あるんだ！"
+	done
+
+_PewterSpeechHouseYoungsterText::
+	text "ポケモンは　きずついたり"
+	line "ねむったり　していると"
+	cont "つかまえやすく　なる！"
+
+	para "でも　ぜったいって"
+	line "わけじゃないよ！"
+	done
+
+@@ text/Museum1F.asm
+_Museum1FScientist1ComeAgainText::
+	text "また　どうぞ！"
+	done
+
+_Museum1FScientist1WouldYouLikeToComeInText::
+	text "こどもは　50円です。"
+
+	para "はいって"
+	line "いかれますか？"
+	done
+
+_Museum1FScientist1ThankYouText::
+	text "はい　50円ですね！"
+	line "ありがとう　ございます！"
+	done
+
+_Museum1FScientist1DontHaveEnoughMoneyText::
+	text "おかねが"
+	line "たりないようですね。"
+	prompt
+
+_Museum1FScientist1DoYouKnowWhatAmberIsText::
+	text "うらぐちから"
+	line "はいっちゃ　だめだよ！"
+
+	para "まあ　いいや！"
+	line "こはくって"
+	cont "しってるかい？"
+	done
+
+_Museum1FScientist1TheresALabSomewhereText::
+	text "こはくから"
+	line "おおむかしの　ポケモンを"
+	cont "よみがえらせようと"
+	cont "している　けんきゅうじょが"
+	cont "どこかに　あるらしい。"
+	done
+
+_Museum1FScientist1AmberIsFossilizedTreeSapText::
+	text "こはくは　きの　みきから"
+	line "でた　やにの　かせきだよ。"
+	done
+
+_Museum1FScientist1GoToOtherSideText::
+	text "むこうがわに"
+	line "まわってください！"
+	done
+
+_Museum1FScientist1TakePlentyOfTimeText::
+	text "ごゆっくり"
+	line "ごらんください！"
+	done
+
+_Museum1FGamblerText::
+	text "なんて"
+	line "みごとな"
+	cont "かせきなんだ！"
+	done
+
+_Museum1FScientist2TakeThisToAPokemonLabText::
+	text "しーっ！　この"
+	line "こはくの　かたまりには"
+	cont "ポケモンの　いでんしが"
+	cont "はいってると　おもうんだ！"
+
+	para "ここから　ポケモンを"
+	line "よみがえらせられたら"
+	cont "すばらしいだろう！"
+
+	para "でも　なかまは"
+	line "とりあって　くれない！"
+
+	para "そこで　きみに"
+	line "たのみが　ある！"
+
+	para "これを　ポケモンの"
+	line "けんきゅうじょに　もっていって"
+	cont "しらべて　もらってくれ！"
+	prompt
+
+_Museum1FScientist2ReceivedOldAmberText::
+	text "<PLAYER>は"
+	line "ひみつのコハクを"
+	cont "もらった！@"
+	text_end
+
+_Museum1FScientist2GetTheOldAmberCheckText::
+	text "しーっ！　ひみつのコハクを"
+	line "しらべて　もらってくれ！"
+	done
+
+_Museum1FScientist2YouDontHaveSpaceText::
+	text "にもつが"
+	line "いっぱいの　ようだね！"
+	done
+
+_Museum1FScientist3Text::
+	text "とても　めずらしい"
+	line "こだいの　ポケモンの"
+	cont "かせきが　ふたつも"
+	cont "あるのが　じまんです！"
+	done
+
+_Museum1FOldAmberText::
+	text "すきとおった"
+	line "こがねいろの　こはくだ！"
+	done
+
+@@ text/Museum2F.asm
+_Museum2FYoungsterText::
+	text "つきのいし？"
+
+	para "なにが　そんなに"
+	line "すごいの？"
+	done
+
+_Museum2FGrampsText::
+	text "1969ねん　7がつ20にち！"
+
+	para "にんげんが　はじめて"
+	line "つきに　おりた　ひ！"
+
+	para "わしは　それを　みるために"
+	line "カラーテレビを　かったんじゃ！"
+	done
+
+_Museum2FScientistText::
+	text "いまは　うちゅうの"
+	line "てんじを　しています。"
+	done
+
+_Museum2FBrunetteGirlText::
+	text "ピカチュウ　ほしい！"
+	line "とっても　かわいいの！"
+
+	para "パパに　つかまえてって"
+	line "おねがい　したの！"
+	done
+
+_Museum2FHikerText::
+	text "うん　ピカチュウ"
+	line "もうすぐ　な！　やくそくだ！"
+	done
+
+_Museum2FPikachuText1::
+	text "きみの　ピカチュウ"
+	line "ふつうより"
+	cont "つよそうだね。"
+	cont "むすめに"
+	cont "ゆずって　くれないかな？"
+	done
+
+_Museum2FPikachuText2::
+	text "その　つよそうな"
+	line "ピカチュウ"
+	cont "ゆずって　ほしいなあ！"
+
+	para "でも　ずいぶん"
+	line "なついてる　みたいだね。"
+	cont "さいきんは　なかなか"
+	cont "みつからないんだよ！"
+	done
+
+_Museum2FSpaceShuttleSignText::
+	text "スペースシャトル"
+	line "コロンビアごう"
+	done
+
+_Museum2FMoonStoneSignText::
+	text "おつきみやまに"
+	line "おちた　いんせき"
+	cont "つきのいし？"
+	done

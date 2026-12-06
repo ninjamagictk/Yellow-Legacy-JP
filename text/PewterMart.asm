@@ -1,17 +1,16 @@
 _PewterMartYoungsterText::
-	text "A shady old man"
-	line "got me to buy"
-	cont "this really weird"
-	cont "fish #MON!"
+	text "あやしい　おじさんに"
+	line "すっごく　へんな"
+	cont "さかなの　ポケモンを"
+	cont "かわされたんだ！"
 
-	para "It's totally weak"
-	line "and it cost ¥500!"
+	para "めちゃくちゃ　よわいのに"
+	line "500円も　したんだよ！"
 	done
 
 _PewterMartSuperNerdText::
-	text "Good things can"
-	line "happen if you"
-	cont "raise #MON"
-	cont "diligently, even"
-	cont "the weak ones!"
+	text "よわい　ポケモンでも"
+	line "こつこつ　そだてれば"
+	cont "いいことが"
+	cont "あるかもしれないよ！"
 	done

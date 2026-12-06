@@ -1,108 +1,107 @@
 _Museum1FScientist1ComeAgainText::
-	text "Come again!"
+	text "また　どうぞ！"
 	done
 
 _Museum1FScientist1WouldYouLikeToComeInText::
-	text "It's ¥50 for a"
-	line "child's ticket."
+	text "こどもは　50円です。"
 
-	para "Would you like to"
-	line "come in?"
+	para "はいって"
+	line "いかれますか？"
 	done
 
 _Museum1FScientist1ThankYouText::
-	text "Right, ¥50!"
-	line "Thank you!"
+	text "はい　50円ですね！"
+	line "ありがとう　ございます！"
 	done
 
 _Museum1FScientist1DontHaveEnoughMoneyText::
-	text "You don't have"
-	line "enough money."
+	text "おかねが"
+	line "たりないようですね。"
 	prompt
 
 _Museum1FScientist1DoYouKnowWhatAmberIsText::
-	text "You can't sneak"
-	line "in the back way!"
+	text "うらぐちから"
+	line "はいっちゃ　だめだよ！"
 
-	para "Oh, whatever!"
-	line "Do you know what"
-	cont "AMBER is?"
+	para "まあ　いいや！"
+	line "こはくって"
+	cont "しってるかい？"
 	done
 
 _Museum1FScientist1TheresALabSomewhereText::
-	text "There's a lab"
-	line "somewhere trying"
-	cont "to resurrect"
-	cont "ancient #MON"
-	cont "from AMBER."
+	text "こはくから"
+	line "おおむかしの　ポケモンを"
+	cont "よみがえらせようと"
+	cont "している　けんきゅうじょが"
+	cont "どこかに　あるらしい。"
 	done
 
 _Museum1FScientist1AmberIsFossilizedTreeSapText::
-	text "AMBER is fossil-"
-	line "ized tree sap."
+	text "こはくは　きの　みきから"
+	line "でた　やにの　かせきだよ。"
 	done
 
 _Museum1FScientist1GoToOtherSideText::
-	text "Please go to the"
-	line "other side!"
+	text "むこうがわに"
+	line "まわってください！"
 	done
 
 _Museum1FScientist1TakePlentyOfTimeText::
-	text "Take plenty of"
-	line "time to look!"
+	text "ごゆっくり"
+	line "ごらんください！"
 	done
 
 _Museum1FGamblerText::
-	text "That is one"
-	line "magnificent"
-	cont "fossil!"
+	text "なんて"
+	line "みごとな"
+	cont "かせきなんだ！"
 	done
 
 _Museum1FScientist2TakeThisToAPokemonLabText::
-	text "Ssh! I think that"
-	line "this chunk of"
-	cont "AMBER contains"
-	cont "#MON DNA!"
+	text "しーっ！　この"
+	line "こはくの　かたまりには"
+	cont "ポケモンの　いでんしが"
+	cont "はいってると　おもうんだ！"
 
-	para "It would be great"
-	line "if #MON could"
-	cont "be resurrected"
-	cont "from it!"
+	para "ここから　ポケモンを"
+	line "よみがえらせられたら"
+	cont "すばらしいだろう！"
 
-	para "But, my colleagues"
-	line "just ignore me!"
+	para "でも　なかまは"
+	line "とりあって　くれない！"
 
-	para "So, I have a favor"
-	line "to ask!"
+	para "そこで　きみに"
+	line "たのみが　ある！"
 
-	para "Take this to a"
-	line "#MON LAB and"
-	cont "get it examined!"
+	para "これを　ポケモンの"
+	line "けんきゅうじょに　もっていって"
+	cont "しらべて　もらってくれ！"
 	prompt
 
 _Museum1FScientist2ReceivedOldAmberText::
-	text "<PLAYER> received"
-	line "OLD AMBER!@"
+	text "<PLAYER>は"
+	line "ひみつのコハクを"
+	cont "もらった！@"
 	text_end
 
 _Museum1FScientist2GetTheOldAmberCheckText::
-	text "Ssh! Get the OLD"
-	line "AMBER checked!"
+	text "しーっ！　ひみつのコハクを"
+	line "しらべて　もらってくれ！"
 	done
 
 _Museum1FScientist2YouDontHaveSpaceText::
-	text "You don't have"
-	line "space for this!"
+	text "にもつが"
+	line "いっぱいの　ようだね！"
 	done
 
 _Museum1FScientist3Text::
-	text "We are proud of 2"
-	line "fossils of very"
-	cont "rare, prehistoric"
-	cont "#MON!"
+	text "とても　めずらしい"
+	line "こだいの　ポケモンの"
+	cont "かせきが　ふたつも"
+	cont "あるのが　じまんです！"
 	done
 
 _Museum1FOldAmberText::
-	text "The AMBER is"
-	line "clear and gold!"
+	text "すきとおった"
+	line "こがねいろの　こはくだ！"
 	done

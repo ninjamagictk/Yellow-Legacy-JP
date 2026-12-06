@@ -1,27 +1,27 @@
 _PewterPokecenterGentlemanText::
-	text "What!?"
+	text "なに！？"
 
-	para "TEAM ROCKET is"
-	line "at MT.MOON? Huh?"
-	cont "I'm on the phone!"
+	para "ロケットだんが"
+	line "おつきみやまに？　ん？"
+	cont "いま　でんわちゅうだ！"
 
-	para "Scram!"
+	para "あっちへ　いけ！"
 	done
 
 _PewterPokecenterText3::
-	text "#MON CENTERS"
-	line "are wonderful!"
+	text "ポケモンセンターって"
+	line "すばらしいわ！"
 
-	para "They heal #MON"
-	line "completely."
+	para "ポケモンを"
+	line "すっかり　げんきに"
+	cont "してくれるの。"
 
-	para "Even conditions"
-	line "like sleep, burn,"
-	cont "poison and others"
-	cont "are cured."
+	para "ねむりや　やけどや"
+	line "どくなんかも"
+	cont "なおしてくれるのよ。"
 	done
 
 _PewterPokecenterJigglypuffText::
-	text "JIGGLYPUFF: Puu"
-	line "pupuu!"
+	text "プリン『プゥ"
+	line "ププゥ！』"
 	done

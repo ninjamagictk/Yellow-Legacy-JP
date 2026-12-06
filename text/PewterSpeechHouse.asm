@@ -1,19 +1,18 @@
 _PewterSpeechHouseGamblerText::
-	text "#MON learn new"
-	line "techniques as"
-	cont "they grow!"
+	text "ポケモンは"
+	line "そだつと　あたらしい"
+	cont "わざを　おぼえる！"
 
-	para "But, some moves"
-	line "must be taught by"
-	cont "the trainer!"
+	para "でも　トレーナーが"
+	line "おしえなきゃ　いけない"
+	cont "わざも　あるんだ！"
 	done
 
 _PewterSpeechHouseYoungsterText::
-	text "#MON become"
-	line "easier to catch"
-	cont "when they are"
-	cont "hurt or asleep!"
+	text "ポケモンは　きずついたり"
+	line "ねむったり　していると"
+	cont "つかまえやすく　なる！"
 
-	para "But, it's not a"
-	line "sure thing!"
+	para "でも　ぜったいって"
+	line "わけじゃないよ！"
 	done

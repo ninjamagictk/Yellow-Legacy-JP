@@ -1,25 +1,24 @@
 _PewterNidoranHouseNidoranText::
-	text "NIDORAN: Bowbow!@"
+	text "ニドラン『ギュギュ！@"
 	text_end
 
 _PewterNidoranHouseLittleBoyText::
-	text "NIDORAN sit!"
+	text "ニドラン　おすわり！"
 	done
 
 _PewterNidoranHouseMiddleAgedManText::
-	text "Our #MON's an"
-	line "outsider, so it's"
-	cont "hard to handle."
+	text "うちの　ポケモンは"
+	line "よそものだから"
+	cont "あつかいが　むずかしい。"
 
-	para "An outsider is a"
-	line "#MON that you"
-	cont "get in a trade."
+	para "よそもの　ってのは"
+	line "こうかんで　もらった"
+	cont "ポケモンの　ことさ。"
 
-	para "It grows fast, but"
-	line "it may ignore an"
-	cont "unskilled trainer"
-	cont "in battle!"
+	para "そだつのは　はやいけど"
+	line "うでの　ない　トレーナーの"
+	cont "いうことは　しょうぶで"
+	cont "きかないことも　ある！"
 
-	para "If only we had"
-	line "some BADGEs..."
+	para "バッジが　あればなあ⋯"
 	done

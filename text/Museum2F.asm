@@ -1,65 +1,64 @@
 _Museum2FYoungsterText::
-	text "MOON STONE?"
+	text "つきのいし？"
 
-	para "What's so special"
-	line "about it?"
+	para "なにが　そんなに"
+	line "すごいの？"
 	done
 
 _Museum2FGrampsText::
-	text "July 20, 1969!"
+	text "1969ねん　7がつ20にち！"
 
-	para "The 1st lunar"
-	line "landing!"
+	para "にんげんが　はじめて"
+	line "つきに　おりた　ひ！"
 
-	para "I bought a color"
-	line "TV to watch it!"
+	para "わしは　それを　みるために"
+	line "カラーテレビを　かったんじゃ！"
 	done
 
 _Museum2FScientistText::
-	text "We have a space"
-	line "exhibit now."
+	text "いまは　うちゅうの"
+	line "てんじを　しています。"
 	done
 
 _Museum2FBrunetteGirlText::
-	text "I want a PIKACHU!"
-	line "It's so cute!"
+	text "ピカチュウ　ほしい！"
+	line "とっても　かわいいの！"
 
-	para "I asked my Daddy"
-	line "to catch me one!"
+	para "パパに　つかまえてって"
+	line "おねがい　したの！"
 	done
 
 _Museum2FHikerText::
-	text "Yeah, a PIKACHU"
-	line "soon, I promise!"
+	text "うん　ピカチュウ"
+	line "もうすぐ　な！　やくそくだ！"
 	done
 
 _Museum2FPikachuText1::
-	text "Your PIKACHU looks"
-	line "stronger than"
-	cont "most. May I have"
-	cont "it for my"
-	cont "daughter?"
+	text "きみの　ピカチュウ"
+	line "ふつうより"
+	cont "つよそうだね。"
+	cont "むすめに"
+	cont "ゆずって　くれないかな？"
 	done
 
 _Museum2FPikachuText2::
-	text "I'd love to get"
-	line "that strong"
-	cont "looking PIKACHU"
-	cont "off you!"
+	text "その　つよそうな"
+	line "ピカチュウ"
+	cont "ゆずって　ほしいなあ！"
 
-	para "Too bad it looks"
-	line "so attached."
-	cont "They've been hard"
-	cont "to find lately!"
+	para "でも　ずいぶん"
+	line "なついてる　みたいだね。"
+	cont "さいきんは　なかなか"
+	cont "みつからないんだよ！"
 	done
 
 _Museum2FSpaceShuttleSignText::
-	text "SPACE SHUTTLE"
-	line "COLUMBIA"
+	text "スペースシャトル"
+	line "コロンビアごう"
 	done
 
 _Museum2FMoonStoneSignText::
-	text "Meteorite that"
-	line "fell on MT.MOON."
-	cont "(MOON STONE?)"
+	text "おつきみやまに"
+	line "おちた　いんせき"
+	cont "つきのいし？"
 	done

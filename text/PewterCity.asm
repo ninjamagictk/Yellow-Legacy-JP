@@ -1,124 +1,123 @@
 _PewterCityCooltrainerFText::
-	text "It's rumored that"
-	line "CLEFAIRYs came"
-	cont "from the moon!"
+	text "ピッピは　つきから"
+	line "きたって　うわさよ！"
 
-	para "They appeared "
-	line "after MOON STONE"
-	cont "fell on MT.MOON."
+	para "おつきみやまに"
+	line "つきのいしが　おちてから"
+	cont "あらわれたんですって。"
 	done
 
 _PewterCityCooltrainerMText::
-	text "There aren't many"
-	line "serious #MON"
-	cont "trainers here!"
+	text "この　まちには"
+	line "ほんきの　トレーナーは"
+	cont "あんまり　いないんだ！"
 
-	para "They're all like"
-	line "BUG CATCHERs,"
-	cont "but PEWTER GYM's"
-	cont "BROCK is totally"
-	cont "into it!"
+	para "むしとり　しょうねん"
+	line "みたいなのばっかり。"
+	cont "でも　ニビジムの"
+	cont "タケシは"
+	cont "ほんきだぜ！"
 	done
 
 _PewterCitySuperNerd1DidYouCheckOutMuseumText::
-	text "Did you check out"
-	line "the MUSEUM?"
+	text "はくぶつかんには"
+	line "もう　いった？"
 	done
 
 _PewterCitySuperNerd1WerentThoseFossilsAmazingText::
-	text "Weren't those"
-	line "fossils from MT."
-	cont "MOON amazing?"
+	text "おつきみやまの"
+	line "かせき　すごかった"
+	cont "でしょ？"
 	done
 
 _PewterCitySuperNerd1YouHaveToGoText::
-	text "Really?"
-	line "You absolutely"
-	cont "have to go!"
+	text "ほんとに？"
+	line "ぜったい　いかなきゃ"
+	cont "だめだよ！"
 	done
 
 _PewterCitySuperNerd1ItsRightHereText::
-	text "It's right here!"
-	line "You have to pay"
-	cont "to get in, but"
-	cont "it's worth it!"
-	cont "See you around!"
+	text "ここだよ！"
+	line "にゅうじょうりょうは"
+	cont "かかるけど"
+	cont "みる　かちは　あるよ！"
+	cont "じゃあね！"
 	done
 
 _PewterCitySuperNerd2DoYouKnowWhatImDoingText::
-	text "Psssst!"
-	line "Do you know what"
-	cont "I'm doing?"
+	text "ねえねえ！"
+	line "ぼくが　なにを　してるか"
+	cont "わかる？"
 	done
 
 _PewterCitySuperNerd2ThatsRightText::
-	text "That's right!"
-	line "It's hard work!"
+	text "そうなんだ！"
+	line "たいへんな　しごとさ！"
 	done
 
 _PewterCitySuperNerd2ImSprayingRepelText::
-	text "I'm spraying REPEL"
-	line "to keep #MON"
-	cont "out of my garden!"
+	text "にわに　ポケモンが"
+	line "はいらないように"
+	cont "むしよけスプレーを"
+	cont "まいてるんだ！"
 	done
 
 _PewterCityYoungsterYoureATrainerFollowMeText::
-	text "You're a trainer"
-	line "right? BROCK's"
-	cont "looking for new"
-	cont "challengers!"
-	cont "Follow me!"
+	text "きみ　トレーナーだよね？"
+	line "タケシが"
+	cont "ちょうせんしゃを"
+	cont "まってるよ！"
+	cont "ついてきて！"
 	done
 
 _PewterCityYoungsterGoTakeOnBrockText::
-	text "If you have the"
-	line "right stuff, go"
-	cont "take on BROCK!"
+	text "じしんが　あるなら"
+	line "タケシに"
+	cont "いどんでみなよ！"
 	done
 
 _PewterCityTrainerTipsText::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "You can check a"
-	line "#MONs DVs in"
-	cont "the #MON"
-	cont "STATS menu."
+	para "ポケモンの　こたいちは"
+	line "ポケモンの　メニューの"
+	cont "つよさをみるで"
+	cont "たしかめられる。"
 
-	para "Before pressing"
-	line "A, hold START"
-	cont "and then press"
-	cont "A on STATS in"
-	cont "the #MON"
-	cont "menu."
+	para "スタートボタンを"
+	line "おしながら"
+	cont "ポケモンの　メニューで"
+	cont "つよさをみるを"
+	cont "えらぼう。"
 	done
 
 _PewterCityPoliceNoticeSignText::
-	text "NOTICE!"
+	text "おしらせ！"
 
-	para "Thieves have been"
-	line "stealing #MON"
-	cont "fossils at MT."
-	cont "MOON! Please call"
-	cont "PEWTER POLICE"
-	cont "with any info!"
+	para "おつきみやまで"
+	line "ポケモンの　かせきを"
+	cont "ぬすむ　どろぼうが"
+	cont "でています！"
+	cont "じょうほうは"
+	cont "ニビけいさつまで！"
 	done
 
 _PewterCityMuseumSignText::
-	text "PEWTER MUSEUM"
-	line "OF SCIENCE"
+	text "ニビ　かがく"
+	line "はくぶつかん"
 	done
 
 _PewterCityGymSignText::
-	text "PEWTER CITY"
-	line "#MON GYM"
-	cont "LEADER: BROCK"
+	text "ニビシティ"
+	line "ポケモンジム"
+	cont "リーダー　タケシ"
 
-	para "The Rock Solid"
-	line "#MON Trainer!"
+	para "つよくて　かたい"
+	line "いしの　おとこ！"
 	done
 
 _PewterCitySignText::
-	text "PEWTER CITY"
-	line "A Stone Gray"
-	cont "City"
+	text "ここは　ニビシティ"
+	line "ニビは　はいいろ"
+	cont "いしの　いろ"
 	done
