@@ -1,38 +1,38 @@
 _SaffronGateGuardGeeImThirstyText::
-	text "I'm on guard duty."
-	line "Gee, I'm thirsty,"
-	cont "though!"
+	text "けいび　ちゅう　だ。"
+	line "それにしても"
+	cont "のどが　かわいたなあ！"
 
-	para "Oh, wait there,"
-	line "the road's closed."
+	para "おっと　まった"
+	line "この　さきは"
+	cont "つうこうどめだ。"
 	done
 
 _SaffronGateGuardImParchedText::
-	text "Whoa, boy!"
-	line "I'm parched!"
-	cont "..."
-	cont "Huh? I can have"
-	cont "this drink?"
-	cont "Gee, thanks!@"
+	text "ああ！"
+	line "のどが　からからだ！"
+	cont "⋯"
+	cont "ん？　その　のみもの"
+	cont "くれるのか？"
+	cont "ありがとう！@"
 	text_end
 
 _SaffronGateGuardYouCanGoOnThroughText::
 	text_start
 
-	para "..."
-	line "Glug, glug..."
-	cont "..."
-	cont "Gulp..."
-	cont "If you want to go"
-	cont "to SAFFRON CITY..."
-	cont "..."
-	cont "You can go on"
-	cont "through. I'll"
-	cont "share this with"
-	cont "the other guards!"
+	para "⋯"
+	line "ごく　ごく⋯"
+	cont "⋯"
+	cont "ぷはー⋯"
+	cont "ヤマブキシティに"
+	cont "いきたいんだな⋯"
+	cont "⋯"
+	cont "とおって　いいぞ。"
+	cont "ほかの　けいびいんにも"
+	cont "わけて　やろう！"
 	done
 
 _SaffronGateGuardThanksForTheDrinkText::
-	text "Hi, thanks for"
-	line "the cool drinks!"
+	text "やあ　つめたい"
+	line "のみもの　ありがとう！"
 	done

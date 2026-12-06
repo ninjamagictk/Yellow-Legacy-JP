@@ -1,156 +1,154 @@
 _Route8SuperNerd1BattleText::
-	text "You look good at"
-	line "#MON, but"
-	cont "how's your chem?"
+	text "ポケモンは"
+	line "とくいそうだけど"
+	cont "かがくは　どうかな？"
 	done
 
 _Route8SuperNerd1EndBattleText::
-	text "Ow!"
-	line "Meltdown!"
+	text "うわっ！"
+	line "とけた！"
 	prompt
 
 _Route8SuperNerd1AfterBattleText::
-	text "I am better at"
-	line "school than this!"
+	text "べんきょうの　ほうが"
+	line "とくい　なんだけどな！"
 	done
 
 _Route8Gambler1BattleText::
-	text "All right! Let's"
-	line "roll the dice!"
+	text "よし！"
+	line "サイコロを　ふるぞ！"
 	done
 
 _Route8Gambler1EndBattleText::
-	text "Drat!"
-	line "Came up short!"
+	text "ちっ！"
+	line "めが　たりなかった！"
 	prompt
 
 _Route8Gambler1AfterBattleText::
-	text "Lady Luck's not"
-	line "with me today!"
+	text "きょうは"
+	line "ついてないぜ！"
 	done
 
 _Route8SuperNerd2BattleText::
-	text "You need strategy"
-	line "to win at this!"
+	text "かつには"
+	line "さくせんが　ひつようだ！"
 	done
 
 _Route8SuperNerd2EndBattleText::
-	text "It's"
-	line "not logical!"
+	text "ろんりてきじゃ"
+	line "ない！"
 	prompt
 
 _Route8SuperNerd2AfterBattleText::
-	text "Go with GRIMER"
-	line "first...and..."
-	cont "...and...then..."
+	text "まず　ベトベターで⋯"
+	line "それから⋯"
+	cont "⋯それで⋯　つぎに⋯"
 	done
 
 _Route8CooltrainerF1BattleText::
-	text "I like NIDORAN, so"
-	line "I collect them!"
+	text "ニドランが　すきだから"
+	line "あつめてるの！"
 	done
 
 _Route8CooltrainerF21EndBattleText::
-	text "Why? Why??"
+	text "なんで？　なんでよ？"
 	prompt
 
 _Route8CooltrainerF1AfterBattleText::
-	text "When #MON grow"
-	line "up they get ugly!"
-	cont "They shouldn't"
-	cont "evolve!"
+	text "ポケモンって"
+	line "おおきくなると"
+	cont "かわいく　なくなるの！"
+	cont "しんか　しないで　ほしい！"
 	done
 
 _Route8SuperNerd3BattleText::
-	text "School is fun, but"
-	line "so are #MON."
+	text "がっこうも　たのしいけど"
+	line "ポケモンも　たのしい。"
 	done
 
 _Route8SuperNerd3EndBattleText::
-	text "I'll"
-	line "stay with school."
+	text "やっぱり"
+	line "べんきょう　しよう。"
 	prompt
 
 _Route8SuperNerd3AfterBattleText::
-	text "We're stuck here"
-	line "because of the"
-	cont "gates at SAFFRON."
+	text "ヤマブキの"
+	line "ゲートの　せいで"
+	cont "ここから　すすめないんだ。"
 	done
 
 _Route8CooltrainerF2BattleText::
-	text "MEOWTH is so cute,"
-	line "meow, meow, meow!"
+	text "ニャースって　かわいい"
+	line "ニャー　ニャー　ニャー！"
 	done
 
 _Route8CooltrainerF2EndBattleText::
-	text "Meow!"
+	text "ニャー！"
 	prompt
 
 _Route8CooltrainerF2AfterBattleText::
-	text "I think PIDGEY"
-	line "and RATTATA"
-	cont "are cute too!"
+	text "ポッポや　コラッタも"
+	line "かわいいと　おもうわ！"
 	done
 
 _Route8CooltrainerF3BattleText::
-	text "We must look"
-	line "silly standing"
-	cont "here like this!"
+	text "こんな　ところに"
+	line "つったってるなんて"
+	cont "まぬけ　みたいよね！"
 	done
 
 _Route8CooltrainerF3EndBattleText::
-	text "Look what"
-	line "you did!"
+	text "なんて"
+	line "ことを！"
 	prompt
 
 _Route8CooltrainerF3AfterBattleText::
-	text "SAFFRON's gate-"
-	line "keeper won't let"
-	cont "us through."
-	cont "He's so mean!"
+	text "ヤマブキの　もんばんが"
+	line "とおして　くれないの。"
+	cont "いじわる　なんだから！"
 	done
 
 _Route8Gambler2BattleText::
-	text "I'm a rambling,"
-	line "gambling dude!"
+	text "おれは　さすらいの"
+	line "ギャンブラー！"
 	done
 
 _Route8Gambler2EndBattleText::
-	text "Missed"
-	line "the big score!"
+	text "おおあなを"
+	line "のがした！"
 	prompt
 
 _Route8Gambler2AfterBattleText::
-	text "Gambling and"
-	line "#MON are like"
-	cont "eating peanuts!"
-	cont "Just can't stop!"
+	text "ギャンブルと"
+	line "ポケモンは"
+	cont "ピーナッツと　おなじ！"
+	cont "やめられない！"
 	done
 
 _Route8CooltrainerF4BattleText::
-	text "What's a cute,"
-	line "round and fluffy"
-	cont "#MON?"
+	text "まるくて"
+	line "ふわふわの　かわいい"
+	cont "ポケモンって　なーんだ？"
 	done
 
 _Route8CooltrainerF4EndBattleText::
-	text "Stop!"
+	text "やめて！"
 
-	para "Don't be so mean"
-	line "to my CLEFAIRY!"
+	para "わたしの　ピッピに"
+	line "ひどい　こと　しないで！"
 	prompt
 
 _Route8CooltrainerF4AfterBattleText::
-	text "CLEFAIRY evolves"
-	line "when it's exposed"
-	cont "to a MOON STONE."
+	text "ピッピは"
+	line "つきのいしで"
+	cont "しんか　するのよ。"
 
-	para "It happened to"
-	line "mine!"
+	para "わたしの　ピッピも"
+	line "そうだったの！"
 	done
 
 _Route8UndergroundSignText::
-	text "UNDERGROUND PATH"
-	line "CELADON CITY -"
-	cont "LAVENDER TOWN"
+	text "ちかつうろ"
+	line "タマムシシティ　ー"
+	cont "シオンタウン"
 	done

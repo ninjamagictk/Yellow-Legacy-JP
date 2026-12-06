@@ -1,5 +1,5 @@
 _UndergroundPathRoute8GirlText::
-	text "The dept. store"
-	line "in CELADON has a"
-	cont "great selection!"
+	text "タマムシの　デパートは"
+	line "しなぞろえが"
+	cont "すごいのよ！"
 	done

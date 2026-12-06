@@ -1,5 +1,6 @@
 _UndergroundPathRoute7MiddleAgedManText::
-	text "I heard a sleepy"
-	line "#MON appeared"
-	cont "near CELADON CITY."
+	text "タマムシシティの"
+	line "ちかくに　ねむそうな"
+	cont "ポケモンが"
+	cont "あらわれたらしい。"
 	done
