@@ -1,0 +1,297 @@
+# おつきみやま
+@@ text/MtMoon1F.asm
+_MtMoon1FHikerBattleText::
+	text "うわっ！　びっくりした！"
+	line "なんだ"
+	cont "こどもじゃないか！"
+	done
+
+_MtMoon1FHikerEndBattleText::
+	text "うわっ！"
+	line "また　びっくりだ！"
+	prompt
+
+_MtMoon1FHikerAfterBattleText::
+	text "きみみたいな　こどもが"
+	line "くる　ところじゃ"
+	cont "ないぞ！"
+	done
+
+_MtMoon1FYoungster1BattleText::
+	text "きみも　たんけんしに"
+	line "きたの？"
+	done
+
+_MtMoon1FYoungster1EndBattleText::
+	text "まけるって"
+	line "くやしい！"
+	prompt
+
+_MtMoon1FYoungster1AfterBattleText::
+	text "おんなのこに"
+	line "いいとこ　みせようと"
+	cont "おもって　きたんだ。"
+	done
+
+_MtMoon1FCooltrainerF1BattleText::
+	text "わあ！　なかは"
+	line "おもってたより"
+	cont "ずっと　ひろいのね！"
+	done
+
+_MtMoon1FCooltrainerF1EndBattleText::
+	text "あら！"
+	line "まけちゃった！"
+	prompt
+
+_MtMoon1FCooltrainerF1AfterBattleText::
+	text "ここから　どうやって"
+	line "でるのかしら？"
+	done
+
+_MtMoon1FSuperNerdBattleText::
+	text "なんだ！　こっそり"
+	line "ちかよるなよ！"
+	done
+
+_MtMoon1FSuperNerdEndBattleText::
+	text "ぼくの　ポケモンじゃ"
+	line "だめだ！"
+	prompt
+
+_MtMoon1FSuperNerdAfterBattleText::
+	text "もっと　つよい"
+	line "ポケモンを　さがさなきゃ。"
+	done
+
+_MtMoon1FCooltrainerF2BattleText::
+	text "なに？　ここで"
+	line "ともだちが　みつけて"
+	cont "くれるのを　まってるの。"
+	done
+
+_MtMoon1FCooltrainerF2EndBattleText::
+	text "まけたの？"
+	prompt
+
+_MtMoon1FCooltrainerF2AfterBattleText::
+	text "ここには　とても"
+	line "めずらしい　かせきが"
+	cont "あるんですって。"
+	done
+
+_MtMoon1FYoungster2BattleText::
+	text "どうくつに　あやしい"
+	line "おとこたちが　いる。"
+	cont "きみは　どうなの？"
+	done
+
+_MtMoon1FYoungster2EndBattleText::
+	text "やられた！"
+	prompt
+
+_MtMoon1FYoungster2AfterBattleText::
+	text "みたんだ！　あいつら"
+	line "ぜったい"
+	cont "ロケットだんだよ！"
+	done
+
+_MtMoon1FYoungster3BattleText::
+	text "この　どうくつを"
+	line "ぬければ"
+	cont "ハナダシティだよ！"
+	done
+
+_MtMoon1FYoungster3EndBattleText::
+	text "まけた。"
+	prompt
+
+_MtMoon1FYoungster3AfterBattleText::
+	text "ズバットは　てごわい！"
+	line "でも　つかまえれば"
+	cont "やくに　たつよ。"
+	done
+
+_MtMoon1FBewareZubatSign::
+	text "ちゅうい！　ズバットは"
+	line "ちを　すうぞ！"
+	done
+
+@@ text/MtMoonB2F.asm
+_MtMoonJessieJamesText1::
+	text "そこまでよ！@"
+	text_end
+
+_MtMoonJessieJamesText2::
+	text "その　かせきは"
+	line "ロケットだんの　ものだ！"
+
+	para "おとなしく　わたすか"
+	line "たたかうか　えらびな！"
+	done
+
+_MtMoonJessieJamesText3::
+	text "こんな"
+	line "ガキに　まけるなんて！"
+	prompt
+
+_MtMoonJessieJamesText4::
+	text "ロケットだんは"
+	line "ひかりの　はやさで"
+	cont "さっていくー！@"
+	text_end
+
+_MtMoonB2FDomeFossilYouWantText::
+	text "こうらのカセキに"
+	line "するのかい？"
+	done
+
+_MtMoonB2FHelixFossilYouWantText::
+	text "かいのカセキに"
+	line "するのかい？"
+	done
+
+_MtMoonB2FReceivedFossilText::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を　もらった！@"
+	text_end
+
+_MtMoonB2FYouHaveNoRoomText::
+	text "おいおい　にもつが"
+	line "いっぱいじゃないか。@"
+	text_end
+
+_MtMoonB2FSuperNerdTheyreBothMineText::
+	text "おい　まて！"
+
+	para "この　かせきは"
+	line "ぼくが　みつけたんだ！"
+	cont "ふたつとも　ぼくのだ！"
+	done
+
+_MtMoonB2FSuperNerdOkIllShareText::
+	text "わかった！"
+	line "わけて　あげるよ！"
+	prompt
+
+_MtMoonB2fSuperNerdEachTakeOneText::
+	text "ひとつずつ"
+	line "わけよう！"
+	cont "よくばりは　なしだよ！"
+	done
+
+_MtMoonB2FSuperNerdTheresAPokemonLabText::
+	text "とおくの"
+	line "グレンじまに"
+	cont "ポケモンの"
+	cont "けんきゅうじょが　ある。"
+
+	para "そこで　かせきを"
+	line "よみがえらせる"
+	cont "けんきゅうを　してるんだ。"
+	done
+
+_MtMoonB2FSuperNerdThenThisIsMineText::
+	text "よし。　じゃあ"
+	line "こっちは　ぼくのだ！@"
+	text_end
+
+_MtMoonB2FRocket2BattleText::
+	text "おれたち　ロケットだんは"
+	line "ポケモンを　つかう"
+	cont "ギャングさ！"
+	done
+
+_MtMoonB2FRocket2EndBattleText::
+	text "しくじった！"
+	prompt
+
+_MtMoonB2FRocket2AfterBattleText::
+	text "ちくしょう！"
+	line "なかまが"
+	cont "だまっちゃ　いないぜ！"
+	done
+
+_MtMoonB2FRocket3BattleText::
+	text "ここで　でかい"
+	line "しごとを　してるんだ！"
+	cont "あっちへ　いけ　ガキ！"
+	done
+
+_MtMoonB2FRocket3EndBattleText::
+	text "ほう"
+	line "やるじゃねえか。"
+	prompt
+
+_MtMoonB2FRocket3AfterBattleText::
+	text "かせきを　みつけたら"
+	line "おれに　よこして"
+	cont "とっとと　きえな！"
+	done
+
+_MtMoonB2FRocket4BattleText::
+	text "ガキは"
+	line "おとなの　じゃまを"
+	cont "するんじゃない！"
+	done
+
+_MtMoonB2FRocket4EndBattleText::
+	text "あたまに"
+	line "きたぜ！"
+	prompt
+
+_MtMoonB2FRocket4AfterBattleText::
+	text "ポケモンは　ひとが"
+	line "くる　ずっと　まえから"
+	cont "ここに　すんでいたんだ。"
+	done
+
+@@ text/MtMoonPokecenter.asm
+_MtMoonPokecenterYoungsterText::
+	text "ぼくは　ベルトに"
+	line "モンスターボールを"
+	cont "6こ　つけてるんだ。"
+
+	para "ポケモンは"
+	line "6ぴきまで"
+	cont "つれて　あるけるよ。"
+	done
+
+_MtMoonPokecenterGentlemanText::
+	text "ロケットだんが"
+	line "ハナダの　ひとたちを"
+	cont "おそっている⋯"
+
+	para "ロケットだんは"
+	line "いつも　ニュースに"
+	cont "でているな！"
+	done
+
+_MtMoonPokecenterMagikarpSalesmanIGotADealText::
+	text "おじさん『やあ　きみ！"
+	line "とっておきの"
+	cont "はなしが　あるんだ！"
+
+	para "すてきな　コイキングを"
+	line "たったの　500円で"
+	cont "ゆずって　あげよう！"
+	cont "どうだい？』"
+	done
+
+_MtMoonPokecenterMagikarpSalesmanNoText::
+	text "いらない？　きみの"
+	line "ためを　おもって"
+	cont "いってるのに！"
+	done
+
+_MtMoonPokecenterMagikarpSalesmanNoMoneyText::
+	text "おかねが"
+	line "たりないよ！"
+	done
+
+_MtMoonPokecenterMagikarpSalesmanNoRefundsText::
+	text "おじさん『へんぴんは"
+	line "うけつけないよ！』"
+	done

@@ -1,119 +1,116 @@
 _MtMoon1FHikerBattleText::
-	text "WHOA! You shocked"
-	line "me! Oh, you're"
-	cont "just a kid!"
+	text "うわっ！　びっくりした！"
+	line "なんだ"
+	cont "こどもじゃないか！"
 	done
 
 _MtMoon1FHikerEndBattleText::
-	text "Wow!"
-	line "Shocked again!"
+	text "うわっ！"
+	line "また　びっくりだ！"
 	prompt
 
 _MtMoon1FHikerAfterBattleText::
-	text "Kids like you"
-	line "shouldn't be"
-	cont "here!"
+	text "きみみたいな　こどもが"
+	line "くる　ところじゃ"
+	cont "ないぞ！"
 	done
 
 _MtMoon1FYoungster1BattleText::
-	text "Did you come to"
-	line "explore too?"
+	text "きみも　たんけんしに"
+	line "きたの？"
 	done
 
 _MtMoon1FYoungster1EndBattleText::
-	text "Losing"
-	line "stinks!"
+	text "まけるって"
+	line "くやしい！"
 	prompt
 
 _MtMoon1FYoungster1AfterBattleText::
-	text "I came down here"
-	line "to show off to"
-	cont "girls."
+	text "おんなのこに"
+	line "いいとこ　みせようと"
+	cont "おもって　きたんだ。"
 	done
 
 _MtMoon1FCooltrainerF1BattleText::
-	text "Wow! It's way"
-	line "bigger in here"
-	cont "than I thought!"
+	text "わあ！　なかは"
+	line "おもってたより"
+	cont "ずっと　ひろいのね！"
 	done
 
 _MtMoon1FCooltrainerF1EndBattleText::
-	text "Oh!"
-	line "I lost it!"
+	text "あら！"
+	line "まけちゃった！"
 	prompt
 
 _MtMoon1FCooltrainerF1AfterBattleText::
-	text "How do you get"
-	line "out of here?"
+	text "ここから　どうやって"
+	line "でるのかしら？"
 	done
 
 _MtMoon1FSuperNerdBattleText::
-	text "What! Don't sneak"
-	line "up on me!"
+	text "なんだ！　こっそり"
+	line "ちかよるなよ！"
 	done
 
 _MtMoon1FSuperNerdEndBattleText::
-	text "My"
-	line "#MON won't do!"
+	text "ぼくの　ポケモンじゃ"
+	line "だめだ！"
 	prompt
 
 _MtMoon1FSuperNerdAfterBattleText::
-	text "I have to find"
-	line "stronger #MON."
+	text "もっと　つよい"
+	line "ポケモンを　さがさなきゃ。"
 	done
 
 _MtMoon1FCooltrainerF2BattleText::
-	text "What? I'm waiting"
-	line "for my friends to"
-	cont "find me here."
+	text "なに？　ここで"
+	line "ともだちが　みつけて"
+	cont "くれるのを　まってるの。"
 	done
 
 _MtMoon1FCooltrainerF2EndBattleText::
-	text "I lost?"
+	text "まけたの？"
 	prompt
 
 _MtMoon1FCooltrainerF2AfterBattleText::
-	text "I heard there are"
-	line "some very rare"
-	cont "fossils here."
+	text "ここには　とても"
+	line "めずらしい　かせきが"
+	cont "あるんですって。"
 	done
 
 _MtMoon1FYoungster2BattleText::
-	text "Suspicious men"
-	line "are in the cave."
-	cont "What about you?"
+	text "どうくつに　あやしい"
+	line "おとこたちが　いる。"
+	cont "きみは　どうなの？"
 	done
 
 _MtMoon1FYoungster2EndBattleText::
-	text "You"
-	line "got me!"
+	text "やられた！"
 	prompt
 
 _MtMoon1FYoungster2AfterBattleText::
-	text "I saw them! I'm"
-	line "sure they're from"
-	cont "TEAM ROCKET!"
+	text "みたんだ！　あいつら"
+	line "ぜったい"
+	cont "ロケットだんだよ！"
 	done
 
 _MtMoon1FYoungster3BattleText::
-	text "Go through this"
-	line "cave to get to"
-	cont "CERULEAN CITY!"
+	text "この　どうくつを"
+	line "ぬければ"
+	cont "ハナダシティだよ！"
 	done
 
 _MtMoon1FYoungster3EndBattleText::
-	text "I"
-	line "lost."
+	text "まけた。"
 	prompt
 
 _MtMoon1FYoungster3AfterBattleText::
-	text "ZUBAT is tough!"
-	line "But, it can be"
-	cont "useful if you"
-	cont "catch one."
+	text "ズバットは　てごわい！"
+	line "でも　つかまえれば"
+	cont "やくに　たつよ。"
 	done
 
 _MtMoon1FBewareZubatSign::
-	text "Beware! ZUBAT is"
-	line "a bloodsucker!"
+	text "ちゅうい！　ズバットは"
+	line "ちを　すうぞ！"
 	done

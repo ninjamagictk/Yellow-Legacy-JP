@@ -1,35 +1,36 @@
 _Route4CooltrainerF1Text::
-	text "Ouch! I tripped"
-	line "over a rocky"
-	cont "#MON, GEODUDE!"
+	text "いたっ！　いわの"
+	line "ポケモン　イシツブテに"
+	cont "つまずいちゃった！"
 	done
 
 _Route4CooltrainerF2BattleText::
-	text "I came to get my"
-	line "mushroom #MON!"
+	text "わたしの　キノコの"
+	line "ポケモンを　とりに"
+	cont "きたの！"
 	done
 
 _Route4CooltrainerF2EndBattleText::
-	text "Oh! My cute"
-	line "mushroom #MON!"
+	text "ああ！　わたしの"
+	line "かわいい　キノコちゃん！"
 	prompt
 
 _Route4CooltrainerF2AfterBattleText::
-	text "There might not"
-	line "be any more"
-	cont "mushrooms here."
+	text "ここには　もう"
+	line "キノコは"
+	cont "ないかもしれないわ。"
 
-	para "I think I got"
-	line "them all."
+	para "ぜんぶ"
+	line "とっちゃった　みたい。"
 	done
 
 _Route4MtMoonSignText::
-	text "MT.MOON"
-	line "Tunnel Entrance"
+	text "おつきみやま"
+	line "トンネル　いりぐち"
 	done
 
 _Route4SignText::
-	text "ROUTE 4"
-	line "MT.MOON -"
-	cont "CERULEAN CITY"
+	text "4ばん　どうろ"
+	line "おつきみやま　⋯"
+	cont "ハナダシティ"
 	done

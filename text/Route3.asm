@@ -1,149 +1,147 @@
 _Route3Text1::
-	text "Whew... I better"
-	line "take a rest..."
-	cont "Groan..."
+	text "ふう⋯　ひとやすみ"
+	line "しなきゃ⋯"
+	cont "うう⋯"
 
-	para "That tunnel from"
-	line "CERULEAN takes a"
-	cont "lot out of you!"
+	para "ハナダからの"
+	line "トンネルは"
+	cont "ほんとに　つかれるよ！"
 	done
 
 _Route3Youngster1BattleText::
-	text "Hey! I met you in"
-	line "VIRIDIAN FOREST!"
+	text "あっ！　トキワのもりで"
+	line "あった　ひとだ！"
 	done
 
 _Route3Youngster1EndBattleText::
-	text "You"
-	line "beat me again!"
+	text "また"
+	line "まけちゃった！"
 	prompt
 
 _Route3Youngster1AfterBattleText::
-	text "There are other"
-	line "kinds of #MON"
-	cont "than those found"
-	cont "in the forest!"
+	text "もりに　いる"
+	line "ポケモン　いがいにも"
+	cont "いろんな　しゅるいが"
+	cont "いるんだよ！"
 	done
 
 _Route3Youngster2BattleText::
-	text "Hi! I like shorts!"
-	line "They're comfy and"
-	cont "easy to wear!"
+	text "やあ！　ぼく"
+	line "たんパンが　すきなんだ！"
+	cont "らくちんで　はきやすい！"
 	done
 
 _Route3Youngster2EndBattleText::
-	text "I don't"
-	line "believe it!"
+	text "うそだろ！"
+	line "しんじられない！"
 	prompt
 
 _Route3Youngster2AfterBattleText::
-	text "Are you storing"
-	line "your #MON on"
-	cont "PC? Each BOX can"
-	cont "hold 20 #MON!"
+	text "ポケモンを　パソコンに"
+	line "あずけてる？"
+	cont "ボックスには　ひとつ"
+	cont "20ぴき　はいるよ！"
 
-	para "You'll get a call"
-	line "when your box"
-	cont "is full!"
+	para "ボックスが　いっぱいに"
+	line "なったら"
+	cont "しらせて　くれるよ！"
 	done
 
 _Route3CooltrainerF1BattleText::
-	text "You looked at me,"
-	line "didn't you?"
+	text "いま　わたしの　こと"
+	line "みてたでしょ？"
 	done
 
 _Route3CooltrainerF1EndBattleText::
-	text "You're"
-	line "mean!"
+	text "ひどい！"
 	prompt
 
 _Route3CooltrainerF1AfterBattleText::
-	text "Quit staring if"
-	line "you don't want to"
-	cont "fight!"
+	text "しょうぶ　したくないなら"
+	line "じろじろ"
+	cont "みないでよね！"
 	done
 
 _Route3Youngster3BattleText::
-	text "Are you a trainer?"
-	line "Let's fight!"
+	text "きみ　トレーナー？"
+	line "しょうぶだ！"
 	done
 
 _Route3Youngster3EndBattleText::
-	text "If I"
-	line "had new #MON,"
-	cont "I would've won!"
+	text "あたらしい"
+	line "ポケモンが　いたら"
+	cont "かてたのに！"
 	prompt
 
 _Route3Youngster3AfterBattleText::
-	text "If a #MON BOX"
-	line "on the PC gets"
-	cont "full, just switch"
-	cont "to another BOX!"
+	text "パソコンの　ボックスが"
+	line "いっぱいに　なったら"
+	cont "ほかの　ボックスに"
+	cont "きりかえれば　いいんだ！"
 	done
 
 _Route3CooltrainerF2BattleText::
-	text "That look you"
-	line "gave me, it's so"
-	cont "intriguing!"
+	text "いまの　めつき"
+	line "なんだか"
+	cont "きになるわ！"
 	done
 
 _Route3CooltrainerF2EndBattleText::
-	text "Be nice!"
+	text "やさしくしてよ！"
 	prompt
 
 _Route3CooltrainerF2AfterBattleText::
-	text "Avoid fights by"
-	line "not letting"
-	cont "people see you!"
+	text "ひとに　みつからなければ"
+	line "しょうぶは"
+	cont "さけられるわよ！"
 	done
 
 _Route3Youngster4BattleText::
-	text "Hey! You're not"
-	line "wearing shorts!"
+	text "あっ！　きみ"
+	line "たんパン　はいてない！"
 	done
 
 _Route3Youngster4EndBattleText::
-	text "Lost!"
-	line "Lost! Lost!"
+	text "まけた！"
+	line "まけた！　まけた！"
 	prompt
 
 _Route3Youngster4AfterBattleText::
-	text "I always wear"
-	line "shorts, even in"
-	cont "winter!"
+	text "ぼくは　ふゆでも"
+	line "たんパンだよ！"
 	done
 
 _Route3Youngster5BattleText::
-	text "You can fight my"
-	line "new #MON!"
+	text "ぼくの　あたらしい"
+	line "ポケモンと　しょうぶだ！"
 	done
 
 _Route3Youngster5EndBattleText::
-	text "Done"
-	line "like dinner!"
+	text "こんがり"
+	line "やかれちゃった！"
 	prompt
 
 _Route3Youngster5AfterBattleText::
-	text "Trained #MON"
-	line "are stronger than"
-	cont "the wild ones!"
+	text "そだてた　ポケモンは"
+	line "やせいの　ポケモンより"
+	cont "つよいんだ！"
 	done
 
 _Route3CooltrainerF3BattleText::
-	text "Eek! Did you"
-	line "touch me?"
+	text "きゃっ！　いま"
+	line "さわった？"
 	done
 
 _Route3CooltrainerF3EndBattleText::
-	text "That's it?"
+	text "それだけ？"
 	prompt
 
 _Route3CooltrainerF3AfterBattleText::
-	text "ROUTE 4 is at the"
-	line "foot of MT.MOON."
+	text "4ばんどうろは"
+	line "おつきみやまの　ふもとよ。"
 	done
 
 _Route3SignText::
-	text "ROUTE 3"
-	line "MT.MOON AHEAD"
+	text "3ばん　どうろ"
+	line "この　さき　おつきみやま"
 	done

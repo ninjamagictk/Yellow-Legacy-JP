@@ -1,19 +1,21 @@
 _MtMoonPokecenterYoungsterText::
-	text "I've 6 # BALLs"
-	line "set in my belt."
+	text "ぼくは　ベルトに"
+	line "モンスターボールを"
+	cont "6こ　つけてるんだ。"
 
-	para "At most, you can"
-	line "carry 6 #MON."
+	para "ポケモンは"
+	line "6ぴきまで"
+	cont "つれて　あるけるよ。"
 	done
 
 _MtMoonPokecenterGentlemanText::
-	text "TEAM ROCKET"
-	line "attacks CERULEAN"
-	cont "citizens..."
+	text "ロケットだんが"
+	line "ハナダの　ひとたちを"
+	cont "おそっている⋯"
 
-	para "TEAM ROCKET is"
-	line "always in the"
-	cont "news!"
+	para "ロケットだんは"
+	line "いつも　ニュースに"
+	cont "でているな！"
 	done
 
 _MtMoonPokecenterClipboardText::
@@ -21,28 +23,28 @@ _MtMoonPokecenterClipboardText::
 	done
 
 _MtMoonPokecenterMagikarpSalesmanIGotADealText::
-	text "MAN: Hello, there!"
-	line "Have I got a deal"
-	cont "just for you!"
+	text "おじさん『やあ　きみ！"
+	line "とっておきの"
+	cont "はなしが　あるんだ！"
 
-	para "I'll let you have"
-	line "a swell MAGIKARP"
-	cont "for just ¥500!"
-	cont "What do you say?"
+	para "すてきな　コイキングを"
+	line "たったの　500円で"
+	cont "ゆずって　あげよう！"
+	cont "どうだい？』"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanNoText::
-	text "No? I'm only"
-	line "doing this as a"
-	cont "favor to you!"
+	text "いらない？　きみの"
+	line "ためを　おもって"
+	cont "いってるのに！"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanNoMoneyText::
-	text "You'll need more"
-	line "money than that!"
+	text "おかねが"
+	line "たりないよ！"
 	done
 
 _MtMoonPokecenterMagikarpSalesmanNoRefundsText::
-	text "MAN: Well, I don't"
-	line "give refunds!"
+	text "おじさん『へんぴんは"
+	line "うけつけないよ！』"
 	done
