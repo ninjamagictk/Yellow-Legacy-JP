@@ -1,120 +1,125 @@
 _Route16Biker1BattleText::
-	text "What do you want?"
+	text "なんの　ようだ？"
 	done
 
 _Route16Biker1EndBattleText::
-	text "Don't you"
-	line "dare laugh!"
+	text "わらったら"
+	line "しょうち　しねえぞ！"
 	prompt
 
 _Route16Biker1AfterBattleText::
-	text "We like just"
-	line "hanging here,"
-	cont "what's it to you?"
+	text "おれたちは　ここで"
+	line "たむろ　してるのが"
+	cont "すきなんだ。"
+	cont "もんくあるか？"
 	done
 
 _Route16Biker2BattleText::
-	text "Nice BIKE!"
-	line "Hand it over!"
+	text "いい　じてんしゃだな！"
+	line "よこせよ！"
 	done
 
 _Route16Biker2EndBattleText::
-	text "Knock-"
-	line "out!"
+	text "ノック"
+	line "アウトだ！"
 	prompt
 
 _Route16Biker2AfterBattleText::
-	text "Forget it, who"
-	line "needs your BIKE!"
+	text "もう　いい！"
+	line "そんな　じてんしゃ"
+	cont "いるかよ！"
 	done
 
 _Route16Biker3BattleText::
-	text "Come out and play,"
-	line "little mouse!"
+	text "でてこいよ"
+	line "ちびネズミ！"
 	done
 
 _Route16Biker3EndBattleText::
-	text "You"
-	line "little rat!"
+	text "この"
+	line "ガキ！"
 	prompt
 
 _Route16Biker3AfterBattleText::
-	text "I hate losing!"
-	line "Get away from me!"
+	text "まけるのは　きらいだ！"
+	line "あっちへ　いけ！"
 	done
 
 _Route16biker4BattleText::
-	text "Hey, you just"
-	line "bumped me!"
+	text "おい　いま"
+	line "ぶつかった　だろ！"
 	done
 
 _Route16Biker4EndBattleText::
-	text "Kaboom!"
+	text "ドカーン！"
 	prompt
 
 _Route16Biker4AfterBattleText::
-	text "You can also get"
-	line "to FUCHSIA from"
-	cont "VERMILION using a"
-	cont "coastal road."
+	text "クチバから"
+	line "かいがんぞいの　みちで"
+	cont "セキチクに"
+	cont "いくことも　できるぜ。"
 	done
 
 _Route16Biker5BattleText::
-	text "I'm feeling"
-	line "hungry and mean!"
+	text "はらが　へって"
+	line "イライラ　してるんだ！"
 	done
 
 _Route16Biker5EndBattleText::
-	text "Bad,"
-	line "bad, bad!"
+	text "だめだ"
+	line "だめだ　だめだ！"
 	prompt
 
 _Route16Biker5AfterBattleText::
-	text "I like my #MON"
-	line "ferocious! They"
-	cont "tear up enemies!"
+	text "おれは　どうもうな"
+	line "ポケモンが　すきだ！"
+	cont "あいてを"
+	cont "ずたずたに　するのさ！"
 	done
 
 _Route16Biker6BattleText::
-	text "Sure, I'll go!"
+	text "いいぜ　やるか！"
 	done
 
 _Route16Biker6EndBattleText::
-	text "Don't make"
-	line "me mad!"
+	text "おこらせる"
+	line "なよ！"
 	prompt
 
 _Route16Biker6AfterBattleText::
-	text "I like harassing"
-	line "people with my"
-	cont "vicious #MON!"
+	text "きょうぼうな"
+	line "ポケモンで　ひとに"
+	cont "からむのが　すきなんだ！"
 	done
 
 _Route16Text7::
-	text "A sleeping #MON"
-	line "blocks the way!"
+	text "ねむっている"
+	line "ポケモンが"
+	cont "みちを　ふさいでいる！"
 	done
 
 _Route16SnorlaxWokeUpText::
-	text "SNORLAX woke up!"
+	text "カビゴンが"
+	line "めを　さました！"
 
-	para "It attacked in a"
-	line "grumpy rage!"
+	para "ねぼけて"
+	line "おそいかかってきた！"
 	done
 
 _Route16SnorlaxReturnedToMountainsText::
-	text "With a big yawn,"
-	line "SNORLAX returned"
-	cont "to the mountains!"
+	text "カビゴンは"
+	line "おおきな　あくびを　して"
+	cont "やまへ　かえっていった！"
 	done
 
 _Route16CyclingRoadSignText::
-	text "Enjoy the slope!"
-	line "CYCLING ROAD"
+	text "さかみちを　たのしもう！"
+	line "サイクリングロード"
 	done
 
 _Route16SignText::
-	text "ROUTE 16"
-	line "CELADON CITY -"
-	cont "FUCHSIA CITY"
+	text "16ばんどうろ"
+	line "タマムシシティ　ー"
+	cont "セキチクシティ"
 	done

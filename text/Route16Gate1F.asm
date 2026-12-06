@@ -1,22 +1,24 @@
 _Route16Gate1FGuardNoPedestriansAllowedText::
-	text "No pedestrians"
-	line "are allowed on"
-	cont "CYCLING ROAD!"
+	text "サイクリングロードは"
+	line "あるいて　とおる"
+	cont "ことは　できません！"
 	done
 
 _Route16Gate1FGuardCyclingRoadExplanationText::
-	text "CYCLING ROAD is a"
-	line "downhill course"
-	cont "by the sea. It's"
-	cont "a great ride."
+	text "サイクリングロードは"
+	line "うみぞいの"
+	cont "くだりざか。"
+	cont "きもちいいよ。"
 	done
 
 _Route16Gate1FGuardWaitUpText::
-	text "Excuse me! Wait"
-	line "up please!"
+	text "すみません！"
+	line "ちょっと　まって"
+	cont "ください！"
 	done
 
 _Route16Gate1FGamblerText::
-	text "How'd you get in?"
-	line "Good effort!"
+	text "どうやって"
+	line "はいったんだ？"
+	cont "よく　やったな！"
 	done

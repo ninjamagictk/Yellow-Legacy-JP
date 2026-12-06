@@ -1,0 +1,453 @@
+# 15・16ばんどうろ
+@@ text/Route15.asm
+_Route15CooltrainerF1BattleText::
+	text "こうかんで　もらった"
+	line "ポケモンを"
+	cont "ためさせて！"
+	done
+
+_Route15CooltrainerF1EndBattleText::
+	text "まだまだ"
+	line "だったわ！"
+	prompt
+
+_Route15CooltrainerF1AfterBattleText::
+	text "こうかんで　もらった"
+	line "ポケモンの"
+	cont "ニックネームは"
+	cont "かえられないの。"
+
+	para "かえられるのは"
+	line "おやだけ　なのよ。"
+	done
+
+_Route15CooltrainerF2BattleText::
+	text "やさしそうだから"
+	line "かてそうな"
+	cont "きが　するわ！"
+	done
+
+_Route15CooltrainerF2EndBattleText::
+	text "うそ"
+	line "ちがった！"
+	prompt
+
+_Route15CooltrainerF2AfterBattleText::
+	text "ぼうそうぞくって"
+	line "こわいわ。"
+	cont "みためも　いじわるそう！"
+	done
+
+_Route15CooltrainerM1BattleText::
+	text "くちぶえを　ふけば"
+	line "とりポケモンを"
+	cont "よびだせるんだ！"
+	done
+
+_Route15CooltrainerM1EndBattleText::
+	text "うわっ！"
+	line "ひさんだ！"
+	prompt
+
+_Route15CooltrainerM1AfterBattleText::
+	text "おれは　バトルに"
+	line "むいて　ないのかも。"
+	done
+
+_Route15CooltrainerM2BattleText::
+	text "ん？　とりたちが"
+	line "ふるえてる！"
+	cont "きみ　つよいだろ？"
+	done
+
+_Route15CooltrainerM2EndBattleText::
+	text "やっぱり"
+	line "おもった　とおりだ！"
+	prompt
+
+_Route15CooltrainerM2AfterBattleText::
+	text "じしん　みたいな"
+	line "わざは　とりには"
+	cont "きかないって"
+	cont "しってたかい？"
+	done
+
+_Route15Beauty1BattleText::
+	text "あら"
+	line "かわいい　こね！"
+	done
+
+_Route15Beauty1EndBattleText::
+	text "かわいい"
+	line "かおして！"
+	prompt
+
+_Route15Beauty1AfterBattleText::
+	text "ゆるして　あげる！"
+	line "へいき　だもん！"
+	done
+
+_Route15Beauty2BattleText::
+	text "ひとりぐらし　だから"
+	line "ポケモンを"
+	cont "そだてて　いるの！"
+	done
+
+_Route15Beauty2EndBattleText::
+	text "こんな　はずじゃ"
+	line "なかったのに！"
+	prompt
+
+_Route15Beauty2AfterBattleText::
+	text "いえに　かえって"
+	line "ポケモンと　すごすのが"
+	cont "すきなの！"
+	done
+
+_Route15Biker1BattleText::
+	text "おい！　こいよ！"
+	line "てに　いれた　ばかりの"
+	cont "ポケモンだ！"
+	done
+
+_Route15Biker1EndBattleText::
+	text "なんで"
+	line "だよ？"
+	prompt
+
+_Route15Biker1AfterBattleText::
+	text "じんせい　いちどきり！"
+	line "だから　おれは"
+	cont "アウトローに　いきる！"
+	cont "ロケットだん　ばんざい！"
+	done
+
+_Route15Biker2BattleText::
+	text "まけたら"
+	line "かねを　ぜんぶ"
+	cont "おいていけよ！"
+	done
+
+_Route15Biker2EndBattleText::
+	text "うそ"
+	line "だろ！"
+	prompt
+
+_Route15Biker2AfterBattleText::
+	text "かねの　はなしは"
+	line "じょうだんだよ！"
+	done
+
+_Route15CooltrainerF3BattleText::
+	text "いけてるのは　なに？"
+	line "ポケモンこうかん！"
+	done
+
+_Route15CooltrainerF3EndBattleText::
+	text "こうかんって"
+	line "いったのに！"
+	prompt
+
+_Route15CooltrainerF3AfterBattleText::
+	text "ともだちと"
+	line "ポケモンを"
+	cont "こうかん　してるの！"
+	done
+
+_Route15CooltrainerF4BattleText::
+	text "わたしの　ポケモンと"
+	line "あそばない？"
+	done
+
+_Route15CooltrainerF4EndBattleText::
+	text "あせり"
+	line "すぎたわ！"
+	prompt
+
+_Route15CooltrainerF4AfterBattleText::
+	text "もっと　よわい　ひとと"
+	line "とっくん　するわ。@"
+	text_end
+
+_Route15SignText::
+	text "15ばんどうろ"
+	line "にし　セキチクシティ"
+	done
+
+@@ text/Route15Gate1F.asm
+_Route15Gate1FGuardText::
+	text "ずかんを"
+	line "つくってるのかい？"
+
+	para "オーキドはかせの"
+	line "じょしゅが"
+	cont "ここに　きてたよ。"
+	done
+
+@@ text/Route15Gate2F.asm
+_Route15Gate2FOaksAideHiText::
+	text "やあ！　おぼえてる？"
+	line "オーキドはかせの"
+	cont "じょしゅだよ！"
+
+	para "きみに"
+	line "がくしゅうそうちを"
+	cont "わたす　ことに"
+	cont "なってるんだ！"
+	prompt
+
+_Route15Gate2FOaksAideGotItemText::
+	text "<PLAYER>は"
+	line "がくしゅうそうちを"
+	cont "もらった！"
+	prompt
+
+_Route15Gate2FOaksAideNoRoomText::
+	text "おや！"
+	line "がくしゅうそうちを"
+	cont "もつ　よゆうが"
+	cont "ないみたいだね。"
+	done
+
+_Route15Gate2FOaksAideExpAllText::
+	text "がくしゅうそうちは"
+	line "たたかって　いない"
+	cont "てもちの　ポケモン"
+	cont "みんなに"
+	cont "けいけんちを　くばる。"
+
+	para "でも　1ぴき　ずつの"
+	line "けいけんちは"
+	cont "へって　しまうんだ。"
+
+	para "いらない　ときは"
+	line "パソコンに"
+	cont "あずけて　おこう。"
+	done
+
+_Route15Gate2FBinocularsText::
+	text "そうがんきょうを"
+	line "のぞいた。"
+
+	para "ちいさな　しまが"
+	line "みえる！"
+	done
+
+@@ text/Route16.asm
+_Route16Biker1BattleText::
+	text "なんの　ようだ？"
+	done
+
+_Route16Biker1EndBattleText::
+	text "わらったら"
+	line "しょうち　しねえぞ！"
+	prompt
+
+_Route16Biker1AfterBattleText::
+	text "おれたちは　ここで"
+	line "たむろ　してるのが"
+	cont "すきなんだ。"
+	cont "もんくあるか？"
+	done
+
+_Route16Biker2BattleText::
+	text "いい　じてんしゃだな！"
+	line "よこせよ！"
+	done
+
+_Route16Biker2EndBattleText::
+	text "ノック"
+	line "アウトだ！"
+	prompt
+
+_Route16Biker2AfterBattleText::
+	text "もう　いい！"
+	line "そんな　じてんしゃ"
+	cont "いるかよ！"
+	done
+
+_Route16Biker3BattleText::
+	text "でてこいよ"
+	line "ちびネズミ！"
+	done
+
+_Route16Biker3EndBattleText::
+	text "この"
+	line "ガキ！"
+	prompt
+
+_Route16Biker3AfterBattleText::
+	text "まけるのは　きらいだ！"
+	line "あっちへ　いけ！"
+	done
+
+_Route16biker4BattleText::
+	text "おい　いま"
+	line "ぶつかった　だろ！"
+	done
+
+_Route16Biker4EndBattleText::
+	text "ドカーン！"
+	prompt
+
+_Route16Biker4AfterBattleText::
+	text "クチバから"
+	line "かいがんぞいの　みちで"
+	cont "セキチクに"
+	cont "いくことも　できるぜ。"
+	done
+
+_Route16Biker5BattleText::
+	text "はらが　へって"
+	line "イライラ　してるんだ！"
+	done
+
+_Route16Biker5EndBattleText::
+	text "だめだ"
+	line "だめだ　だめだ！"
+	prompt
+
+_Route16Biker5AfterBattleText::
+	text "おれは　どうもうな"
+	line "ポケモンが　すきだ！"
+	cont "あいてを"
+	cont "ずたずたに　するのさ！"
+	done
+
+_Route16Biker6BattleText::
+	text "いいぜ　やるか！"
+	done
+
+_Route16Biker6EndBattleText::
+	text "おこらせる"
+	line "なよ！"
+	prompt
+
+_Route16Biker6AfterBattleText::
+	text "きょうぼうな"
+	line "ポケモンで　ひとに"
+	cont "からむのが　すきなんだ！"
+	done
+
+_Route16Text7::
+	text "ねむっている"
+	line "ポケモンが"
+	cont "みちを　ふさいでいる！"
+	done
+
+_Route16SnorlaxWokeUpText::
+	text "カビゴンが"
+	line "めを　さました！"
+
+	para "ねぼけて"
+	line "おそいかかってきた！"
+	done
+
+_Route16SnorlaxReturnedToMountainsText::
+	text "カビゴンは"
+	line "おおきな　あくびを　して"
+	cont "やまへ　かえっていった！"
+	done
+
+_Route16CyclingRoadSignText::
+	text "さかみちを　たのしもう！"
+	line "サイクリングロード"
+	done
+
+_Route16SignText::
+	text "16ばんどうろ"
+	line "タマムシシティ　ー"
+	cont "セキチクシティ"
+	done
+
+@@ text/Route16FlyHouse.asm
+_Route16FlyHouseBrunetteGirlText::
+	text "あら　わたしの"
+	line "ひみつの　かくれがを"
+	cont "みつけちゃったのね！"
+
+	para "ここに　いることは"
+	line "だれにも　ないしょよ。"
+	cont "かわりに"
+	cont "これを　あげるわ！"
+	prompt
+
+_Route16FlyHouseBrunetteGirlReceivedHM02Text::
+	text "<PLAYER>は"
+	line "ひでんマシン02を"
+	cont "もらった！@"
+	text_end
+
+_Route16FlyHouseBrunetteGirlHM02ExplanationText::
+	text "ひでんマシン02は"
+	line "そらをとぶ。"
+	cont "いったことの　ある"
+	cont "まちに　とんで"
+	cont "いけるわ。"
+
+	para "うまく"
+	line "つかってね！"
+	done
+
+_Route16FlyHouseBrunetteGirlHM02NoRoomText::
+	text "にもつが"
+	line "いっぱいみたいね。"
+	done
+
+_Route16FlyHouseFearowText::
+	text "オニドリル『キュエーン！』"
+	done
+
+@@ text/Route16Gate1F.asm
+_Route16Gate1FGuardNoPedestriansAllowedText::
+	text "サイクリングロードは"
+	line "あるいて　とおる"
+	cont "ことは　できません！"
+	done
+
+_Route16Gate1FGuardCyclingRoadExplanationText::
+	text "サイクリングロードは"
+	line "うみぞいの"
+	cont "くだりざか。"
+	cont "きもちいいよ。"
+	done
+
+_Route16Gate1FGuardWaitUpText::
+	text "すみません！"
+	line "ちょっと　まって"
+	cont "ください！"
+	done
+
+_Route16Gate1FGamblerText::
+	text "どうやって"
+	line "はいったんだ？"
+	cont "よく　やったな！"
+	done
+
+@@ text/Route16Gate2F.asm
+_Route16Gate2FLittleBoyText::
+	text "ガールフレンドと"
+	line "サイクリングに"
+	cont "いくんだ！"
+	done
+
+_Route16Gate2FLittleGirlText::
+	text "いっしょに"
+	line "はしりに　いくの！"
+	done
+
+_Route16Gate2FLeftBinocularsText::
+	text "そうがんきょうを"
+	line "のぞいた。"
+
+	para "タマムシデパートだ！"
+	done
+
+_Route16Gate2FRightBinocularsText::
+	text "そうがんきょうを"
+	line "のぞいた。"
+
+	para "みずの　うえに"
+	line "ながい　みちが"
+	cont "つづいている！"
+	done

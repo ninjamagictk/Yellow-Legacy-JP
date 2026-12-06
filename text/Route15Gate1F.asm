@@ -1,7 +1,8 @@
 _Route15Gate1FGuardText::
-	text "Are you working"
-	line "on a #DEX?"
+	text "ずかんを"
+	line "つくってるのかい？"
 
-	para "PROF.OAK's AIDE"
-	line "came by here."
+	para "オーキドはかせの"
+	line "じょしゅが"
+	cont "ここに　きてたよ。"
 	done

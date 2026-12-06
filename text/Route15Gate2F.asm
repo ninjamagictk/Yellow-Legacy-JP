@@ -1,46 +1,47 @@
 _Route15Gate2FOaksAideHiText::
-	text "Hi! Remember me?"
-	line "I'm PROF.OAK's"
-	cont "AIDE!"
+	text "やあ！　おぼえてる？"
+	line "オーキドはかせの"
+	cont "じょしゅだよ！"
 
-	para "I'm supposed to"
-	line "give you an"
-	cont "EXP ALL!"
+	para "きみに"
+	line "がくしゅうそうちを"
+	cont "わたす　ことに"
+	cont "なってるんだ！"
 	prompt
 
 _Route15Gate2FOaksAideGotItemText::
-	text "<PLAYER> got the"
-	line "EXP ALL!"
+	text "<PLAYER>は"
+	line "がくしゅうそうちを"
+	cont "もらった！"
 	prompt
 
 _Route15Gate2FOaksAideNoRoomText::
-	text "Oh! I see you"
-	line "don't have any"
-	cont "room for the"
-	cont "EXP ALL."
+	text "おや！"
+	line "がくしゅうそうちを"
+	cont "もつ　よゆうが"
+	cont "ないみたいだね。"
 	done
 
 _Route15Gate2FOaksAideExpAllText::
-	text "EXP.ALL gives"
-	line "EXP points to all"
-	cont "the #MON with"
-	cont "you, even if they"
-	cont "don't fight."
+	text "がくしゅうそうちは"
+	line "たたかって　いない"
+	cont "てもちの　ポケモン"
+	cont "みんなに"
+	cont "けいけんちを　くばる。"
 
-	para "It does, however,"
-	line "reduce the amount"
-	cont "of EXP for each"
-	cont "#MON."
+	para "でも　1ぴき　ずつの"
+	line "けいけんちは"
+	cont "へって　しまうんだ。"
 
-	para "If you don't need"
-	line "it, you should "
-	cont "store it via PC."
+	para "いらない　ときは"
+	line "パソコンに"
+	cont "あずけて　おこう。"
 	done
 
 _Route15Gate2FBinocularsText::
-	text "Looked into the"
-	line "binoculars."
+	text "そうがんきょうを"
+	line "のぞいた。"
 
-	para "It looks like a"
-	line "small island!"
+	para "ちいさな　しまが"
+	line "みえる！"
 	done
