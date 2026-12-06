@@ -1,0 +1,207 @@
+# マサラタウン・主人公の家・ライバルの家
+@@ text/PalletTown.asm
+_PalletTownOakHeyWaitDontGoOutText::
+	text "オーキド『おーい！　まてー！"
+	line "まつんじゃー！@"
+	text_end
+
+_PalletTownOakThatWasCloseText::
+	text "オーキド『ふう⋯"
+	line "あぶない　ところだった！"
+
+	para "くさむらでは"
+	line "やせいの　ポケモンが"
+	cont "とびだしてくる！』"
+	done
+
+_PalletTownOakWhewText::
+	text "オーキド『ふう⋯』"
+	done
+
+_PalletTownOakComeWithMe::
+	text "オーキド『くさむらでは"
+	line "いつ　ポケモンが"
+	cont "でてくるか　わからん。"
+
+	para "みを　まもるためにも"
+	line "じぶんの　ポケモンが"
+	cont "ひつようじゃ。"
+	cont "そうじゃ！"
+
+	para "わしに"
+	line "ついてきなさい！』"
+	done
+
+_PalletTownGirlText::
+	text "わたしも"
+	line "ポケモン　そだててるの！"
+
+	para "あたらしい"
+	line "ランニングシューズ　どう？"
+
+	para "トキワの　フレンドリィ"
+	line "ショップまで"
+	cont "あっというまよ！"
+
+	para "グレンじままでは"
+	line "はしって　いけないけど"
+	cont "ここから　みえるの！"
+
+	para "あれ？　サイドンに"
+	line "のって　なみのり"
+	cont "してる　ひとが　いる？"
+	done
+
+_PalletTownFisherText::
+	text "かがくの　ちからって"
+	line "すげー！"
+
+	para "あたらしい　リュックは"
+	line "どうぐが　3ばいも"
+	cont "はいるんだ！"
+
+	para "スタートボタンを　おせば"
+	line "かってに　せいとん"
+	cont "してくれるんだぜ！"
+	done
+
+_PalletTownOaksLabSignText::
+	text "オーキド　ポケモン"
+	line "けんきゅうじょ"
+	done
+
+_PalletTownSignText::
+	text "ここは　マサラタウン"
+	line "まっさらな　たびだちの"
+	cont "まち"
+	done
+
+_PalletTownPlayersHouseSignText::
+	text "ここは　<PLAYER>の　いえ"
+	done
+
+_PalletTownRivalsHouseSignText::
+	text "ここは　<RIVAL>の　いえ"
+	done
+
+@@ text/RedsHouse1F.asm
+_RedsHouse1FMomWakeUpText::
+	text "ママ『そうよね⋯"
+	line "おとこのこは　いつか"
+	cont "たびに　でるものよね。"
+	cont "テレビで　いってたわ。"
+
+	para "となりの　オーキドはかせが"
+	line "あなたを　さがしてたわよ。』"
+	done
+
+_RedsHouse1FMomYouShouldRestText::
+	text "ママ『<PLAYER>！"
+	line "ポケモンに　むりを"
+	cont "させすぎると"
+	cont "きらわれちゃうわよ。"
+
+	para "すこし　やすんで"
+	line "いきなさい。』"
+	prompt
+
+_RedsHouse1FMomLookingGreatText::
+	text "ママ『あら　よかった！"
+	line "あなたも　ポケモンも"
+	cont "げんき　いっぱいね！"
+	cont "きをつけて　いってらっしゃい！』"
+	done
+
+_RedsHouse1FMomChampionText::
+	text "ママ『<PLAYER>！"
+
+	para "ポケモンリーグの"
+	line "チャンピオンに　なるなんて"
+	cont "ママ　ほこらしいわ！"
+
+	para "あなたも　ポケモンも"
+	line "ほんとうに"
+	cont "がんばったわね。"
+
+	para "おめでとう！"
+
+	para "しばらくは　ポケモンや"
+	line "おともだちと"
+	cont "おいわい　しなさいな。"
+
+	para "それだけの　ことを"
+	line "したんだから！"
+
+	para "これからも　すてきな"
+	line "トレーナーで　チャンピオンで"
+	cont "いてくれるって"
+	cont "ママ　しんじてるわ。"
+
+	para "ママは　いつでも　ここで"
+	line "おうえんしてるからね"
+	cont "<PLAYER>。』"
+	done
+
+_RedsHouse1FMrMimeText::
+	text "バリヤード『バリ"
+	line "バリ　バリヤード』"
+	done
+
+_RedsHouse1FTVStandByMeMovieText::
+	text "テレビで　えいがを"
+	line "やっている。"
+	cont "おとこのこが　4にん"
+	cont "せんろの　うえを"
+	cont "あるいている⋯"
+
+	para "⋯ぼくも　もう"
+	line "いかなくちゃ！"
+	done
+
+_RedsHouse1FTVWrongSideText::
+	text "おっと　うらがわだった。"
+	done
+
+@@ text/BluesHouse.asm
+_BluesHouseDaisyRivalAtLabText::
+	text "あら　<PLAYER>！"
+	line "<RIVAL>なら　おじいちゃんの"
+	cont "けんきゅうじょよ。"
+	done
+
+_BluesHouseDaisyOfferMapText::
+	text "おじいちゃんに"
+	line "おつかいを　たのまれたの？"
+	cont "じゃあ　これを　どうぞ！"
+	cont "きっと　やくに　たつわ！"
+	prompt
+
+_GotMapText::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を　もらった！@"
+	text_end
+
+_BluesHouseDaisyBagFullText::
+	text "にもつが"
+	line "いっぱい　みたいね。"
+	done
+
+_BluesHouseDaisyUseMapText::
+	text "タウンマップを　つかえば"
+	line "いま　どこに　いるか"
+	cont "わかるわよ。"
+	done
+
+_BluesHouseDaisyWalkingText::
+	text "ポケモンと　いっしょに"
+	line "すごしていると"
+	cont "どんどん　なついて"
+	cont "くれるのよ。"
+	done
+
+_BluesHouseTownMapText::
+	text "おおきな　ちずだ！"
+	line "これは　べんりだ！"
+	done

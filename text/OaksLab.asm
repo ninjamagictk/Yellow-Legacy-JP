@@ -1,445 +1,439 @@
 _OaksLabRivalGrampsIsntAroundText::
-	text "<RIVAL>: Yo"
-	line "<PLAYER>! Gramps"
-	cont "isn't around!"
+	text "<RIVAL>『よう"
+	line "<PLAYER>！　じいさんなら"
+	cont "いないぜ！"
 
-	para "I ran here 'cos"
-	line "he said he had a"
-	cont "#MON for me."
+	para "ポケモンを　くれるって"
+	line "いうから　とんできたのにさ！』"
 	done
 
 _OaksLabRivalIllGetABetterPokemonThanYou::
-	text "<RIVAL>: Humph!"
-	line "I'll get a better"
-	cont "#MON than you!"
+	text "<RIVAL>『ふん！"
+	line "おれは　おまえより"
+	cont "いい　ポケモンを　もらうぜ！』"
 	done
 
 _OaksLabRivalMyPokemonLooksStrongerText::
-	text "<RIVAL>: Heh, my"
-	line "#MON looks a"
-	cont "lot stronger."
+	text "<RIVAL>『へへ"
+	line "おれの　ポケモンの　ほうが"
+	cont "つよそうだぜ』"
 	done
 
 _OaksLabThatsAPokeball::
-	text "That's a #"
-	line "BALL. There's a"
-	cont "#MON inside!"
+	text "モンスターボールだ。"
+	line "なかに　ポケモンが"
+	cont "はいっている！"
 	done
 
 _OaksLabOak1GoAheadItsYours::
-	text "OAK: Go ahead,"
-	line "it's yours!"
+	text "オーキド『えんりょは　いらん"
+	line "きみの　ものじゃ！』"
 	done
 
 _OaksLabOak1YourPokemonCanFightText::
-	text "OAK: If a wild"
-	line "#MON appears,"
-	cont "your #MON can"
-	cont "fight against it!"
+	text "オーキド『やせいの　ポケモンが"
+	line "でてきたら　きみの"
+	cont "ポケモンで　たたかえる！"
 
-	para "Afterward, go on"
-	line "to the next town."
+	para "そうしたら"
+	line "つぎの　まちへ"
+	cont "すすむと　いい！』"
 	done
 
 _OaksLabOak1YouShouldTalkToIt::
-	text "OAK: You should"
-	line "talk to it and"
-	cont "see how it feels."
+	text "オーキド『はなしかけて"
+	line "きもちを"
+	cont "たしかめて　ごらん』"
 	done
 
 _OaksLabOak1DeliverParcelText::
-	text "OAK: Oh, <PLAYER>!"
+	text "オーキド『おお　<PLAYER>！"
 
-	para "How is my old"
-	line "#MON?"
+	para "わしの　やった"
+	line "ポケモンは　どうかね？"
 
-	para "Well, it seems to"
-	line "like you a lot."
+	para "ふむ　ずいぶん"
+	line "なついて　おるようじゃ。"
 
-	para "You must be"
-	line "talented as a"
-	cont "#MON trainer!"
+	para "トレーナーの"
+	line "さいのうが　あるに"
+	cont "ちがいない！"
 
-	para "What? You have"
-	line "something for me?"
+	para "なに？　わしに"
+	line "とどけものじゃと？』"
 
-	para "<PLAYER> delivered"
-	line "OAK's PARCEL.@"
+	para "<PLAYER>は"
+	line "オーキドの　にもつを"
+	cont "わたした！@"
 	text_end
 
 _OaksLabOak1ParcelThanksText::
 	text_start
-	para "Ah! This is the"
-	line "custom # BALL"
-	cont "I ordered!"
-	cont "Thanks, <PLAYER>!"
+	para "オーキド『おお！"
+	line "たのんで　おいた"
+	cont "とくせいの　ボールじゃ！"
+	cont "ありがとう　<PLAYER>！"
 
-	para "By the way, I must"
-	line "ask you to do"
-	cont "something for me."
+	para "ところで　きみに"
+	line "たのみたい　ことが"
+	cont "あるんじゃが⋯』"
 	done
 
 _OaksLabOak1PokemonAroundTheWorldText::
-	text "#MON around the"
-	line "world wait for"
-	cont "you, <PLAYER>!"
+	text "せかいじゅうの"
+	line "ポケモンが　きみを"
+	cont "まっておるぞ　<PLAYER>！"
 	done
 
 _OaksLabOak1ReceivedPokeballsText::
-	text "OAK: You can't get"
-	line "detailed data on"
-	cont "#MON by just"
-	cont "seeing them."
+	text "オーキド『ポケモンは"
+	line "みつけるだけでは"
+	cont "くわしい　データが"
+	cont "とれんのじゃ。"
 
-	para "You must catch"
-	line "them! Use these"
-	cont "to capture wild"
-	cont "#MON."
+	para "つかまえなくては"
+	line "ならん！　これで"
+	cont "やせいの　ポケモンを"
+	cont "つかまえなさい』"
 
-	para "<PLAYER> got 5"
-	line "# BALLs!@"
+	para "<PLAYER>は"
+	line "モンスターボールを　5こ"
+	cont "もらった！@"
 	text_end
 
 _OaksLabGivePokeballsExplanationText::
 	text_start
-	para "When a wild"
-	line "#MON appears,"
-	cont "it's fair game."
+	para "オーキド『やせいの"
+	line "ポケモンが　でてきたら"
+	cont "つかまえる　チャンスじゃ。"
 
-	para "Just like I showed"
-	line "you, throw a #"
-	cont "BALL at it and"
-	cont "try to catch it!"
+	para "わしが　やって　みせたように"
+	line "モンスターボールを"
+	cont "なげて　つかまえて"
+	cont "みなさい！"
 
-	para "This won't always"
-	line "work, though."
+	para "ただし　いつも"
+	line "うまく　いくとは"
+	cont "かぎらん。"
 
-	para "A healthy #MON"
-	line "could escape. You"
-	cont "have to be lucky!"
+	para "げんきな　ポケモンは"
+	line "にげてしまう　ことも"
+	cont "ある。うんも　だいじじゃ！』"
 	done
 
 _OaksLabOak1ComeSeeMeSometimesText::
-	text "OAK: Come see me"
-	line "sometimes."
+	text "オーキド『ときどきは"
+	line "かおを　みせに　きなさい。"
 
-	para "I want to know how"
-	line "your #DEX is"
-	cont "coming along."
+	para "ずかんが　どれだけ"
+	line "うまったか"
+	cont "しりたいからのう』"
 	done
 
 _OaksLabOak1HowIsYourPokedexComingText::
-	text "OAK: Good to see "
-	line "you! How is your "
-	cont "#DEX coming? "
-	cont "Here, let me take"
-	cont "a look!"
+	text "オーキド『おお　よく　きた！"
+	line "ずかんは　どうかね？"
+	cont "どれ　みせて　ごらん！』"
 	prompt
 
 _OaksLabPokedexText::
-	text "It's encyclopedia-"
-	line "like, but the"
-	cont "pages are blank!"
+	text "ひゃっかじてんの"
+	line "ようだが　ページは"
+	cont "まっしろだ！"
 	done
 
 _OaksLabOak2Text::
-	text "?"
+	text "？"
 	done
 
 _OaksLabGirlText::
-	text "PROF.OAK is the"
-	line "authority on"
-	cont "#MON!"
+	text "オーキドはかせは"
+	line "ポケモンの　けんいなの！"
 
-	para "We were shocked"
-	line "to recently learn"
-	cont "about the inter-"
-	cont "action of bug"
-	cont "and poison."
+	para "むしと　どくの"
+	line "あいしょうが"
+	cont "わかって　この　あいだ"
+	cont "みんな　おどろいたわ。"
 
-	para "Poison is"
-	line "strong against"
-	cont "bug-types."
-	
-	para "It seems that"
-	line "bug is no longer"
-	cont "strong against"
-	cont "poison, however!"
+	para "どくは　むしタイプに"
+	line "つよいの。"
+
+	para "でも　むしは　もう"
+	line "どくに　つよく"
+	cont "ないんですって！"
 	done
 
 _OaksLabRivalFedUpWithWaitingText::
-	text "<RIVAL>: Gramps!"
-	line "I'm fed up with"
-	cont "waiting!"
+	text "<RIVAL>『じいさん！"
+	line "まちくたびれたぜ！』"
 	done
 
 _OaksLabOakChooseMonText::
-	text "OAK: Hmm? <RIVAL>?"
-	line "Why are you here"
-	cont "already?"
+	text "オーキド『ん？　<RIVAL>か？"
+	line "なんで　もう"
+	cont "きておるんじゃ？"
 
-	para "I said for you to"
-	line "come by later..."
+	para "あとで　こいと"
+	line "いったのに⋯"
 
-	para "Ah, whatever!"
-	line "Just wait there."
+	para "まあ　よい！"
+	line "そこで　まっておれ。"
 
-	para "Look, <PLAYER>! Do"
-	line "you see that ball"
-	cont "on the table?"
+	para "ほれ　<PLAYER>！"
+	line "テーブルの　うえに"
+	cont "ボールが　あるじゃろ？"
 
-	para "It's called a #"
-	line "BALL. It holds a"
-	cont "#MON inside."
+	para "モンスターボールと"
+	line "いってな　なかに"
+	cont "ポケモンが　はいっておる。"
 
-	para "You may have it!"
-	line "Go on, take it!"
+	para "それを　きみに　やろう！"
+	line "さあ　とりなさい！』"
 	done
 
 _OaksLabRivalWhatAboutMeText::
-	text "<RIVAL>: Hey!"
-	line "Gramps! What"
-	cont "about me?"
+	text "<RIVAL>『おい！"
+	line "じいさん！"
+	cont "おれは　どうなんだよ？』"
 	done
 
 _OaksLabOakBePatientText::
-	text "OAK: Be patient,"
-	line "<RIVAL>, I'll give"
-	cont "you one later."
+	text "オーキド『まあ　まて"
+	line "<RIVAL>　おまえにも"
+	cont "あとで　やるから』"
 	done
 
 _OaksLabRivalTakesText1::
-	text "<RIVAL>: No way!"
-	line "<PLAYER>, I want"
-	cont "this #MON!"
+	text "<RIVAL>『やだね！"
+	line "<PLAYER>　おれは"
+	cont "この　ポケモンが　いい！』"
 	prompt
 
 _OaksLabRivalTakesText2::
-	text "<RIVAL> snatched"
-	line "the #MON!@"
+	text "<RIVAL>は"
+	line "ポケモンを　うばいとった！@"
 	text_end
 
 _OaksLabRivalTakesText3::
-	text "OAK: <RIVAL>! What"
-	line "are you doing?"
+	text "オーキド『<RIVAL>！"
+	line "なにを　するんじゃ？』"
 	prompt
 
 _OaksLabRivalTakesText4::
-	text "<RIVAL>: Gramps, I"
-	line "want this one!"
+	text "<RIVAL>『じいさん"
+	line "おれは　こいつに　きめた！』"
 	prompt
 
 _OaksLabRivalTakesText5::
-	text "OAK: But, I... Oh,"
-	line "all right then."
-	cont "That #MON is"
-	cont "yours."
+	text "オーキド『しかし⋯　ううむ"
+	line "しかたない。"
+	cont "その　ポケモンは"
+	cont "おまえに　やろう。"
 
-	para "I was going to"
-	line "give you one"
-	cont "anyway..."
+	para "どのみち　やる"
+	line "つもり　だったしのう⋯"
 
-	para "<PLAYER>, come over"
-	line "here."
+	para "<PLAYER>　こっちへ"
+	line "きなさい』"
 	done
 
 _OaksLabOakGivesText::
-	text "OAK: <PLAYER>, this"
-	line "is the #MON I"
-	cont "caught earlier."
+	text "オーキド『<PLAYER>"
+	line "これは　わしが　さっき"
+	cont "つかまえた　ポケモンじゃ。"
 
-	para "You can have it."
-	line "I caught it in"
-	cont "the wild and it's"
-	cont "not tame yet."
+	para "きみに　やろう。"
+	line "やせいで　つかまえた"
+	cont "ばかりで　まだ"
+	cont "なれては　おらんがな』"
 	prompt
 
 _OaksLabReceivedText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER>は　オーキドから"
+	line "@"
 	text_ram wcd6d
-	text "!@"
+	text "を　もらった！@"
 	text_end
 
 _OaksLabOakDontGoAwayYetText::
-	text "OAK: Hey! Don't go"
-	line "away yet!"
+	text "オーキド『これ！"
+	line "まだ　いくでない！』"
 	done
 
 _OaksLabRivalIllTakeYouOnText::
-	text "<RIVAL>: Wait"
-	line "<PLAYER>!"
-	cont "Let's check out"
-	cont "our #MON!"
+	text "<RIVAL>『まてよ"
+	line "<PLAYER>！"
+	cont "せっかく　じいさんに"
+	cont "ポケモン　もらったんだ！"
 
-	para "Come on, I'll take"
-	line "you on!"
+	para "ちょっと"
+	line "しょうぶ　しようぜ！』"
 	done
 
 _OaksLabRivalIPickedTheWrongPokemonText::
-	text "WHAT?"
-	line "Unbelievable!"
-	cont "I picked the"
-	cont "wrong #MON!"
+	text "なにー！"
+	line "しんじられねえ！"
+	cont "ポケモンの　えらびかたを"
+	cont "まちがえたぜ！"
 	prompt
 
 _OaksLabRivalAmIGreatOrWhatText::
-	text "<RIVAL>: Yeah! Am"
-	line "I great or what?"
+	text "<RIVAL>『やったぜ！"
+	line "おれって　すごくない？』"
 	prompt
 
 _OaksLabRivalSmellYouLaterText::
-	text "<RIVAL>: Okay!"
-	line "I'll make my"
-	cont "#MON fight to"
-	cont "toughen it up!"
+	text "<RIVAL>『よーし！"
+	line "おれの　ポケモンを"
+	cont "たたかわせて"
+	cont "きたえてくるぜ！"
 
-	para "<PLAYER>! Gramps!"
-	line "Smell you later!"
+	para "<PLAYER>！　じいさん！"
+	line "あばよ！』"
 	done
 
 _OaksLabPikachuDislikesPokeballsText1::
-	text "OAK: What?"
+	text "オーキド『なんと？』"
 	done
 
 _OaksLabPikachuDislikesPokeballsText2::
-	text "OAK: Would you"
-	line "look at that!"
+	text "オーキド『これは"
+	line "おどろいた！"
 
-	para "It's odd, but it"
-	line "appears that your"
-	cont "PIKACHU dislikes"
-	cont "# BALLs."
+	para "めずらしい　ことじゃが"
+	line "きみの　ピカチュウは"
+	cont "モンスターボールが"
+	cont "きらいな　ようじゃ。"
 
-	para "You should just"
-	line "keep it with you."
+	para "ボールには　いれずに"
+	line "つれて　あるいて"
+	cont "やりなさい。"
 
-	para "That should make"
-	line "it happy!"
+	para "そのほうが"
+	line "よろこぶじゃろう！"
 
-	para "You can talk to it"
-	line "and see how it"
-	cont "feels about you."
+	para "はなしかけて"
+	line "どう　おもわれて　いるか"
+	cont "たしかめて　ごらん』"
 	done
 
 _OaksLabRivalGrampsText::
-	text "<RIVAL>: Gramps!"
+	text "<RIVAL>『じいさん！』"
 	done
 
 _OaksLabRivalMyPokemonHasGrownStrongerText::
-	text "<RIVAL>: Gramps,"
-	line "my #MON has"
-	cont "grown stronger!"
-	cont "Check it out!"
+	text "<RIVAL>『じいさん"
+	line "おれの　ポケモン"
+	cont "つよく　なったんだぜ！"
+	cont "みてくれよ！』"
 	done
 
 _OaksLabOakIHaveARequestText::
-	text "OAK: Ah, <RIVAL>,"
-	line "good timing!"
+	text "オーキド『おお　<RIVAL>"
+	line "ちょうど　よい！"
 
-	para "I needed to ask"
-	line "both of you to do"
-	cont "something for me."
+	para "ふたりに　たのみたい"
+	line "ことが　あるんじゃ』"
 	done
 
 _OaksLabOakMyInventionPokedexText::
-	text "On the desk there"
-	line "is my invention,"
-	cont "#DEX!"
+	text "つくえの　うえに　あるのが"
+	line "わしの　はつめいした"
+	cont "ポケモンずかんじゃ！"
 
-	para "It automatically"
-	line "records data on"
-	cont "#MON you've"
-	cont "seen or caught!"
+	para "みかけたり　つかまえたり"
+	line "した　ポケモンの"
+	cont "データを　じどうで"
+	cont "きろく　していく！"
 
-	para "It's a hi-tech"
-	line "encyclopedia!"
+	para "ハイテクな"
+	line "ひゃっかじてんじゃ！"
 	done
 
 _OaksLabOakGotPokedexText::
-	text "OAK: <PLAYER> and"
-	line "<RIVAL>! Take"
-	cont "these with you!"
+	text "オーキド『<PLAYER>　<RIVAL>！"
+	line "これを　もって　いけ！』"
 
-	para "<PLAYER> got"
-	line "#DEX from OAK!@"
+	para "<PLAYER>は　オーキドから"
+	line "ポケモンずかんを"
+	cont "もらった！@"
 	text_end
 
 _OaksLabOakThatWasMyDreamText::
-	text "To make a complete"
-	line "guide on all the"
-	cont "#MON in the"
-	cont "world..."
+	text "せかいじゅうの"
+	line "ポケモンを　のせた"
+	cont "かんぺきな　ずかんを"
+	cont "つくる⋯"
 
-	para "That was my dream!"
+	para "それが　わしの　ゆめじゃった！"
 
-	para "But, I'm too old!"
-	line "I can't do it!"
+	para "じゃが　わしも　もう　とし！"
+	line "そこまでは　できん！"
 
-	para "So, I want you two"
-	line "to fulfill my"
-	cont "dream for me!"
+	para "そこで　きみたちに"
+	line "わしの　ゆめを"
+	cont "かなえて　ほしいのじゃ！"
 
-	para "Get moving, you"
-	line "two!"
+	para "さあ　ふたりとも"
+	line "でかけるのじゃ！"
 
-	para "This is a great"
-	line "undertaking in"
-	cont "#MON history!"
+	para "これは　ポケモンの"
+	line "れきしに　のこる"
+	cont "いだいな　しごとじゃ！"
 	done
 
 _OaksLabRivalLeaveItAllToMeText::
-	text "<RIVAL>: Alright"
-	line "Gramps! Leave it"
-	cont "all to me!"
+	text "<RIVAL>『わかったよ"
+	line "じいさん！　おれに"
+	cont "まかせとけって！"
 
-	para "<PLAYER>, I hate to"
-	line "say it, but I"
-	cont "don't need you!"
+	para "<PLAYER>　わるいけど"
+	line "おまえの　でばんは"
+	cont "ないぜ！"
 
-	para "I know! I'll"
-	line "borrow a TOWN MAP"
-	cont "from my sis!"
+	para "そうだ！　ねえちゃんに"
+	line "タウンマップを"
+	cont "かりていこう！"
 
-	para "I'll tell her not"
-	line "to lend you one,"
-	cont "<PLAYER>! Hahaha!"
+	para "<PLAYER>には　かすなって"
+	line "いっとくからな！"
+	cont "ハハハ！』"
 	done
 
 _CompletedDexText::
-	text "Incredible,"
-	line "<PLAYER>!"
+	text "すばらしい"
+	line "<PLAYER>！"
 
-	para "You've completed"
-	line "the #DEX!"
+	para "ポケモンずかんを"
+	line "かんせい　させたな！"
 
-	para "Yet, the world"
-	line "of #MON holds"
-	cont "many mysteries."
+	para "じゃが　ポケモンの"
+	line "せかいには　まだまだ"
+	cont "なぞが　おおい。"
 
-	para "This achievement"
-	line "spurs me on to"
-	cont "uncover what"
-	cont "remains hidden."
+	para "きみの　この　しごとに"
+	line "はげまされて　わしも"
+	cont "かくされた　なぞを"
+	cont "ときあかしたく　なった。"
 
-	para "There's always"
-	line "more to uncover."
+	para "しらべる　ことは"
+	line "いくらでも　ある。"
 
-	para "Research calls!"
+	para "けんきゅうが"
+	line "わしを　よんでおる！"
 	done
 
 _OaksLabScientistText::
-	text "I study #MON as"
-	line "PROF.OAK's AIDE."
+	text "ぼくは　オーキドはかせの"
+	line "じょしゅを　している。"
 
-	para "We recently"
-	line "finished a"
-	cont "paper proving"
-	cont "a rumor false."
+	para "このまえ　ある"
+	line "うわさが　まちがいだと"
+	cont "しょうめいする"
+	cont "ろんぶんを　かいたんだ。"
 
-	para "As thought,"
-	line "the rare ghost-"
-	cont "type is super"
-	cont "effective to"
-	cont "psychic-types."
+	para "やっぱり"
+	line "めずらしい　ゴーストタイプは"
+	cont "エスパータイプに"
+	cont "こうかばつぐん　だったよ。"
 	done

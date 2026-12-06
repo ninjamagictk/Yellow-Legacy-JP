@@ -1,42 +1,42 @@
 _BluesHouseDaisyRivalAtLabText::
-	text "Hi <PLAYER>!"
-	line "<RIVAL> is out at"
-	cont "Grandpa's lab."
+	text "あら　<PLAYER>！"
+	line "<RIVAL>なら　おじいちゃんの"
+	cont "けんきゅうじょよ。"
 	done
 
 _BluesHouseDaisyOfferMapText::
-	text "Grandpa asked you"
-	line "to run an errand?"
-	cont "Here, this will"
-	cont "help you!"
+	text "おじいちゃんに"
+	line "おつかいを　たのまれたの？"
+	cont "じゃあ　これを　どうぞ！"
+	cont "きっと　やくに　たつわ！"
 	prompt
 
 _GotMapText::
-	text "<PLAYER> got a"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を　もらった！@"
 	text_end
 
 _BluesHouseDaisyBagFullText::
-	text "You have too much"
-	line "stuff with you."
+	text "にもつが"
+	line "いっぱい　みたいね。"
 	done
 
 _BluesHouseDaisyUseMapText::
-	text "Use the TOWN MAP"
-	line "to find out where"
-	cont "you are."
+	text "タウンマップを　つかえば"
+	line "いま　どこに　いるか"
+	cont "わかるわよ。"
 	done
 
 _BluesHouseDaisyWalkingText::
-	text "Spending time"
-	line "with your #MON"
-	cont "makes them more"
-	cont "friendly to you."
+	text "ポケモンと　いっしょに"
+	line "すごしていると"
+	cont "どんどん　なついて"
+	cont "くれるのよ。"
 	done
 
 _BluesHouseTownMapText::
-	text "It's a big map!"
-	line "This is useful!"
+	text "おおきな　ちずだ！"
+	line "これは　べんりだ！"
 	done

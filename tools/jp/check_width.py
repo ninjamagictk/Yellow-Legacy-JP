@@ -1,4 +1,5 @@
-"""会話の窓からはみ出しそうな行をさがす（1行18文字まで）。
+"""会話の窓からはみ出しそうな行と、日本語の行にまじった英字・半角記号をさがす。
+（1行18文字まで）
 
 使い方: python tools/jp/check_width.py data/text/text_2.asm ...
 名前などの長さは日本語版の最大に合わせて見積もる（ポケモン・人の名前5文字、道具名8文字など）。
@@ -39,6 +40,8 @@ def check(path):
             continue
         if cur > LIMIT and re.search(r'[ぁ-んァ-ヶ]', l):
             print(f'{path}:{no}: {cur}文字 {label} {l.strip()}')
+        if m and re.search(r'[ぁ-んァ-ヶ]', m.group(2)) and re.search(r'[A-Za-z:;()\[\]]', re.sub(r'<[^>]+>', '', m.group(2))):
+            print(f'{path}:{no}: 英字・半角記号（日本語フォントでは化ける） {label} {l.strip()}')
 
 for p in sys.argv[1:]:
     check(p)

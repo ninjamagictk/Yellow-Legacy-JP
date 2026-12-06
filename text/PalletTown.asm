@@ -1,83 +1,83 @@
 _PalletTownOakHeyWaitDontGoOutText::
-	text "OAK: Hey! Wait!"
-	line "Don't go out!@"
+	text "オーキド『おーい！　まてー！"
+	line "まつんじゃー！@"
 	text_end
 
 _PalletTownOakThatWasCloseText::
-	text "OAK: That was"
-	line "close!"
+	text "オーキド『ふう⋯"
+	line "あぶない　ところだった！"
 
-	para "Wild #MON live"
-	line "in tall grass!"
+	para "くさむらでは"
+	line "やせいの　ポケモンが"
+	cont "とびだしてくる！』"
 	done
 
 _PalletTownOakWhewText::
-	text "OAK: Whew..."
+	text "オーキド『ふう⋯』"
 	done
 
 _PalletTownOakComeWithMe::
-	text "OAK: A #MON can"
-	line "appear anytime in"
-	cont "tall grass."
+	text "オーキド『くさむらでは"
+	line "いつ　ポケモンが"
+	cont "でてくるか　わからん。"
 
-	para "You need your own"
-	line "#MON for your"
-	cont "protection."
-	cont "I know!"
+	para "みを　まもるためにも"
+	line "じぶんの　ポケモンが"
+	cont "ひつようじゃ。"
+	cont "そうじゃ！"
 
-	para "Here, come with"
-	line "me!"
+	para "わしに"
+	line "ついてきなさい！』"
 	done
 
 _PalletTownGirlText::
-	text "I'm raising"
-	line "#MON too!"
+	text "わたしも"
+	line "ポケモン　そだててるの！"
 
-	para "Like my new"
-	line "RUNNING SHOES?"
+	para "あたらしい"
+	line "ランニングシューズ　どう？"
 
-	para "I can get to"
-	line "VIRIDIAN MART"
-	cont "in record time!"
+	para "トキワの　フレンドリィ"
+	line "ショップまで"
+	cont "あっというまよ！"
 
-	para "I can't run to"
-	line "CINNABAR ISLAND," 
-	cont "but I can see"
-	cont "it from here!"
+	para "グレンじままでは"
+	line "はしって　いけないけど"
+	cont "ここから　みえるの！"
 
-	para "Is someone"
-	line "surfing on a"
-	cont "RHYDON?"
+	para "あれ？　サイドンに"
+	line "のって　なみのり"
+	cont "してる　ひとが　いる？"
 	done
 
 _PalletTownFisherText::
-	text "Technology is"
-	line "incredible!"
+	text "かがくの　ちからって"
+	line "すげー！"
 
-	para "My new backpack"
-	line "can store triple"
-	cont "the items!"
+	para "あたらしい　リュックは"
+	line "どうぐが　3ばいも"
+	cont "はいるんだ！"
 
-	para "It even sorts"
-	line "itself by"
-	cont "pressing START!"
+	para "スタートボタンを　おせば"
+	line "かってに　せいとん"
+	cont "してくれるんだぜ！"
 	done
 
 _PalletTownOaksLabSignText::
-	text "OAK #MON"
-	line "RESEARCH LAB"
+	text "オーキド　ポケモン"
+	line "けんきゅうじょ"
 	done
 
 _PalletTownSignText::
-	text "PALLET TOWN"
-	line "Shades of your"
-	cont "journey await!"
+	text "ここは　マサラタウン"
+	line "まっさらな　たびだちの"
+	cont "まち"
 	done
 
 _PalletTownPlayersHouseSignText::
-	text "<PLAYER>'s house "
+	text "ここは　<PLAYER>の　いえ"
 	done
 
 _PalletTownRivalsHouseSignText::
-	text "<RIVAL>'s house "
+	text "ここは　<RIVAL>の　いえ"
 	done

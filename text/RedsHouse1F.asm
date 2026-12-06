@@ -1,79 +1,76 @@
 _RedsHouse1FMomWakeUpText::
-	text "MOM: Right."
-	line "All kids leave"
-	cont "home someday."
-	cont "It said so on TV."
+	text "ママ『そうよね⋯"
+	line "おとこのこは　いつか"
+	cont "たびに　でるものよね。"
+	cont "テレビで　いってたわ。"
 
-	para "PROF.OAK, next"
-	line "door, is looking"
-	cont "for you."
+	para "となりの　オーキドはかせが"
+	line "あなたを　さがしてたわよ。』"
 	done
 
 _RedsHouse1FMomYouShouldRestText::
-	text "MOM: <PLAYER>, if"
-	line "you drive your"
-	cont "#MON too hard,"
-	cont "they'll dislike"
-	cont "you."
+	text "ママ『<PLAYER>！"
+	line "ポケモンに　むりを"
+	cont "させすぎると"
+	cont "きらわれちゃうわよ。"
 
-	para "You should take a"
-	line "rest."
+	para "すこし　やすんで"
+	line "いきなさい。』"
 	prompt
 
 _RedsHouse1FMomLookingGreatText::
-	text "MOM: Oh good!"
-	line "You and your"
-	cont "#MON are"
-	cont "looking great!"
-	cont "Take care now!"
+	text "ママ『あら　よかった！"
+	line "あなたも　ポケモンも"
+	cont "げんき　いっぱいね！"
+	cont "きをつけて　いってらっしゃい！』"
 	done
 
 _RedsHouse1FMomChampionText::
-	text "MOM: <PLAYER>!"
+	text "ママ『<PLAYER>！"
 
-	para "I'm so proud of"
-	line "you for becoming"
-	cont "the #MON"
-	cont "LEAGUE CHAMPION!"
+	para "ポケモンリーグの"
+	line "チャンピオンに　なるなんて"
+	cont "ママ　ほこらしいわ！"
 
-	para "You and your"
-	line "#MON have"
-	cont "worked so hard"
-	cont "for this."
+	para "あなたも　ポケモンも"
+	line "ほんとうに"
+	cont "がんばったわね。"
 
-	para "Congratulations!"
+	para "おめでとう！"
 
-	para "Take some time to"
-	line "celebrate with"
-	cont "your #MON and"
-	cont "friends."
-	
-	para "You've earned it!"
+	para "しばらくは　ポケモンや"
+	line "おともだちと"
+	cont "おいわい　しなさいな。"
 
-	para "I know you'll"
-	line "continue to be a"
-	cont "great trainer"
-	cont "and CHAMPION."
+	para "それだけの　ことを"
+	line "したんだから！"
 
-	para "I'll always be"
-	line "here to support"
-	cont "you, <PLAYER>."
+	para "これからも　すてきな"
+	line "トレーナーで　チャンピオンで"
+	cont "いてくれるって"
+	cont "ママ　しんじてるわ。"
+
+	para "ママは　いつでも　ここで"
+	line "おうえんしてるからね"
+	cont "<PLAYER>。』"
 	done
 
 _RedsHouse1FMrMimeText::
-	text "MR MIME: MIME,"
-	line "MIME, MR MIME."
+	text "バリヤード『バリ"
+	line "バリ　バリヤード』"
 	done
 
 _RedsHouse1FTVStandByMeMovieText::
-	text "There's a movie"
-	line "on TV. Four boys"
-	cont "are walking on"
-	cont "railroad tracks."
+	text "テレビで　えいがを"
+	line "やっている。"
+	cont "おとこのこが　4にん"
+	cont "せんろの　うえを"
+	cont "あるいている⋯"
 
-	para "I better go too."
+	para "⋯ぼくも　もう"
+	line "いかなくちゃ！"
 	done
 
 _RedsHouse1FTVWrongSideText::
-	text "Oops, wrong side."
+	text "おっと　うらがわだった。"
 	done
