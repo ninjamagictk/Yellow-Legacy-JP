@@ -1,118 +1,122 @@
 _DexCompletionText::
-	text "#DEX comp-"
-	line "letion is:"
+	text "ポケモンずかんの"
+	line "しんちょくは⋯"
 
-	para "@"
+	para "みつけた　かず　@"
 	text_decimal hDexRatingNumMonsSeen, 1, 3
-	text " #MON seen"
-	line "@"
+	text_start
+	line "つかまえた　かず　@"
 	text_decimal hDexRatingNumMonsOwned, 1, 3
-	text " #MON owned"
+	text_start
 
-	para "PROF.OAK's"
-	line "Rating:"
+	para "オーキドはかせの"
+	line "ひょうかは⋯"
 	prompt
 
 _DexRatingText_Own0To9::
-	text "You still have"
-	line "lots to do."
-	cont "Look for #MON"
-	cont "in grassy areas!"
+	text "まだまだ　これからじゃ。"
+	line "くさむらで"
+	cont "ポケモンを"
+	cont "さがして　みなさい！"
 	done
 
 _DexRatingText_Own10To19::
-	text "You're on the"
-	line "right track! "
-	cont "Get a FLASH HM"
-	cont "from my AIDE!"
+	text "その　ちょうしじゃ！"
+	line "わしの　じょしゅから"
+	cont "フラッシュの"
+	cont "ひでんマシンを"
+	cont "もらいなさい！"
 	done
 
 _DexRatingText_Own20To29::
-	text "You still need"
-	line "more #MON!"
-	cont "Try to catch"
-	cont "other species!"
+	text "まだ　ポケモンが"
+	line "たりんのう！"
+	cont "ちがう　しゅるいも"
+	cont "つかまえて　みなさい！"
 	done
 
 _DexRatingText_Own30To39::
-	text "Good, you're"
-	line "trying hard!"
-	cont "Get an ITEMFINDER"
-	cont "from my AIDE!"
+	text "うむ　がんばっとるな！"
+	line "わしの　じょしゅから"
+	cont "ダウジングマシンを"
+	cont "もらいなさい！"
 	done
 
 _DexRatingText_Own40To49::
-	text "Looking good!"
-	line "Go find my AIDE"
-	cont "when you get 50!"
+	text "いい　ちょうしじゃ！"
+	line "50しゅるい　あつめたら"
+	cont "じょしゅに　あいなさい！"
 	done
 
 _DexRatingText_Own50To59::
-	text "You finally got at"
-	line "least 50 species!"
-	cont "Be sure to get"
-	cont "EXP.ALL from my"
-	cont "AIDE!"
+	text "ついに　50しゅるいを"
+	line "こえたな！"
+	cont "じょしゅから"
+	cont "がくしゅうそうちを"
+	cont "わすれずに　もらうんじゃ！"
 	done
 
 _DexRatingText_Own60To69::
-	text "Oh! This is get-"
-	line "ting even better!"
+	text "おお！　ますます"
+	line "よく　なってきたぞ！"
 	done
 
 _DexRatingText_Own70To79::
-	text "Very good!"
-	line "Go fish for some"
-	cont "marine #MON!"
+	text "たいへん　よろしい！"
+	line "つりを　して"
+	cont "うみの　ポケモンも"
+	cont "あつめなさい！"
 	done
 
 _DexRatingText_Own80To89::
-	text "Wonderful!"
-	line "Do you like to"
-	cont "collect things?"
+	text "すばらしい！"
+	line "きみは　あつめるのが"
+	cont "すきなんじゃな？"
 	done
 
 _DexRatingText_Own90To99::
-	text "I'm impressed!"
-	line "It must have been"
-	cont "difficult to do!"
+	text "かんしん　かんしん！"
+	line "さぞ　たいへん"
+	cont "だったろう！"
 	done
 
 _DexRatingText_Own100To109::
-	text "You finally got at"
-	line "least 100 species!"
+	text "ついに　100しゅるいを"
+	line "こえたな！"
 
-	para "I can't believe"
-	line "how good you are!"
+	para "こんなに　すごいとは"
+	line "おどろいたわい！"
 	done
 
 _DexRatingText_Own110To119::
-	text "You even have the"
-	line "evolved forms of"
-	cont "#MON! Super!"
+	text "しんかした　すがたの"
+	line "ポケモンまで"
+	cont "そろっとる！"
+	cont "すばらしい！"
 	done
 
 _DexRatingText_Own120To129::
-	text "Excellent! Trade"
-	line "with friends to"
-	cont "get some more!"
+	text "みごとじゃ！"
+	line "ともだちと　こうかん"
+	cont "して　もっと"
+	cont "あつめなさい！"
 	done
 
 _DexRatingText_Own130To139::
-	text "Outstanding!"
-	line "You've become a"
-	cont "real pro at this!"
+	text "ずばぬけとる！"
+	line "きみは　もう"
+	cont "りっぱな　プロじゃ！"
 	done
 
 _DexRatingText_Own140To149::
-	text "I have nothing"
-	line "left to say!"
-	cont "You're the"
-	cont "authority now!"
+	text "もう　なにも"
+	line "いうことは　ない！"
+	cont "きみこそ"
+	cont "ポケモンの　けんいじゃ！"
 	done
 
 _DexRatingText_Own150To151::
-	text "Your #DEX is"
-	line "fully complete!"
-	cont "Congratulations!"
+	text "ポケモンずかんが"
+	line "ついに　かんせいじゃ！"
+	cont "おめでとう！"
 	done
