@@ -1,18 +1,18 @@
 _SafariZoneEastRestHouseScientistText::
-	text "How many did you"
-	line "catch? I'm bushed"
-	cont "from the work!"
+	text "なんびき"
+	line "つかまえた？"
+	cont "わたしは　くたくただよ！"
 	done
 
 _SafariZoneEastRestHouseRockerText::
-	text "I caught a"
-	line "CHANSEY!"
+	text "ラッキーを"
+	line "つかまえたぜ！"
 
-	para "That makes this"
-	line "all worthwhile!"
+	para "これで　きた"
+	line "かいが　あった！"
 	done
 
 _SafariZoneEastRestHouseSilphWorkerMText::
-	text "Whew! I'm tired"
-	line "from all the fun!"
+	text "ふう！"
+	line "あそびつかれたよ！"
 	done

@@ -1,31 +1,32 @@
 _SafariZoneWestRestHouseSignText::
-	text "REST HOUSE"
+	text "きゅうけいじょ"
 	done
 
 _SafariZoneWestFindWardensTeethSignText::
-	text "REQUEST NOTICE"
+	text "おねがい"
 
-	para "Please find the"
-	line "SAFARI WARDEN's"
-	cont "lost GOLD TEETH."
-	cont "They're around"
-	cont "here somewhere."
+	para "えんちょうが"
+	line "おとした"
+	cont "きんのいればを"
+	cont "さがして　ください。"
+	cont "この　あたりに"
+	cont "あるはずです。"
 
-	para "Reward offered!"
-	line "Contact: WARDEN"
+	para "おれい　あり！"
+	line "れんらくさき　えんちょう"
 	done
 
 _SafariZoneWestTrainerTipsText::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Zone Exploration"
-	line "Campaign!"
+	para "エリア　たんけん"
+	line "キャンペーン！"
 
-	para "The Search for"
-	line "the SECRET HOUSE!"
+	para "ひみつの　いえを"
+	line "さがせ！"
 	done
 
 _SafariZoneWestSignText::
-	text "AREA 3"
-	line "EAST: CENTER AREA"
+	text "エリア3"
+	line "ひがし　センター"
 	done

@@ -1,11 +1,11 @@
 _SafariZoneCenterRestHouseSignText::
-	text "REST HOUSE"
+	text "きゅうけいじょ"
 	done
 
 _SafariZoneCenterTrainerTipsSignText::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Press the START"
-	line "Button to check"
-	cont "remaining time!"
+	para "スタートボタンで"
+	line "のこりじかんが"
+	cont "わかる！"
 	done

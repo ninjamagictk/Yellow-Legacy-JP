@@ -1,33 +1,35 @@
 _SafariZoneNorthRestHouseSignText::
-	text "REST HOUSE"
+	text "きゅうけいじょ"
 	done
 
 _SafariZoneNorthTrainerTips1Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "The SECRET HOUSE"
-	line "is still ahead!"
+	para "ひみつの　いえは"
+	line "まだ　さきだ！"
 	done
 
 _SafariZoneNorthSignText::
-	text "AREA 2"
+	text "エリア2"
 	done
 
 _SafariZoneNorthTrainerTips2Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "#MON hide in"
-	line "tall grass!"
+	para "ポケモンは"
+	line "くさむらに"
+	cont "かくれている！"
 
-	para "Zigzag through"
-	line "grassy areas to"
-	cont "flush them out."
+	para "くさむらを"
+	line "ジグザグに　あるいて"
+	cont "さがしだそう。"
 	done
 
 _SafariZoneNorthTrainerTips3Text::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Win a free HM for"
-	line "finding the"
-	cont "SECRET HOUSE!"
+	para "ひみつの　いえを"
+	line "みつけると"
+	cont "ひでんマシンが"
+	cont "もらえる！"
 	done

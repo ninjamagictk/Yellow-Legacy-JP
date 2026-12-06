@@ -1,0 +1,387 @@
+# サファリゾーン
+@@ text/SafariZoneGate.asm
+_SafariZoneGateSafariZoneWorker1Text::
+	text "サファリゾーンへ"
+	line "ようこそ！"
+	done
+
+_SafariZoneGateSafariZoneWorker1LeavingEarlyText::
+	text "もう　おかえりですか？@"
+	text_end
+
+_SafariZoneGateSafariZoneWorker1ReturnSafariBallsText::
+	text "のこった"
+	line "サファリボールを"
+	cont "おかえし　ください。"
+	done
+
+_SafariZoneGateSafariZoneWorker1GoodLuckText::
+	text "がんばって！"
+	done
+
+_SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText::
+	text "たくさん"
+	line "つかまえられましたか？"
+	cont "また　どうぞ！"
+	done
+
+_SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText::
+	text "たった　500円で"
+	line "こうえんの　ポケモンを"
+	cont "すきなだけ"
+	cont "つかまえられます！"
+
+	para "サファリゲームに"
+	line "さんか　しますか？@"
+	text_end
+
+_SafariZoneGateSafariZoneWorker1ThatllBe500PleaseText::
+	text "では　@"
+	text_bcd wPriceTemp, $c3
+	text "円"
+	line "いただきます！"
+
+	para "ここでは　とくべつな"
+	line "ボールを　つかいます。"
+
+	para "<PLAYER>は"
+	line "サファリボールを"
+	cont "30こ　うけとった！@"
+	text_end
+
+_SafariZoneGateSafariZoneWorker1CallYouOnThePAText::
+	text_start
+
+	para "じかんか"
+	line "サファリボールが"
+	cont "なくなったら"
+	cont "ほうそうで"
+	cont "おしらせ　します！"
+	done
+
+_SafariZoneGateSafariZoneWorker1PleaseComeAgainText::
+	text "わかりました！"
+	line "また　どうぞ！"
+	done
+
+_SafariZoneGateSafariZoneWorker1NotEnoughMoneyText::
+	text "おっと！"
+	line "おかねが　たりません！"
+	done
+
+_SafariZoneGateSafariZoneWorker2FirstTimeHereText::
+	text "こんにちは！"
+	line "ここは　はじめて？"
+	done
+
+_SafariZoneGateSafariZoneWorker2SafariZoneExplanationText::
+	text "サファリゾーンには"
+	line "4つの　エリアが"
+	cont "あります。"
+
+	para "エリアごとに"
+	line "いる　ポケモンが"
+	cont "ちがいます。"
+	cont "サファリボールで"
+	cont "つかまえてね！"
+
+	para "じかんか"
+	line "サファリボールが"
+	cont "なくなったら"
+	cont "ゲーム　オーバーです！"
+
+	para "いくまえに"
+	line "あいている　ボックスに"
+	cont "きりかえて"
+	cont "おきましょう！"
+	done
+
+_SafariZoneGateSafariZoneWorker2YoureARegularHereText::
+	text "あら　あなたは"
+	line "じょうれんさんね！"
+	done
+
+_SafariZoneLowCostText1::
+	text_start
+
+	para "しかたない"
+	line "あるだけで　いいよ。"
+	prompt
+
+_SafariZoneLowCostText2::
+	text "でも　ボールは"
+	line "30こ　ぜんぶは"
+	cont "あげられないよ。"
+	done
+
+_SafariZoneLowCostText3::
+	text_start
+
+	para "しつこいね"
+	line "きみ。"
+
+	para "いいよ　ただで"
+	line "いれて　あげる。"
+	cont "こんかい　だけだよ！@"
+	text_end
+
+_SafariZoneLowCostText4::
+	text_start
+	done
+
+_SafariZoneLowCostText5::
+	text "もうしわけないけど"
+	line "はいるには"
+	cont "りょうきんが　いります。"
+	done
+
+_SafariZoneLowCostText6::
+	text "おかねを　はらわないと"
+	line "はいれません！"
+	done
+
+_SafariZoneLowCostText7::
+	text "おかねが　ないなら"
+	line "はいれないって！"
+	done
+
+_SafariZoneLowCostText8::
+	text "だめと　いったら"
+	line "だめ！　わかった？"
+	done
+
+@@ text/SafariZoneCenter.asm
+_SafariZoneCenterRestHouseSignText::
+	text "きゅうけいじょ"
+	done
+
+_SafariZoneCenterTrainerTipsSignText::
+	text "トレーナー　こころえ"
+
+	para "スタートボタンで"
+	line "のこりじかんが"
+	cont "わかる！"
+	done
+
+@@ text/SafariZoneCenterRestHouse.asm
+_SafariZoneCenterRestHouseGirlText::
+	text "サラ『かれしの"
+	line "エリックは"
+	cont "どこに　いったの？』"
+	done
+
+_SafariZoneCenterRestHouseScientistText::
+	text "おみやげに"
+	line "ポケモンを"
+	cont "つかまえてるんだ！"
+	done
+
+@@ text/SafariZoneEast.asm
+_SafariZoneEastRestHouseSignText::
+	text "きゅうけいじょ"
+	done
+
+_SafariZoneEastTrainerTipsText::
+	text "トレーナー　こころえ"
+
+	para "のこりじかんは"
+	line "あるいている"
+	cont "あいだだけ　へる！"
+	done
+
+_SafariZoneEastSignText::
+	text "エリア1"
+	line "きた　エリア2"
+	done
+
+@@ text/SafariZoneEastRestHouse.asm
+_SafariZoneEastRestHouseScientistText::
+	text "なんびき"
+	line "つかまえた？"
+	cont "わたしは　くたくただよ！"
+	done
+
+_SafariZoneEastRestHouseRockerText::
+	text "ラッキーを"
+	line "つかまえたぜ！"
+
+	para "これで　きた"
+	line "かいが　あった！"
+	done
+
+_SafariZoneEastRestHouseSilphWorkerMText::
+	text "ふう！"
+	line "あそびつかれたよ！"
+	done
+
+@@ text/SafariZoneNorth.asm
+_SafariZoneNorthRestHouseSignText::
+	text "きゅうけいじょ"
+	done
+
+_SafariZoneNorthTrainerTips1Text::
+	text "トレーナー　こころえ"
+
+	para "ひみつの　いえは"
+	line "まだ　さきだ！"
+	done
+
+_SafariZoneNorthSignText::
+	text "エリア2"
+	done
+
+_SafariZoneNorthTrainerTips2Text::
+	text "トレーナー　こころえ"
+
+	para "ポケモンは"
+	line "くさむらに"
+	cont "かくれている！"
+
+	para "くさむらを"
+	line "ジグザグに　あるいて"
+	cont "さがしだそう。"
+	done
+
+_SafariZoneNorthTrainerTips3Text::
+	text "トレーナー　こころえ"
+
+	para "ひみつの　いえを"
+	line "みつけると"
+	cont "ひでんマシンが"
+	cont "もらえる！"
+	done
+
+@@ text/SafariZoneNorthRestHouse.asm
+_SafariZoneNorthRestHouseScientistText::
+	text "ここで　ひろった"
+	line "どうぐは"
+	cont "もちかえって　いいんだ。"
+
+	para "でも　ぜんぶ"
+	line "ひろおうと　すると"
+	cont "じかんが"
+	cont "たりなくなるよ！"
+	done
+
+_SafariZoneNorthRestHouseSafariZoneWorkerText::
+	text "サファリゾーンの"
+	line "いちばん　おくへ"
+	cont "いって　ごらん。"
+	cont "しょうひんが"
+	cont "もらえるよ！"
+	done
+
+_SafariZoneNorthRestHouseGentlemanText::
+	text "わたしの　イーブイは"
+	line "ブースターに"
+	cont "しんか　した！"
+
+	para "でも　ともだちの"
+	line "イーブイは"
+	cont "シャワーズに　なった！"
+	cont "なぜだろう？"
+	done
+
+@@ text/SafariZoneSecretHouse.asm
+_SafariZoneSecretHouseFishingGuruYouHaveWonText::
+	text "おお！　ついに！"
+
+	para "ひみつの　いえに"
+	line "たどりついたのは"
+	cont "きみが　はじめてだ！"
+
+	para "だれも　しょうひんを"
+	line "もらいに　こないんじゃ"
+	cont "ないかと"
+	cont "しんぱい　していたよ。"
+
+	para "おめでとう！"
+	line "きみの　かちだ！"
+	prompt
+
+_SafariZoneSecretHouseFishingGuruReceivedHM03Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_SafariZoneSecretHouseFishingGuruHM03ExplanationText::
+	text "ひでんマシン03は"
+	line "なみのり！"
+
+	para "ポケモンが　きみを"
+	line "のせて　みずの　うえを"
+	cont "わたって　くれるぞ！"
+
+	para "しかも　ひでんマシンは"
+	line "なくならない！"
+	cont "なんどでも"
+	cont "つかえるんだ！"
+
+	para "こんな　すてきな"
+	line "しょうひんを"
+	cont "もらえるとは"
+	cont "うんが　いいね！"
+	done
+
+_SafariZoneSecretHouseFishingGuruHM03NoRoomText::
+	text "すてきな　しょうひんが"
+	line "はいる　よゆうが"
+	cont "ないようだね！"
+	done
+
+@@ text/SafariZoneWest.asm
+_SafariZoneWestRestHouseSignText::
+	text "きゅうけいじょ"
+	done
+
+_SafariZoneWestFindWardensTeethSignText::
+	text "おねがい"
+
+	para "えんちょうが"
+	line "おとした"
+	cont "きんのいればを"
+	cont "さがして　ください。"
+	cont "この　あたりに"
+	cont "あるはずです。"
+
+	para "おれい　あり！"
+	line "れんらくさき　えんちょう"
+	done
+
+_SafariZoneWestTrainerTipsText::
+	text "トレーナー　こころえ"
+
+	para "エリア　たんけん"
+	line "キャンペーン！"
+
+	para "ひみつの　いえを"
+	line "さがせ！"
+	done
+
+_SafariZoneWestSignText::
+	text "エリア3"
+	line "ひがし　センター"
+	done
+
+@@ text/SafariZoneWestRestHouse.asm
+_SafariZoneWestRestHouseScientistText::
+	text "ポケモンに"
+	line "いしを　なげると"
+	cont "にげやすく　なるけど"
+	cont "つかまえやすく　なる。"
+	done
+
+_SafariZoneWestRestHouseCooltrainerMText::
+	text "エサを　なげると"
+	line "ポケモンが"
+	cont "にげにくく　なるよ。"
+	done
+
+_SafariZoneWestRestHouseSilphWorkerFText::
+	text "たくさん　あるいたけど"
+	line "ほしい　ポケモンは"
+	cont "みつからなかったわ。"
+	done

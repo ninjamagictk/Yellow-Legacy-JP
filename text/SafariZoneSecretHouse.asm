@@ -1,45 +1,48 @@
 _SafariZoneSecretHouseFishingGuruYouHaveWonText::
-	text "Ah! Finally!"
+	text "おお！　ついに！"
 
-	para "You're the first"
-	line "person to reach"
-	cont "the SECRET HOUSE!"
+	para "ひみつの　いえに"
+	line "たどりついたのは"
+	cont "きみが　はじめてだ！"
 
-	para "I was getting"
-	line "worried that no"
-	cont "one would win our"
-	cont "campaign prize."
+	para "だれも　しょうひんを"
+	line "もらいに　こないんじゃ"
+	cont "ないかと"
+	cont "しんぱい　していたよ。"
 
-	para "Congratulations!"
-	line "You have won!"
+	para "おめでとう！"
+	line "きみの　かちだ！"
 	prompt
 
 _SafariZoneSecretHouseFishingGuruReceivedHM03Text::
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _SafariZoneSecretHouseFishingGuruHM03ExplanationText::
-	text "HM03 is SURF!"
+	text "ひでんマシン03は"
+	line "なみのり！"
 
-	para "#MON will be"
-	line "able to ferry you"
-	cont "across water!"
+	para "ポケモンが　きみを"
+	line "のせて　みずの　うえを"
+	cont "わたって　くれるぞ！"
 
-	para "And, this HM isn't"
-	line "disposable! You"
-	cont "can use it over"
-	cont "and over!"
+	para "しかも　ひでんマシンは"
+	line "なくならない！"
+	cont "なんどでも"
+	cont "つかえるんだ！"
 
-	para "You're super lucky"
-	line "for winning this"
-	cont "fabulous prize!"
+	para "こんな　すてきな"
+	line "しょうひんを"
+	cont "もらえるとは"
+	cont "うんが　いいね！"
 	done
 
 _SafariZoneSecretHouseFishingGuruHM03NoRoomText::
-	text "You don't have"
-	line "room for this"
-	cont "fabulous prize!"
+	text "すてきな　しょうひんが"
+	line "はいる　よゆうが"
+	cont "ないようだね！"
 	done

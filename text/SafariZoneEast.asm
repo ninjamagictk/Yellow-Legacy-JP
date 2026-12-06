@@ -1,16 +1,16 @@
 _SafariZoneEastRestHouseSignText::
-	text "REST HOUSE"
+	text "きゅうけいじょ"
 	done
 
 _SafariZoneEastTrainerTipsText::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "The remaining time"
-	line "declines only"
-	cont "while you walk!"
+	para "のこりじかんは"
+	line "あるいている"
+	cont "あいだだけ　へる！"
 	done
 
 _SafariZoneEastSignText::
-	text "AREA 1"
-	line "NORTH: AREA 2"
+	text "エリア1"
+	line "きた　エリア2"
 	done

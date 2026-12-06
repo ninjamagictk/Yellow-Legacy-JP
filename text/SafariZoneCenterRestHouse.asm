@@ -1,11 +1,11 @@
 _SafariZoneCenterRestHouseGirlText::
-	text "SARA: Where did"
-	line "my boy friend,"
-	cont "ERIK, go?"
+	text "サラ『かれしの"
+	line "エリックは"
+	cont "どこに　いったの？』"
 	done
 
 _SafariZoneCenterRestHouseScientistText::
-	text "I'm catching"
-	line "#MON to take"
-	cont "home as gifts!"
+	text "おみやげに"
+	line "ポケモンを"
+	cont "つかまえてるんだ！"
 	done

@@ -1,19 +1,18 @@
 _SafariZoneWestRestHouseScientistText::
-	text "Tossing ROCKs at"
-	line "#MON might"
-	cont "make them run,"
-	cont "but they'll be"
-	cont "easier to catch."
+	text "ポケモンに"
+	line "いしを　なげると"
+	cont "にげやすく　なるけど"
+	cont "つかまえやすく　なる。"
 	done
 
 _SafariZoneWestRestHouseCooltrainerMText::
-	text "Using BAIT will"
-	line "stop #MON"
-	cont "from running away."
+	text "エサを　なげると"
+	line "ポケモンが"
+	cont "にげにくく　なるよ。"
 	done
 
 _SafariZoneWestRestHouseSilphWorkerFText::
-	text "I hiked a lot, but"
-	line "I didn't see any"
-	cont "#MON I wanted."
+	text "たくさん　あるいたけど"
+	line "ほしい　ポケモンは"
+	cont "みつからなかったわ。"
 	done

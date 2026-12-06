@@ -1,124 +1,126 @@
 _SafariZoneGateSafariZoneWorker1Text::
-	text "Welcome to the"
-	line "SAFARI ZONE!"
+	text "サファリゾーンへ"
+	line "ようこそ！"
 	done
 
 _SafariZoneGateSafariZoneWorker1LeavingEarlyText::
-	text "Leaving early?@"
+	text "もう　おかえりですか？@"
 	text_end
 
 _SafariZoneGateSafariZoneWorker1ReturnSafariBallsText::
-	text "Please return any"
-	line "SAFARI BALLs you"
-	cont "have left."
+	text "のこった"
+	line "サファリボールを"
+	cont "おかえし　ください。"
 	done
 
 _SafariZoneGateSafariZoneWorker1GoodLuckText::
-	text "Good Luck!"
+	text "がんばって！"
 	done
 
 _SafariZoneGateSafariZoneWorker1GoodHaulComeAgainText::
-	text "Did you get a"
-	line "good haul?"
-	cont "Come again!"
+	text "たくさん"
+	line "つかまえられましたか？"
+	cont "また　どうぞ！"
 	done
 
 _SafariZoneGateSafariZoneWorker1WouldYouLikeToJoinText::
-	text "For just ¥500,"
-	line "you can catch all"
-	cont "the #MON you"
-	cont "want in the park!"
+	text "たった　500円で"
+	line "こうえんの　ポケモンを"
+	cont "すきなだけ"
+	cont "つかまえられます！"
 
-	para "Would you like to"
-	line "join the hunt?@"
+	para "サファリゲームに"
+	line "さんか　しますか？@"
 	text_end
 
 _SafariZoneGateSafariZoneWorker1ThatllBe500PleaseText::
-	text "That'll be ¥@"
+	text "では　@"
 	text_bcd wPriceTemp, $c3
-	text ","
-	line "please!"
+	text "円"
+	line "いただきます！"
 
-	para "We only use a"
-	line "special # BALL"
-	cont "here."
+	para "ここでは　とくべつな"
+	line "ボールを　つかいます。"
 
-	para "<PLAYER> received"
-	line "30 SAFARI BALLs!@"
+	para "<PLAYER>は"
+	line "サファリボールを"
+	cont "30こ　うけとった！@"
 	text_end
 
 _SafariZoneGateSafariZoneWorker1CallYouOnThePAText::
 	text_start
 
-	para "We'll call you on"
-	line "the PA when you"
-	cont "run out of time"
-	cont "or SAFARI BALLs!"
+	para "じかんか"
+	line "サファリボールが"
+	cont "なくなったら"
+	cont "ほうそうで"
+	cont "おしらせ　します！"
 	done
 
 _SafariZoneGateSafariZoneWorker1PleaseComeAgainText::
-	text "OK! Please come"
-	line "again!"
+	text "わかりました！"
+	line "また　どうぞ！"
 	done
 
 _SafariZoneGateSafariZoneWorker1NotEnoughMoneyText::
-	text "Oops! Not enough"
-	line "money!"
+	text "おっと！"
+	line "おかねが　たりません！"
 	done
 
 _SafariZoneGateSafariZoneWorker2FirstTimeHereText::
-	text "Hi! Is it your"
-	line "first time here?"
+	text "こんにちは！"
+	line "ここは　はじめて？"
 	done
 
 _SafariZoneGateSafariZoneWorker2SafariZoneExplanationText::
-	text "SAFARI ZONE has 4"
-	line "zones in it."
+	text "サファリゾーンには"
+	line "4つの　エリアが"
+	cont "あります。"
 
-	para "Each zone has"
-	line "different kinds"
-	cont "of #MON. Use"
-	cont "SAFARI BALLs to"
-	cont "catch them!"
+	para "エリアごとに"
+	line "いる　ポケモンが"
+	cont "ちがいます。"
+	cont "サファリボールで"
+	cont "つかまえてね！"
 
-	para "When you run out"
-	line "of time or SAFARI"
-	cont "BALLs, it's game"
-	cont "over for you!"
+	para "じかんか"
+	line "サファリボールが"
+	cont "なくなったら"
+	cont "ゲーム　オーバーです！"
 
-	para "Before you go,"
-	line "open an unused"
-	cont "#MON BOX so"
-	cont "there's room for"
-	cont "new #MON!"
+	para "いくまえに"
+	line "あいている　ボックスに"
+	cont "きりかえて"
+	cont "おきましょう！"
 	done
 
 _SafariZoneGateSafariZoneWorker2YoureARegularHereText::
-	text "Sorry, you're a"
-	line "regular here!"
+	text "あら　あなたは"
+	line "じょうれんさんね！"
 	done
 
 _SafariZoneLowCostText1::
 	text_start
 
-	para "Oh, all right, pay"
-	line "me what you have."
+	para "しかたない"
+	line "あるだけで　いいよ。"
 	prompt
 
 _SafariZoneLowCostText2::
-	text "But, I can't give"
-	line "you all 30 BALLs."
+	text "でも　ボールは"
+	line "30こ　ぜんぶは"
+	cont "あげられないよ。"
 	done
 
 _SafariZoneLowCostText3::
 	text_start
 
-	para "You're persistent,"
-	line "aren't you?"
+	para "しつこいね"
+	line "きみ。"
 
-	para "OK, you can go in"
-	line "for free, but"
-	cont "just this once!@"
+	para "いいよ　ただで"
+	line "いれて　あげる。"
+	cont "こんかい　だけだよ！@"
 	text_end
 
 _SafariZoneLowCostText4::
@@ -126,22 +128,22 @@ _SafariZoneLowCostText4::
 	done
 
 _SafariZoneLowCostText5::
-	text "I'm sorry, but you"
-	line "have to pay to"
-	cont "enter."
+	text "もうしわけないけど"
+	line "はいるには"
+	cont "りょうきんが　いります。"
 	done
 
 _SafariZoneLowCostText6::
-	text "You can't enter"
-	line "without paying!"
+	text "おかねを　はらわないと"
+	line "はいれません！"
 	done
 
 _SafariZoneLowCostText7::
-	text "I said, no money,"
-	line "no entry!"
+	text "おかねが　ないなら"
+	line "はいれないって！"
 	done
 
 _SafariZoneLowCostText8::
-	text "Read my lips, NO!"
-	line "Get it?"
+	text "だめと　いったら"
+	line "だめ！　わかった？"
 	done
