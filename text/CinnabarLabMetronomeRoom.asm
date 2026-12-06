@@ -1,64 +1,70 @@
 _CinnabarLabMetronomeRoomScientist1Text::
-	text "Tch-tch-tch!"
-	line "I made a cool TM!"
+	text "チッ　チッ　チッ！"
+	line "すごい　わざマシンを"
+	cont "つくったぞ！"
 
-	para "It can cause all"
-	line "kinds of fun!"
+	para "いろんな　ことが"
+	line "おこって　おもしろいぞ！"
 	prompt
 
 _CinnabarLabMetronomeRoomScientist1ReceivedTM35Text::
-	text "<PLAYER> received "
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _CinnabarLabMetronomeRoomScientist1TM35ExplanationText::
-	text "Tch-tch-tch!"
-	line "That's the sound"
-	cont "of a METRONOME!"
+	text "チッ　チッ　チッ！"
+	line "ゆびをふるの"
+	cont "おとだよ！"
 
-	para "It tweaks your"
-	line "#MON's brain"
-	cont "into using moves"
-	cont "it doesn't know!"
+	para "ポケモンの　のうを"
+	line "しげきして"
+	cont "しらない　わざを"
+	cont "ださせるんだ！"
 	done
 
 _CinnabarLabMetronomeRoomScientist1TM35NoRoomText::
-	text "Your pack is"
-	line "crammed full!"
+	text "にもつが"
+	line "ぎゅうぎゅう　だね！"
 	done
 
 _CinnabarLabMetronomeRoomScientist2Text::
-	text "EEVEE can evolve"
-	line "into 1 of 3 kinds"
-	cont "of #MON."
+	text "イーブイは"
+	line "3しゅるいの"
+	cont "ポケモンの　どれかに"
+	cont "しんか　できる。"
 	done
 
 _CinnabarLabMetronomeRoomPCText::
-	text "There's an e-mail"
-	line "message!"
+	text "メールが"
+	line "とどいている！"
 
-	para "..."
+	para "⋯"
 
-	para "The 3 legendary"
-	line "bird #MON are"
-	cont "ARTICUNO, ZAPDOS"
-	cont "and MOLTRES."
+	para "3びきの"
+	line "でんせつの"
+	cont "とりポケモンは"
+	cont "フリーザー"
+	cont "サンダー　ファイヤー。"
 
-	para "Their whereabouts"
-	line "are unknown."
+	para "その　ゆくえは"
+	line "わかっていない。"
 
-	para "We plan to explore"
-	line "the cavern close"
-	cont "to CERULEAN."
+	para "ハナダの　ちかくの"
+	line "どうくつを"
+	cont "ちょうさする"
+	cont "よていだ。"
 
-	para "From: #MON"
-	line "RESEARCH TEAM"
+	para "ポケモン"
+	line "ちょうさたい　より"
 
-	para "..."
+	para "⋯"
 	done
 
 _CinnabarLabMetronomeRoomAmberPipeText::
-	text "An amber pipe!"
+	text "こはくいろの"
+	line "パイプだ！"
 	done

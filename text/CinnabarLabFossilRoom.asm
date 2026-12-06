@@ -1,78 +1,81 @@
 _CinnabarLabFossilRoomScientist1Text::
-	text "Hiya!"
+	text "ハロー！"
 
-	para "I am important"
-	line "doctor!"
+	para "ワタシ　えらい"
+	line "はかせ　ネ！"
 
-	para "I study here rare"
-	line "#MON fossils!"
+	para "ここで　めずらしい"
+	line "ポケモンの　カセキ"
+	cont "けんきゅう　してる！"
 
-	para "You! Have you a"
-	line "fossil for me?"
+	para "アナタ！"
+	line "カセキ　もってるカ？"
 	prompt
 
 _CinnabarLabFossilRoomScientist1NoFossilsText::
-	text "No! Is too bad!"
+	text "ない！"
+	line "ざんねん　ネ！"
 	done
 
 _CinnabarLabFossilRoomScientist1GoForAWalkText::
-	text "I take a little"
-	line "time!"
+	text "すこし"
+	line "じかん　かかる！"
 
-	para "You go for walk a"
-	line "little while!"
+	para "アナタ　ちょっと"
+	line "さんぽ　してくる！"
 	done
 
 _CinnabarLabFossilRoomScientist1FossilIsBackToLifeText::
-	text "Where were you?"
+	text "どこ　いってた？"
 
-	para "Your fossil is"
-	line "back to life!"
+	para "アナタの　カセキ"
+	line "いきかえった　ヨ！"
 
-	para "It was @"
+	para "ワタシの　おもった"
+	line "とおり　@"
 	text_ram wStringBuffer
-	text_start
-	line "like I think!"
+	text "だった！"
 	prompt
 
 _CinnabarLabFossilRoomScientist1SeesFossilText::
-	text "Oh! That is"
+	text "オウ！　それは"
 	line "@"
 	text_ram wcd6d
-	text "!"
+	text "！"
 
-	para "It is fossil of"
-	line "@"
+	para "もう　ぜつめつした"
+	line "ポケモン"
+	cont "@"
 	text_ram wStringBuffer
-	text ", a"
-	cont "#MON that is"
-	cont "already extinct!"
+	text "の"
+	cont "カセキ　ネ！"
 
-	para "My Resurrection"
-	line "Machine will make"
-	cont "that #MON live"
-	cont "again!"
+	para "ワタシの"
+	line "ふっかつマシンで"
+	cont "その　ポケモン"
+	cont "いきかえる　ヨ！"
 	done
 
 _CinnabarLabFossilRoomScientist1TakesFossilText::
-	text "So! You hurry and"
-	line "give me that!"
+	text "さあ！　はやく"
+	line "それ　わたす！"
 
-	para "<PLAYER> handed"
-	line "over @"
+	para "<PLAYER>は"
+	line "@"
 	text_ram wcd6d
-	text "!"
+	text "を"
+	cont "わたした！"
 	prompt
 
 _CinnabarLabFossilRoomScientist1GoForAWalkText2::
-	text "I take a little"
-	line "time!"
+	text "すこし"
+	line "じかん　かかる！"
 
-	para "You go for walk a"
-	line "little while!"
+	para "アナタ　ちょっと"
+	line "さんぽ　してくる！"
 	done
 
 _CinnabarLabFossilRoomScientist1ComeAgainText::
-	text "Aiyah! You come"
-	line "again!"
+	text "アイヤー！"
+	line "また　くる　ヨ！"
 	done

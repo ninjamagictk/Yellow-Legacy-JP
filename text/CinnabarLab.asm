@@ -1,29 +1,31 @@
 _CinnabarLabFishingGuruText::
-	text "We study #MON"
-	line "extensively here."
+	text "ここでは　ポケモンを"
+	line "くわしく"
+	cont "けんきゅう　している。"
 
-	para "People often bring"
-	line "us rare #MON"
-	cont "for examination."
+	para "めずらしい　ポケモンを"
+	line "しらべて　もらいに"
+	cont "くる　ひとも　おおいよ。"
 	done
 
 _CinnabarLabPhotoText::
-	text "A photo of the"
-	line "LAB's founder,"
-	cont "DR.FUJI!"
+	text "けんきゅうじょの"
+	line "そうりつしゃ"
+	cont "フジはかせの"
+	cont "しゃしんだ！"
 	done
 
 _CinnabarLabMeetingRoomSignText::
-	text "#MON LAB"
-	line "Meeting Room"
+	text "ポケモンけんきゅうじょ"
+	line "かいぎしつ"
 	done
 
 _CinnabarLabRAndDSignText::
-	text "#MON LAB"
-	line "R-and-D Room"
+	text "ポケモンけんきゅうじょ"
+	line "けんきゅうかいはつしつ"
 	done
 
 _CinnabarLabTestingRoomSignText::
-	text "#MON LAB"
-	line "Testing Room"
+	text "ポケモンけんきゅうじょ"
+	line "じっけんしつ"
 	done

@@ -1,37 +1,38 @@
 _CinnabarIslandDoorIsLockedText::
-	text "The door is"
-	line "locked..."
+	text "とびらに"
+	line "カギが　かかっている⋯"
 	done
 
 _CinnabarIslandGirlText::
-	text "CINNABAR GYM's"
-	line "BLAINE is an odd"
-	cont "man who has lived"
-	cont "here for decades."
+	text "グレンジムの"
+	line "カツラさんは"
+	cont "なんじゅうねんも"
+	cont "ここに　すんでいる"
+	cont "かわりものなの。"
 	done
 
 _CinnabarIslandGamblerText::
-	text "Scientists conduct"
-	line "experiments in"
-	cont "the burned-out"
-	cont "building."
+	text "やけた　たてものの"
+	line "なかで　かがくしゃが"
+	cont "じっけんを"
+	cont "しているんだ。"
 	done
 
 _CinnabarIslandSignText::
-	text "CINNABAR ISLAND"
-	line "The Fiery Town of"
-	cont "Burning Desire"
+	text "グレンじま"
+	line "もえる　じょうねつの"
+	cont "ほのおの　まち"
 	done
 
 _CinnabarIslandPokemonLabSignText::
-	text "#MON LAB"
+	text "ポケモンけんきゅうじょ"
 	done
 
 _CinnabarIslandGymSignText::
-	text "CINNABAR ISLAND"
-	line "#MON GYM"
-	cont "LEADER: BLAINE"
+	text "グレンじま"
+	line "ポケモンジム"
+	cont "リーダー　カツラ"
 
-	para "The Hot-Headed"
-	line "Quiz Master!"
+	para "ねっけつ"
+	line "クイズおやじ！"
 	done

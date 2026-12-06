@@ -1,9 +1,9 @@
 _CinnabarLabTradeRoomSuperNerdText::
-	text "I found this very"
-	line "strange fossil in"
-	cont "MT.MOON!"
+	text "おつきみやまで"
+	line "とても　ふしぎな"
+	cont "かせきを　みつけた！"
 
-	para "I think it's a"
-	line "rare, prehistoric"
-	cont "#MON!"
+	para "めずらしい"
+	line "こだいの　ポケモン"
+	cont "だと　おもうんだ！"
 	done

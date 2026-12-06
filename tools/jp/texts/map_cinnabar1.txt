@@ -1,0 +1,313 @@
+# グレンじま・はつでんしょ
+@@ text/CinnabarIsland.asm
+_CinnabarIslandDoorIsLockedText::
+	text "とびらに"
+	line "カギが　かかっている⋯"
+	done
+
+_CinnabarIslandGirlText::
+	text "グレンジムの"
+	line "カツラさんは"
+	cont "なんじゅうねんも"
+	cont "ここに　すんでいる"
+	cont "かわりものなの。"
+	done
+
+_CinnabarIslandGamblerText::
+	text "やけた　たてものの"
+	line "なかで　かがくしゃが"
+	cont "じっけんを"
+	cont "しているんだ。"
+	done
+
+_CinnabarIslandSignText::
+	text "グレンじま"
+	line "もえる　じょうねつの"
+	cont "ほのおの　まち"
+	done
+
+_CinnabarIslandPokemonLabSignText::
+	text "ポケモンけんきゅうじょ"
+	done
+
+_CinnabarIslandGymSignText::
+	text "グレンじま"
+	line "ポケモンジム"
+	cont "リーダー　カツラ"
+
+	para "ねっけつ"
+	line "クイズおやじ！"
+	done
+
+@@ text/PowerPlant.asm
+_PowerPlantVoltorbBattleText::
+	text "ビビビッ！"
+	done
+
+_PowerPlantZapdosBattleText::
+	text "ギャオー！@"
+	text_end
+
+_PowerPlantCraigBattleText1::
+	text "ずかんを"
+	line "かんせい　させたいんだ。"
+
+	para "ポケモンを"
+	line "もとにした　ゲームを"
+	cont "つくっててね。"
+
+	para "そうだ　こうしよう⋯"
+
+	para "しょうぶして"
+	line "かった　ほうが"
+	cont "あの　とりを"
+	cont "ねらう　ってことで。"
+	done
+
+_PowerPlantCraigEndBattleText1::
+	text "いい　データが"
+	line "とれた！"
+
+	para "これは　つかえるぞ。"
+	prompt
+
+_PowerPlantCraigAfterBattleText1::
+	text "つかまえたら"
+	line "ずかんの　ページを"
+	cont "みせて　くれる？"
+	done
+
+@@ text/CinnabarLab.asm
+_CinnabarLabFishingGuruText::
+	text "ここでは　ポケモンを"
+	line "くわしく"
+	cont "けんきゅう　している。"
+
+	para "めずらしい　ポケモンを"
+	line "しらべて　もらいに"
+	cont "くる　ひとも　おおいよ。"
+	done
+
+_CinnabarLabPhotoText::
+	text "けんきゅうじょの"
+	line "そうりつしゃ"
+	cont "フジはかせの"
+	cont "しゃしんだ！"
+	done
+
+_CinnabarLabMeetingRoomSignText::
+	text "ポケモンけんきゅうじょ"
+	line "かいぎしつ"
+	done
+
+_CinnabarLabRAndDSignText::
+	text "ポケモンけんきゅうじょ"
+	line "けんきゅうかいはつしつ"
+	done
+
+_CinnabarLabTestingRoomSignText::
+	text "ポケモンけんきゅうじょ"
+	line "じっけんしつ"
+	done
+
+@@ text/CinnabarLabFossilRoom.asm
+_CinnabarLabFossilRoomScientist1Text::
+	text "ハロー！"
+
+	para "ワタシ　えらい"
+	line "はかせ　ネ！"
+
+	para "ここで　めずらしい"
+	line "ポケモンの　カセキ"
+	cont "けんきゅう　してる！"
+
+	para "アナタ！"
+	line "カセキ　もってるカ？"
+	prompt
+
+_CinnabarLabFossilRoomScientist1NoFossilsText::
+	text "ない！"
+	line "ざんねん　ネ！"
+	done
+
+_CinnabarLabFossilRoomScientist1GoForAWalkText::
+	text "すこし"
+	line "じかん　かかる！"
+
+	para "アナタ　ちょっと"
+	line "さんぽ　してくる！"
+	done
+
+_CinnabarLabFossilRoomScientist1FossilIsBackToLifeText::
+	text "どこ　いってた？"
+
+	para "アナタの　カセキ"
+	line "いきかえった　ヨ！"
+
+	para "ワタシの　おもった"
+	line "とおり　@"
+	text_ram wStringBuffer
+	text "だった！"
+	prompt
+
+_CinnabarLabFossilRoomScientist1SeesFossilText::
+	text "オウ！　それは"
+	line "@"
+	text_ram wcd6d
+	text "！"
+
+	para "もう　ぜつめつした"
+	line "ポケモン"
+	cont "@"
+	text_ram wStringBuffer
+	text "の"
+	cont "カセキ　ネ！"
+
+	para "ワタシの"
+	line "ふっかつマシンで"
+	cont "その　ポケモン"
+	cont "いきかえる　ヨ！"
+	done
+
+_CinnabarLabFossilRoomScientist1TakesFossilText::
+	text "さあ！　はやく"
+	line "それ　わたす！"
+
+	para "<PLAYER>は"
+	line "@"
+	text_ram wcd6d
+	text "を"
+	cont "わたした！"
+	prompt
+
+_CinnabarLabFossilRoomScientist1GoForAWalkText2::
+	text "すこし"
+	line "じかん　かかる！"
+
+	para "アナタ　ちょっと"
+	line "さんぽ　してくる！"
+	done
+
+_CinnabarLabFossilRoomScientist1ComeAgainText::
+	text "アイヤー！"
+	line "また　くる　ヨ！"
+	done
+
+@@ text/CinnabarLabMetronomeRoom.asm
+_CinnabarLabMetronomeRoomScientist1Text::
+	text "チッ　チッ　チッ！"
+	line "すごい　わざマシンを"
+	cont "つくったぞ！"
+
+	para "いろんな　ことが"
+	line "おこって　おもしろいぞ！"
+	prompt
+
+_CinnabarLabMetronomeRoomScientist1ReceivedTM35Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_CinnabarLabMetronomeRoomScientist1TM35ExplanationText::
+	text "チッ　チッ　チッ！"
+	line "ゆびをふるの"
+	cont "おとだよ！"
+
+	para "ポケモンの　のうを"
+	line "しげきして"
+	cont "しらない　わざを"
+	cont "ださせるんだ！"
+	done
+
+_CinnabarLabMetronomeRoomScientist1TM35NoRoomText::
+	text "にもつが"
+	line "ぎゅうぎゅう　だね！"
+	done
+
+_CinnabarLabMetronomeRoomScientist2Text::
+	text "イーブイは"
+	line "3しゅるいの"
+	cont "ポケモンの　どれかに"
+	cont "しんか　できる。"
+	done
+
+_CinnabarLabMetronomeRoomPCText::
+	text "メールが"
+	line "とどいている！"
+
+	para "⋯"
+
+	para "3びきの"
+	line "でんせつの"
+	cont "とりポケモンは"
+	cont "フリーザー"
+	cont "サンダー　ファイヤー。"
+
+	para "その　ゆくえは"
+	line "わかっていない。"
+
+	para "ハナダの　ちかくの"
+	line "どうくつを"
+	cont "ちょうさする"
+	cont "よていだ。"
+
+	para "ポケモン"
+	line "ちょうさたい　より"
+
+	para "⋯"
+	done
+
+_CinnabarLabMetronomeRoomAmberPipeText::
+	text "こはくいろの"
+	line "パイプだ！"
+	done
+
+@@ text/CinnabarLabTradeRoom.asm
+_CinnabarLabTradeRoomSuperNerdText::
+	text "おつきみやまで"
+	line "とても　ふしぎな"
+	cont "かせきを　みつけた！"
+
+	para "めずらしい"
+	line "こだいの　ポケモン"
+	cont "だと　おもうんだ！"
+	done
+
+@@ text/CinnabarMart.asm
+_CinnabarMartSilphWorkerFText::
+	text "プラスパワーは"
+	line "ないのかしら？"
+	cont "バトルに　いいのよ！"
+	done
+
+_CinnabarMartScientistText::
+	text "どうぐは"
+	line "おおめに　もっていて"
+	cont "そんは　ないよ！"
+	done
+
+@@ text/CinnabarPokecenter.asm
+_CinnabarPokecenterCooltrainerFText::
+	text "しんかは"
+	line "とめられるのよ。"
+
+	para "しんか　している"
+	line "とちゅうで　とめれば"
+	cont "そのままの"
+	cont "すがたで　いられるの。"
+	done
+
+_CinnabarPokecenterGentlemanText::
+	text "ともだちは"
+	line "いるかね？"
+
+	para "こうかんで　もらった"
+	line "ポケモンは"
+	cont "そだつのが　はやい。"
+
+	para "ためして　みる"
+	line "かちは　あるぞ！"
+	done

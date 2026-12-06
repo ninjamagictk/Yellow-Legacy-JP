@@ -1,10 +1,11 @@
 _CinnabarMartSilphWorkerFText::
-	text "Don't they have X"
-	line "ATTACK? It's good"
-	cont "for battles!"
+	text "プラスパワーは"
+	line "ないのかしら？"
+	cont "バトルに　いいのよ！"
 	done
 
 _CinnabarMartScientistText::
-	text "It never hurts to"
-	line "have extra items!"
+	text "どうぐは"
+	line "おおめに　もっていて"
+	cont "そんは　ないよ！"
 	done
