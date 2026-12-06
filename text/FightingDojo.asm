@@ -1,130 +1,134 @@
 _FightingDojoKarateMasterText::
-	text "Grunt!"
+	text "むん！"
 
-	para "I am the KARATE"
-	line "MASTER! I am the"
-	cont "LEADER here!"
+	para "わしが　からておう！"
+	line "ここの　リーダーじゃ！"
 
-	para "You wish to"
-	line "challenge us?"
-	cont "Expect no mercy!"
+	para "われらに"
+	line "いどむと　いうのか？"
+	cont "ようしゃは　せんぞ！"
 
-	para "Fwaaa!"
+	para "ハアーッ！"
 	done
 
 _FightingDojoKarateMasterDefeatedText::
-	text "Hwa!"
-	line "Arrgh! Beaten!"
+	text "ハッ！"
+	line "ぐぬぬ！　まけた！"
 	prompt
 
 _FightingDojoKarateMasterIWillGiveYouAPokemonText::
-	text "Indeed, I have"
-	line "lost!"
+	text "たしかに"
+	line "わしの　まけじゃ！"
 
-	para "But, I beseech"
-	line "you, do not take"
-	cont "our emblem as"
-	cont "your trophy!"
+	para "だが　たのむ！"
+	line "どうじょうの　かんばんは"
+	cont "もっていかないで"
+	cont "くれ！"
 
-	para "In return, I will"
-	line "give you a prized"
-	cont "fighting #MON!"
+	para "かわりに"
+	line "だいじな　かくとうの"
+	cont "ポケモンを　やろう！"
 
-	para "Choose whichever"
-	line "one you like!"
+	para "すきな　ほうを"
+	line "えらぶが　よい！"
 	done
 
 _FightingDojoKarateMasterStayAndTrainWithUsText::
-	text "Ho!"
+	text "ほう！"
 
-	para "Stay and train at"
-	line "Karate with us!"
+	para "われらと　ともに"
+	line "からての　しゅぎょうを"
+	cont "して　いかんか！"
 	done
 
 _FightingDojoBlackbelt1BattleText::
-	text "Hoargh! Take your"
-	line "shoes off!"
+	text "ハアーッ！"
+	line "くつを　ぬげい！"
 	done
 
 _FightingDojoBlackbelt1EndBattleText::
-	text "I give"
-	line "up!"
+	text "うぐっ！"
+	line "まいった！"
 	prompt
 
 _FightingDojoBlackbelt1AfterBattleText::
-	text "You wait 'til you"
-	line "see our Master!"
+	text "ししょうに"
+	line "あってから　おどろけ！"
 
-	para "I'm a small fry"
-	line "compared to him!"
+	para "おれなど"
+	line "ししょうに　くらべれば"
+	cont "ざこだ！"
 	done
 
 _FightingDojoBlackbelt2BattleText::
-	text "I hear you're"
-	line "good! Show me!"
+	text "つよいと　きいたぞ！"
+	line "みせて　みろ！"
 	done
 
 _FightingDojoBlackbelt2EndBattleText::
-	text "Judge!"
-	line "1 point!"
+	text "しんぱん！"
+	line "いっぽん！"
 	prompt
 
 _FightingDojoBlackbelt2AfterBattleText::
-	text "Our Master is a"
-	line "pro fighter!"
+	text "ししょうは"
+	line "プロの　かくとうかだ！"
 	done
 
 _FightingDojoBlackbelt3BattleText::
-	text "Nothing tough"
-	line "frightens me!"
+	text "どんな　あいても"
+	line "こわくない！"
 
-	para "I break boulders"
-	line "for training!"
+	para "しゅぎょうで"
+	line "いわを　わってるんだ！"
 	done
 
 _FightingDojoBlackbelt3EndBattleText::
-	text "Yow!"
-	line "Stubbed fingers!"
+	text "いてっ！"
+	line "つきゆびだ！"
 	prompt
 
 _FightingDojoBlackbelt3AfterBattleText::
-	text "The only thing"
-	line "that frightens us"
-	cont "is psychic power!"
+	text "われらが"
+	line "おそれるのは"
+	cont "ちょうのうりょく"
+	cont "だけだ！"
 	done
 
 _FightingDojoBlackbelt4BattleText::
-	text "Hoohah!"
+	text "ホアーッ！"
 
-	para "You're trespassing"
-	line "in our FIGHTING"
-	cont "DOJO!"
+	para "かくとうどうじょうに"
+	line "かってに"
+	cont "はいって　きたな！"
 	done
 
 _FightingDojoBlackbelt4EndBattleText::
-	text "Oof!"
-	line "I give up!"
+	text "ぐふっ！"
+	line "まいった！"
 	prompt
 
 _FightingDojoBlackbelt4AfterBattleText::
-	text "The prime fighters"
-	line "across the land"
-	cont "train here."
+	text "ここでは"
+	line "くにじゅうの"
+	cont "いちりゅうの"
+	cont "かくとうかが"
+	cont "しゅぎょう　している。"
 	done
 
 _FightingDojoHitmonleePokeBallText::
-	text "You want the"
-	line "hard-kicking"
-	cont "HITMONLEE?"
+	text "けりの　とくいな"
+	line "サワムラーに"
+	cont "するか？"
 	done
 
 _FightingDojoHitmonchanPokeBallText::
-	text "You want the"
-	line "piston-punching"
-	cont "HITMONCHAN?"
+	text "パンチの　とくいな"
+	line "エビワラーに"
+	cont "するか？"
 	done
 
 _FightingDojoBetterNotGetGreedyText::
-	text "Better not get"
-	line "greedy..."
+	text "よくばりは"
+	line "よくないな⋯"
 	done

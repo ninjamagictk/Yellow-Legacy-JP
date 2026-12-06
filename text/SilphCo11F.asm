@@ -93,7 +93,7 @@ _SilphCo11FGiovanniYouRuinedOurPlansText::
 	cont "ロケットだんの　ために"
 	cont "あるのだ！"
 
-	para "わたしは　さるが"
+	para "いまは　ひくが"
 	line "かならず　もどって"
 	cont "くるぞ！"
 	done

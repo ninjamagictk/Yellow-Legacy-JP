@@ -1,100 +1,104 @@
 _CopycatsHouse2FCopycatDoYouLikePokemonText::
-	text "<PLAYER>: Hi! Do"
-	line "you like #MON?"
+	text "<PLAYER>『やあ！"
+	line "ポケモン　すき？』"
 
-	para "<PLAYER>: Uh no, I"
-	line "just asked you."
+	para "<PLAYER>『いや"
+	line "こっちが　きいたんだけど。』"
 
-	para "<PLAYER>: Huh?"
-	line "You're strange!"
+	para "<PLAYER>『え？"
+	line "へんな　ひと！』"
 
-	para "COPYCAT: Hmm?"
-	line "Quit mimicking?"
+	para "ものまねむすめ『ん？"
+	line "まねを　やめろって？"
 
-	para "But, that's my"
-	line "favorite hobby!"
+	para "でも　それが"
+	line "いちばんの　しゅみ"
+	cont "なんだもん！』"
 	prompt
 
 _CopycatsHouse2FCopycatTM31PreReceiveText::
-	text "Oh wow!"
-	line "A # DOLL!"
+	text "わあ！"
+	line "ピッピにんぎょう！"
 
-	para "For me?"
-	line "Thank you!"
+	para "わたしに？"
+	line "ありがとう！"
 
-	para "You can have"
-	line "this, then!"
+	para "じゃあ　これを"
+	line "あげるね！"
 	prompt
 
 _CopycatsHouse2FCopycatReceivedTM31Text::
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _CopycatsHouse2FCopycatTM31Explanation1Text::
 	text_start
 
-	para "TM31 contains my"
-	line "favorite, MIMIC!"
+	para "わざマシン31は"
+	line "わたしの　だいすきな"
+	cont "ものまね！"
 
-	para "Use it on a good"
-	line "#MON!@"
+	para "いい　ポケモンに"
+	line "つかってね！@"
 	text_end
 
 _CopycatsHouse2FCopycatTM31Explanation2Text::
-	text "<PLAYER>: Hi!"
-	line "Thanks for TM31!"
+	text "<PLAYER>『やあ！"
+	line "わざマシン31"
+	cont "ありがとう！』"
 
-	para "<PLAYER>: Pardon?"
+	para "<PLAYER>『え？』"
 
-	para "<PLAYER>: Is it"
-	line "that fun to mimic"
-	cont "my every move?"
+	para "<PLAYER>『ひとの"
+	line "まねを　するのが"
+	cont "そんなに　たのしいの？』"
 
-	para "COPYCAT: You bet!"
-	line "It's a scream!"
+	para "ものまねむすめ『うん！"
+	line "さいこう！』"
 	done
 
 _CopycatsHouse2FCopycatTM31NoRoomText::
-	text "Don't you want"
-	line "this?@"
+	text "これ"
+	line "いらないの？@"
 	text_end
 
 _CopycatsHouse2FDoduoText::
-	text "DODUO: Giiih!"
+	text "ドードー『ギーッ！』"
 
-	para "MIRROR MIRROR ON"
-	line "THE WALL, WHO IS"
-	cont "THE FAIREST ONE"
-	cont "OF ALL?"
+	para "かがみよ　かがみ"
+	line "せかいで　いちばん"
+	cont "うつくしいのは"
+	cont "だあれ？"
 	done
 
 _CopycatsHouse2FRareDollText::
-	text "This is a rare"
-	line "#MON! Huh?"
-	cont "It's only a doll!"
+	text "めずらしい"
+	line "ポケモンだ！　あれ？"
+	cont "ただの　にんぎょうだ！"
 	done
 
 _CopycatsHouse2FSNESText::
-	text "A game with MARIO"
-	line "wearing a bucket"
-	cont "on his head!"
+	text "マリオが　バケツを"
+	line "かぶっている"
+	cont "ゲームだ！"
 	done
 
 _CopycatsHouse2FPCMySecretsText::
-	text "..."
+	text "⋯"
 
-	para "My Secrets!"
+	para "わたしの　ひみつ！"
 
-	para "Skill: Mimicry!"
-	line "Hobby: Collecting"
-	cont "dolls!"
-	cont "Favorite #MON:"
-	cont "CLEFAIRY!"
+	para "とくぎ　ものまね！"
+	line "しゅみ"
+	cont "にんぎょう　あつめ！"
+	cont "すきな　ポケモン"
+	cont "ピッピ！"
 	done
 
 _CopycatsHouse2FPCCantSeeText::
-	text "Huh? Can't see!"
+	text "あれ？　みえない！"
 	done

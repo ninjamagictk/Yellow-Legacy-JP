@@ -1,21 +1,20 @@
 _CopycatsHouse1FMiddleAgedWomanText::
-	text "My daughter is so"
-	line "self-centered."
-	cont "She only has a"
-	cont "few friends."
+	text "うちの　むすめは"
+	line "じぶん　かってで"
+	cont "ともだちが"
+	cont "すくないのよ。"
 	done
 
 _CopycatsHouse1FMiddleAgedManText::
-	text "My daughter likes"
-	line "to mimic people."
+	text "むすめは"
+	line "ひとの　まねが"
+	cont "だいすきでね。"
 
-	para "Her mimicry has"
-	line "earned her the"
-	cont "nickname COPYCAT"
-	cont "around here!"
+	para "それで　このへんでは"
+	line "ものまねむすめと"
+	cont "よばれて　いるんだ！"
 	done
 
 _CopycatsHouse1FChanseyText::
-	text "CHANSEY: Chaaan"
-	line "sey!@"
+	text "ラッキー『ラッキー』@"
 	text_end
