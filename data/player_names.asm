@@ -1,20 +1,21 @@
+; 日本語化: 英語版 Legacy の名前をカタカナにしたもの
 DefaultNamesPlayer:
-	db   "NEW NAME"
-	next "YELLOW"
-	next "ASH"
-	next "JACK"
+	db   "じぶんできめる"
+	next "イエロー"
+	next "アッシュ"
+	next "ジャック"
 	db   "@"
 
 DefaultNamesGirl:
-	db   "NEW NAME"
-	next "GREEN"
-	next "LEAF"
-	next "AMANDA"
+	db   "じぶんできめる"
+	next "グリーン"
+	next "リーフ"
+	next "アマンダ"
 	db   "@"
 
 DefaultNamesRival:
-	db   "NEW NAME"
-	next "BLUE"
-	next "GARY"
-	next "JOHN"
+	db   "じぶんできめる"
+	next "ブルー"
+	next "ゲーリー"
+	next "ジョン"
 	db   "@"

@@ -1,17 +1,17 @@
 DefaultNamesPlayerList:
-	db "NEW NAME@"
-	db "YELLOW@"
-	db "ASH@"
-	db "JACK@"
+	db "じぶんできめる@"
+	db "イエロー@"
+	db "アッシュ@"
+	db "ジャック@"
 
 DefaultNamesGirlList:
-	db "NEW NAME@"
-	db "GREEN@"
-	db "LEAF@"
-	db "AMANDA@"
+	db "じぶんできめる@"
+	db "グリーン@"
+	db "リーフ@"
+	db "アマンダ@"
 
 DefaultNamesRivalList:
-	db "NEW NAME@"
-	db "BLUE@"
-	db "GARY@"
-	db "JOHN@"
+	db "じぶんできめる@"
+	db "ブルー@"
+	db "ゲーリー@"
+	db "ジョン@"

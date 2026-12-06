@@ -1,3 +1,10 @@
+; 日本語化: 50音の文字盤の大きさ（data/text/alphabets.asm）
+DEF NAMING_COLUMNS EQU 10
+DEF NAMING_LAST_COLUMN EQU (NAMING_COLUMNS - 1) * 2 ; カーソルのX座標
+DEF NAMING_SWITCH_ROW EQU 7 ; ひらがな／カタカナの切り替えの行（1-6行目が文字盤）
+DEF NAMING_MAX_LENGTH EQU 5 ; 名前の最大の長さ（日本語版と同じ）
+DEF NAMING_NAME_X EQU 11 ; 入力中の名前を書く位置
+
 AskName:
 	call SaveScreenTilesToBuffer1
 	call GetPredefRegisters
@@ -92,19 +99,18 @@ DisplayNamingScreen:
 	call LoadHpBarAndStatusTilePatterns
 	call LoadEDTile
 	farcall LoadMonPartySpriteGfx
-	hlcoord 0, 4
-	lb bc, 9, 18
-	call TextBoxBorder
+	; 日本語化: 文字盤は10列にしたので、左右の枠は描かない
 	call PrintNamingText
 	ld a, 3
 	ld [wTopMenuItemY], a
 	ld a, 1
-	ld [wTopMenuItemX], a
 	ld [wLastMenuItem], a
 	ld [wCurrentMenuItem], a
+	xor a
+	ld [wTopMenuItemX], a
 	ld a, $ff
 	ld [wMenuWatchedKeys], a
-	ld a, 7
+	ld a, NAMING_SWITCH_ROW
 	ld [wMaxMenuItem], a
 	ld a, "@"
 	ld [wStringBuffer], a
@@ -205,41 +211,60 @@ DisplayNamingScreen:
 	ld [wNamingScreenSubmitName], a
 	ret
 
+; 日本語化: 押した位置の文字で処理を決める（終わり・濁点・半濁点・ふつうの文字）
 .pressedA
 	ld a, [wCurrentMenuItem]
-	cp $5 ; "ED" row
-	jr nz, .didNotPressED
-	ld a, [wTopMenuItemX]
-	cp $11 ; "ED" column
-	jr z, .pressedStart
-.didNotPressED
-	ld a, [wCurrentMenuItem]
-	cp $6 ; case switch row
-	jr nz, .didNotPressCaseSwtich
-	ld a, [wTopMenuItemX]
-	cp $1 ; case switch column
+	cp NAMING_SWITCH_ROW
 	jr z, .pressedA_changedCase
-.didNotPressCaseSwtich
 	ld hl, wMenuCursorLocation
 	ld a, [hli]
 	ld h, [hl]
 	ld l, a
 	inc hl
 	ld a, [hl]
+	cp "<ED>"
+	jr z, .pressedStart
+	ld de, Dakutens
+	cp "ﾞ"
+	jr z, .addDakuten
+	ld de, Handakutens
+	cp "ﾟ"
+	jr z, .addDakuten
 	ld [wNamingScreenLetter], a
 	call CalcStringLength
-	ld a, [wNamingScreenType]
-	cp NAME_MON_SCREEN
-	jr nc, .checkMonNameLength
-	ld a, [wNamingScreenNameLength]
-	cp $7 ; max length of player/rival names
-	jr .checkNameLength
-.checkMonNameLength
-	ld a, [wNamingScreenNameLength]
-	cp $a ; max length of pokemon nicknames
-.checkNameLength
+	ld a, c
+	cp NAMING_MAX_LENGTH
 	jr c, .addLetter
 	ret
+
+; 直前の文字に濁点（半濁点）をつける。もうついていれば外す。de = 対応表
+.addDakuten
+	push de
+	call CalcStringLength
+	pop de
+	ld a, c
+	and a
+	ret z
+	dec hl
+	ld b, [hl]
+.dakutenLoop
+	ld a, [de]
+	cp -1
+	ret z
+	inc de
+	cp b
+	jr z, .replaceLetter ; 濁点のない文字 → 次のバイト（濁点つき）にする
+	ld a, [de]
+	inc de
+	cp b
+	jr nz, .dakutenLoop
+	dec de
+	dec de ; 濁点つきの文字 → 前のバイト（濁点なし）にもどす
+.replaceLetter
+	ld a, [de]
+	ld [hl], a
+	ld a, SFX_PRESS_AB
+	jp PlaySound
 
 .addLetter
 	ld a, [wNamingScreenLetter]
@@ -258,28 +283,29 @@ DisplayNamingScreen:
 	ret
 .pressedRight
 	ld a, [wCurrentMenuItem]
-	cp $6
+	cp NAMING_SWITCH_ROW
 	ret z ; can't scroll right on bottom row
 	ld a, [wTopMenuItemX]
-	cp $11 ; max
+	cp NAMING_LAST_COLUMN
 	jp z, .wrapToFirstColumn
 	inc a
 	inc a
 	jr .done
 .wrapToFirstColumn
-	ld a, $1
+	xor a
 	jr .done
 .pressedLeft
 	ld a, [wCurrentMenuItem]
-	cp $6
-	ret z ; can't scroll right on bottom row
+	cp NAMING_SWITCH_ROW
+	ret z ; can't scroll left on bottom row
 	ld a, [wTopMenuItemX]
-	dec a
+	and a
 	jp z, .wrapToLastColumn
+	dec a
 	dec a
 	jr .done
 .wrapToLastColumn
-	ld a, $11 ; max
+	ld a, NAMING_LAST_COLUMN
 	jr .done
 .pressedUp
 	ld a, [wCurrentMenuItem]
@@ -287,23 +313,24 @@ DisplayNamingScreen:
 	ld [wCurrentMenuItem], a
 	and a
 	ret nz
-	ld a, $6 ; wrap to bottom row
+	ld a, NAMING_SWITCH_ROW ; wrap to bottom row
 	ld [wCurrentMenuItem], a
-	ld a, $1 ; force left column
+	xor a ; force left column
 	jr .done
 .pressedDown
 	ld a, [wCurrentMenuItem]
 	inc a
 	ld [wCurrentMenuItem], a
-	cp $7
+	cp NAMING_SWITCH_ROW + 1
 	jr nz, .wrapToTopRow
 	ld a, $1
 	ld [wCurrentMenuItem], a
+	ld a, [wTopMenuItemX]
 	jr .done
 .wrapToTopRow
-	cp $6
+	cp NAMING_SWITCH_ROW
 	ret nz
-	ld a, $1
+	xor a
 .done
 	ld [wTopMenuItemX], a
 	jp EraseMenuCursor
@@ -345,8 +372,13 @@ PrintAlphabet:
 	jr nz, .lowercase
 	ld de, UpperCaseAlphabet
 .lowercase
-	hlcoord 2, 5
-	lb bc, 5, 9 ; 5 rows, 9 columns
+	push de
+	hlcoord 0, 16
+	lb bc, 1, SCREEN_WIDTH
+	call ClearScreenArea ; 切り替えの見出しの濁点を消す
+	pop de
+	hlcoord 1, 5
+	lb bc, NAMING_SWITCH_ROW - 1, NAMING_COLUMNS
 .outerLoop
 	push bc
 .innerLoop
@@ -356,7 +388,7 @@ PrintAlphabet:
 	inc de
 	dec c
 	jr nz, .innerLoop
-	ld bc, SCREEN_WIDTH + 2
+	ld bc, SCREEN_WIDTH
 	add hl, bc
 	pop bc
 	dec b
@@ -367,57 +399,40 @@ PrintAlphabet:
 	jp Delay3
 
 INCLUDE "data/text/alphabets.asm"
+INCLUDE "data/text/dakutens.asm"
 
 PrintNicknameAndUnderscores:
 	call CalcStringLength
 	ld a, c
 	ld [wNamingScreenNameLength], a
-	hlcoord 10, 2
-	lb bc, 1, 10
+	; 日本語化: 名前は5文字まで。濁点が1行上に出るので、その行もいっしょに消す
+	hlcoord NAMING_NAME_X, 1
+	lb bc, 2, NAMING_MAX_LENGTH
 	call ClearScreenArea
-	hlcoord 10, 2
+	hlcoord NAMING_NAME_X, 2
 	ld de, wStringBuffer
 	call PlaceString
-	hlcoord 10, 3
-	ld a, [wNamingScreenType]
-	cp NAME_MON_SCREEN
-	jr nc, .pokemon1
-	ld b, 7 ; player or rival max name length
-	jr .playerOrRival1
-.pokemon1
-	ld b, 10 ; pokemon max name length
-.playerOrRival1
+	hlcoord NAMING_NAME_X, 3
+	ld b, NAMING_MAX_LENGTH
 	ld a, $76 ; underscore tile id
 .placeUnderscoreLoop
 	ld [hli], a
 	dec b
 	jr nz, .placeUnderscoreLoop
-	ld a, [wNamingScreenType]
-	cp NAME_MON_SCREEN
 	ld a, [wNamingScreenNameLength]
-	jr nc, .pokemon2
-	cp 7 ; player or rival max name length
-	jr .playerOrRival2
-.pokemon2
-	cp 10 ; pokemon max name length
-.playerOrRival2
+	cp NAMING_MAX_LENGTH
 	jr nz, .emptySpacesRemaining
 	; when all spaces are filled, force the cursor onto the ED tile
 	call EraseMenuCursor
-	ld a, $11 ; "ED" x coord
+	ld a, NAMING_LAST_COLUMN ; "ED" x coord
 	ld [wTopMenuItemX], a
-	ld a, $5 ; "ED" y coord
+	ld a, NAMING_SWITCH_ROW - 1 ; "ED" y coord
 	ld [wCurrentMenuItem], a
-	ld a, [wNamingScreenType]
-	cp NAME_MON_SCREEN
-	ld a, 9 ; keep the last underscore raised
-	jr nc, .pokemon3
-	ld a, 6 ; keep the last underscore raised
-.pokemon3
+	ld a, NAMING_MAX_LENGTH - 1 ; keep the last underscore raised
 .emptySpacesRemaining
 	ld c, a
 	ld b, $0
-	hlcoord 10, 3
+	hlcoord NAMING_NAME_X, 3
 	add hl, bc
 	ld [hl], $77 ; raised underscore tile id
 	ret

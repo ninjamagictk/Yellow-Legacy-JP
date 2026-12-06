@@ -1,15 +1,20 @@
-LowerCaseAlphabet:
-	db "abcdefghi"
-	db "jklmnopqr"
-	db "stuvwxyz "
-	db "×():;[]<PK><MN>"
-	db "-?!♂♀/<DOT>,<ED>"
-	db "UPPER CASE@"
+; 日本語化: 50音の文字盤（10文字×6行）。最後の行の下に、切り替えの見出しを置く。
+; 濁点・半濁点のついた文字は、ﾞ・ﾟのキーで直前の文字を変える（data/text/dakutens.asm）。
+; 小さい「ァゥェォ」はフォントにカタカナしかないので、ひらがなの文字盤でもカタカナを使う。
+LowerCaseAlphabet: ; ひらがな
+	db "あいうえおなにぬねの"
+	db "かきくけこはひふへほ"
+	db "さしすせそまみむめも"
+	db "たちつてとやゆよわん"
+	db "らりるれろをーァゥェ"
+	db "ォっゃゅょﾞﾟ♂♀<ED>"
+	db "カタカナ@"
 
-UpperCaseAlphabet:
-	db "ABCDEFGHI"
-	db "JKLMNOPQR"
-	db "STUVWXYZ "
-	db "×():;[]<PK><MN>"
-	db "-?!♂♀/<DOT>,<ED>"
-	db "lower case@"
+UpperCaseAlphabet: ; カタカナ
+	db "アイウエオナニヌネノ"
+	db "カキクケコハヒフヘホ"
+	db "サシスセソマミムメモ"
+	db "タチツテトヤユヨワン"
+	db "ラリルレロヲーァゥェ"
+	db "ォッャュョﾞﾟ♂♀<ED>"
+	db "ひらがな@"
