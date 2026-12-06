@@ -205,7 +205,7 @@ DisplayIntroNameTextBox:
 	jp HandleMenuInput
 
 .namestring
-	db "NAME@"
+	db "なまえ@"
 
 INCLUDE "data/player_names.asm"
 

@@ -58,25 +58,25 @@ DrawStartMenu::
 	ret
 
 StartMenuPokedexText:
-	db "POKéDEX@"
+	db "ずかん@"
 
 StartMenuPokemonText:
-	db "#MON@"
+	db "ポケモン@"
 
 StartMenuItemText:
-	db "ITEM@"
+	db "どうぐ@"
 
 StartMenuSaveText:
-	db "SAVE@"
+	db "レポート@"
 
 StartMenuResetText:
-	db "RESET@"
+	db "リセット@"
 
 StartMenuExitText:
-	db "EXIT@"
+	db "とじる@"
 
 StartMenuOptionText:
-	db "OPTION@"
+	db "せってい@"
 
 PrintStartMenuItem:
 	push hl

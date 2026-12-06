@@ -120,11 +120,11 @@ BillsHousePokemonListText1:
 	text_end
 
 BillsMonListText:
-	db   "EEVEE"
-	next "FLAREON"
-	next "JOLTEON"
-	next "VAPOREON"
-	next "CANCEL@"
+	db   "イーブイ"
+	next "ブースター"
+	next "サンダース"
+	next "シャワーズ"
+	next "やめる@"
 
 BillsHousePokemonListText2:
 	text_far _BillsHousePokemonListText2

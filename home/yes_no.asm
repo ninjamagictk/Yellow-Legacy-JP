@@ -5,11 +5,7 @@ YesNoChoice::
 	call InitYesNoTextBoxParameters
 	jr DisplayYesNoChoice
 
-TwoOptionMenu:: ; unreferenced
-	ld a, TWO_OPTION_MENU
-	ld [wTextBoxID], a
-	call InitYesNoTextBoxParameters
-	jp DisplayTextBoxID
+; 日本語化: 未使用の TwoOptionMenu を外した（バンク0の空き確保）
 
 InitYesNoTextBoxParameters::
 	xor a ; YES_NO_MENU

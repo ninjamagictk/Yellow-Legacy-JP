@@ -247,10 +247,10 @@ PlayerPCToss:
 	jp .loop
 
 PlayersPCMenuEntries:
-	db   "WITHDRAW ITEM"
-	next "DEPOSIT ITEM"
-	next "TOSS ITEM"
-	next "LOG OFF@"
+	db   "どうぐを　ひきだす"
+	next "どうぐを　あずける"
+	next "どうぐを　すてる"
+	next "スイッチを　きる@"
 
 TooImportantToDepositText:
 	text_far _TooImportantToDepositText

@@ -79,13 +79,13 @@ EndOfBattle:
 	ret
 
 YouWinText:
-	db "YOU WIN@"
+	db "かち@"
 
 YouLoseText:
-	db "YOU LOSE@"
+	db "まけ@"
 
 DrawText:
-	db "  DRAW@"
+	db "ひきわけ@"
 
 PickUpPayDayMoneyText:
 	text_far _PickUpPayDayMoneyText

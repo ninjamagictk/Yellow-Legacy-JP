@@ -345,20 +345,20 @@ DrawPokedexVerticalLine:
 	ret
 
 PokedexSeenText:
-	db "SEEN@"
+	db "みつけた@"
 
 PokedexOwnText:
-	db "OWN@"
+	db "つかまえた@"
 
 PokedexContentsText:
-	db "CONTENTS@"
+	db "もくじ@"
 
 PokedexMenuItemsText:
-	db   "DATA"
-	next "CRY"
-	next "AREA"
-	next "MOVE"
-	next "QUIT@"
+	db   "データ"
+	next "なきごえ"
+	next "ぶんぷ"
+	next "わざ"
+	next "やめる@"
 
 Pokedex_PlacePokemonList:
 	xor a
@@ -915,10 +915,10 @@ NewPageButtonPressCheck::
 	ret
 
 LevelUpMovesText:
-	db   "LEVEL UP MOVES:@"
+	db   "レベルで　おぼえる　わざ@"
 
 TMHMMovesText:
-	db   "TM/HM MOVES:@"
+	db   "わざマシン@"
 
 Pokedex_PrintFlavorTextAtRow11:
 	bccoord 1, 11

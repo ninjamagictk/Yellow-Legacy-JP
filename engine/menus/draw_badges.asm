@@ -36,7 +36,7 @@ DrawBadges:
 
 ; Draw two rows of badges.
 	ld hl, wBadgeNumberTile
-	ld a, $d8 ; [1]
+	ld a, $60 ; [1] 日本語化: start_sub_menus.asm で $60 に置いた
 	ld [hli], a
 
 	hlcoord 2, 11

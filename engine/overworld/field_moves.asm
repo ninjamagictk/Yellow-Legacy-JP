@@ -159,14 +159,13 @@ CloseFieldMoveTextBox:
 	jp CloseTextDisplay
 
 PromptToSurfText:
-	text "The water is calm."
-	line "Would you like to"
-	cont "SURF?@@"
+	text "みずが　しずかだ"
+	line "なみのりを　しますか？@@"
 
 ExplainCutText:
-	text "This tree can be"
-	line "CUT!@@"
+	text "この　きは"
+	line "きれそうだ！@@"
 
 PromptToCutText:
-	text "Would you like to"
-	line "use CUT?@@"
+	text "いあいぎりを"
+	line "つかいますか？@@"

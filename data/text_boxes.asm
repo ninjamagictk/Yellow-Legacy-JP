@@ -37,16 +37,16 @@ TextBoxTextAndCoordTable:
 	text_box_text JP_POKEDEX_MENU_TEMPLATE,          11,  8, 19, 17, JapanesePokedexMenu,     12, 10
 
 BuySellQuitText:
-	db   "BUY"
-	next "SELL"
-	next "QUIT@"
+	db   "かいにきた"
+	next "うりにきた"
+	next "さようなら@"
 
 	db "@" ; unused
 
 UseInfoTossText:
-    db   "USE"
-    next "INFO"
-    next "TOSS@"
+    db   "つかう"
+    next "せつめい"
+    next "すてる@"
 
 JapaneseSaveMessageText:
 	db   "きろく"
@@ -57,7 +57,7 @@ JapaneseSpeedOptionsText:
 	next "おそい@"
 
 MoneyText:
-	db "MONEY@"
+	db "おこづかい@"
 
 JapaneseMochimonoText:
 	db "もちもの@"
@@ -75,9 +75,9 @@ SafariZoneBattleMenuText:
 	next "THROW ROCK  RUN@"
 
 SwitchStatsCancelText:
-	db   "SWITCH"
-	next "STATS"
-	next "CANCEL@"
+	db   "いれかえる"
+	next "つよさをみる"
+	next "キャンセル@"
 
 JapaneseAhText:
 	db "アッ！@"

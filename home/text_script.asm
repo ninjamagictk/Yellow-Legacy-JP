@@ -1,6 +1,4 @@
-UnknownText_2812:: ; unreferenced
-	text_far _PokemonText
-	text_end
+; 日本語化: 未使用の UnknownText_2812 を外した（バンク0の空き確保）
 
 ; this function is used to display sign messages, sprite dialog, etc.
 ; INPUT: [hSpriteIndexOrTextID] = sprite ID or text ID

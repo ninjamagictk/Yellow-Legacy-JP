@@ -91,7 +91,7 @@ AnimateHallOfFame:
 	ret
 
 HallOfFameText:
-	db "HALL OF FAME@"
+	db "でんどういり@"
 
 HoFShowMonOrPlayer:
 	call ClearScreen
@@ -192,9 +192,9 @@ HoFDisplayMonInfo:
 	ret
 
 HoFMonInfoText:
-	db   "LEVEL/"
-	next "TYPE1/"
-	next "TYPE2/@"
+	db   "レベル／"
+	next "タイプ１／"
+	next "タイプ２／@"
 
 HoFLoadPlayerPics:
 	ld a, [wPlayerGender] ; New gender check
@@ -308,19 +308,19 @@ HoFPrintTextAndDelay:
 	jp DelayFrames
 
 YellowText:
-	db "YELLOW@"
+	db "イエロー@"
 
 LegacyText:
-	db "LEGACY@"
+	db "レガシー@"
 
 HardText:
 	db "HARD@"
 
 HoFPlayTimeText:
-	db "PLAY TIME@"
+	db "プレイじかん@"
 
 HoFMoneyText:
-	db "MONEY@"
+	db "おこづかい@"
 
 DexSeenOwnedText:
 	text_far _DexSeenOwnedText

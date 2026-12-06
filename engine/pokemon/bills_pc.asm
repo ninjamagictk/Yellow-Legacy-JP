@@ -379,12 +379,12 @@ DisplayMonListMenu:
 	ret
 
 BillsPCMenuText:
-	db   "WITHDRAW <PKMN>"
-	next "DEPOSIT <PKMN>"
-	next "RELEASE <PKMN>"
-	next "CHANGE BOX"
-	next "PRINT BOX"
-	next "SEE YA!"
+	db   "ポケモンを　つれていく"
+	next "ポケモンを　あずける"
+	next "ポケモンを　にがす"
+	next "ボックスを　かえる"
+	next "ボックスを　いんさつ"
+	next "さようなら！"
 	db "@"
 
 BoxNoPCText:
@@ -489,8 +489,8 @@ DisplayDepositWithdrawMenu:
 DepositPCText:  db "DEPOSIT@"
 WithdrawPCText: db "WITHDRAW@"
 StatsCancelPCText:
-	db   "STATS"
-	next "CANCEL@"
+	db   "つよさをみる"
+	next "キャンセル@"
 
 SwitchOnText:
 	text_far _SwitchOnText

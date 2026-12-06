@@ -83,7 +83,6 @@ PlaceNextChar::
 .NotLine
 
 ; Check against a dictionary
-	dict "<NULL>",    NullChar
 	dict "<SCROLL>",  _ContTextNoPause
 	dict "<_CONT>",   _ContText
 	dict "<PARA>",    Paragraph
@@ -112,21 +111,33 @@ NextChar::
 	inc de
 	jp PlaceNextChar
 
-NullChar:: ; unused
-	ld b, h
-	ld c, l
+; 日本語化: 未使用のデバッグ処理 NullChar を外し、濁点の書き込み処理を置いた。
+; PlaceDakuten (home/header.asm) から jp で来る。a = 描く文字、b = ﾞ か ﾟ、hl = 描画先。
+; スタックには PlaceDakuten が積んだ bc がある。
+; 描画先が画面の最上段のときは、1行上が画面外（スプライトのデータ）になるので書かない。
+PlaceDakutenMark::
+	push hl
+	push af
+	assert HIGH(wTileMap) == HIGH(wTileMap + SCREEN_WIDTH)
+	ld a, h
+	cp HIGH(wTileMap)
+	jr nz, .write
+	ld a, l
+	cp LOW(wTileMap + SCREEN_WIDTH)
+	jr c, .skip
+.write
+	ld a, l
+	sub SCREEN_WIDTH
+	ld l, a
+	jr nc, .no_borrow
+	dec h
+.no_borrow
+	ld [hl], b
+.skip
+	pop af
 	pop hl
-	; A "<NULL>" character in a printed string
-	; displays an error message with the current value
-	; of hSpriteIndexOrTextID in decimal format.
-	; This is a debugging leftover.
-	ld de, TextIDErrorText
-	dec de
+	pop bc
 	ret
-
-TextIDErrorText:: ; "[hSpriteIndexOrTextID] ERROR."
-	text_far _TextIDErrorText
-	text_end
 
 MACRO print_name
 	push de
@@ -177,14 +188,14 @@ PlaceCommandCharacter::
 	inc de
 	jp PlaceNextChar
 
-TMCharText::      db "TM@"
-TrainerCharText:: db "TRAINER@"
-PCCharText::      db "PC@"
-RocketCharText::  db "ROCKET@"
-PlacePOKeText::   db "POKé@"
+TMCharText::      db "わざマシン@"
+TrainerCharText:: db "トレーナー@"
+PCCharText::      db "パソコン@"
+RocketCharText::  db "ロケットだん@"
+PlacePOKeText::   db "ポケ@"
 SixDotsCharText:: db "……@"
-EnemyText::       db "Enemy @"
-PlacePKMNText::   db "<PK><MN>@"
+EnemyText::       db "てきの　@"
+PlacePKMNText::   db "ポケモン@"
 
 ContText::
 	push de

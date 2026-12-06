@@ -266,10 +266,10 @@ PrintPlayTime:
 	jp PrintNumber
 
 SaveScreenInfoText:
-	db   "PLAYER"
-	next "BADGES    "
-	next "#DEX    "
-	next "TIME@"
+	db   "しゅじんこう"
+	next "バッジ　　　　　"
+	next "ずかん　　　"
+	next "プレイじかん@"
 
 DisplayOptionMenu:
 	callfar DisplayOptionMenu_

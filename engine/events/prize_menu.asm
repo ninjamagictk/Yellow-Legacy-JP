@@ -143,7 +143,7 @@ GetPrizeMenuId:
 	jp PrintBCDNumber
 
 NoThanksText:
-	db "NO THANKS@"
+	db "いらない@"
 
 INCLUDE "data/events/prizes.asm"
 
@@ -165,7 +165,7 @@ PrintPrizePrice:
 	ret
 
 .CoinString:
-	db "COIN@"
+	db "コイン@"
 
 .SixSpacesString:
 	db "      @"

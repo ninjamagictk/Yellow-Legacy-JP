@@ -10,6 +10,7 @@ SECTION "rst8", ROM0[$0008]
 ; 日本語化: 濁点・半濁点付きの文字 ($05-$48) を、元のかな + 1行上の ﾞ/ﾟ に分けて描く。
 ; PlaceNextChar から rst $08 で呼ばれる。入力 a = 文字、hl = 描画先。
 ; 出力 a = 実際に描く文字。範囲外の文字はそのまま返す。$0008-$0037 に収めること。
+; 濁点そのものの書き込みは PlaceDakutenMark (home/text.asm) が行う。
 PlaceDakuten::
 	cp $49
 	ret nc
@@ -25,19 +26,7 @@ PlaceDakuten::
 .katakana
 	add $80 ; カタカナ: $05-$1c -> $85-$9c
 .place
-	push hl
-	push af
-	ld a, l
-	sub SCREEN_WIDTH
-	ld l, a
-	jr nc, .no_borrow
-	dec h
-.no_borrow
-	ld [hl], b
-	pop af
-	pop hl
-	pop bc
-	ret
+	jp PlaceDakutenMark ; home/text.asm
 
 .handakuten
 	ld b, "ﾟ"

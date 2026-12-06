@@ -90,11 +90,11 @@ TextSpeedStringsPointerTable:
 	dw SlowText
 
 FastText:
-	db "FAST@"
+	db "はやい@"
 MidText:
-	db "MID @"
+	db "ふつう@"
 SlowText:
-	db "SLOW@"
+	db "おそい@"
 
 GetTextSpeed:
 	ld a, [wOptions]
@@ -147,9 +147,9 @@ AnimationOptionStringsPointerTable:
 	dw AnimationOffText
 
 AnimationOnText:
-	db "ON @"
+	db "オン@"
 AnimationOffText:
-	db "OFF@"
+	db "オフ@"
 
 OptionsMenu_BattleStyle:
 	ldh a, [hJoy5]
@@ -183,9 +183,9 @@ BattleStyleOptionStringsPointerTable:
 	dw BattleStyleSetText
 
 BattleStyleShiftText:
-	db "SHIFT@"
+	db "いれかえ@"
 BattleStyleSetText:
-	db "SET  @"
+	db "かちぬき@"
 
 OptionsMenu_SpeakerSettings:
 	ld a, [wOptions]
@@ -237,13 +237,13 @@ SpeakerOptionStringsPointerTable:
 	dw Earphone3SoundText
 
 MonoSoundText:
-	db "MONO     @"
+	db "モノラル　　　　@"
 Earphone1SoundText:
-	db "EARPHONE1@"
+	db "イヤホン１　　　@"
 Earphone2SoundText:
-	db "EARPHONE2@"
+	db "イヤホン２　　　@"
 Earphone3SoundText:
-	db "EARPHONE3@"
+	db "イヤホン３　　　@"
 
 OptionsMenu_GBPrinterBrightness:
 	call Func_41e7b
@@ -294,15 +294,15 @@ GBPrinterOptionStringsPointerTable:
 	dw DarkestPrintText
 
 LightestPrintText:
-	db "LIGHTEST@"
+	db "とてもうすい@"
 LighterPrintText:
-	db "LIGHTER @"
+	db "うすい　　　@"
 NormalPrintText:
-	db "NORMAL  @"
+	db "ふつう　　　@"
 DarkerPrintText:
-	db "DARKER  @"
+	db "こい　　　　@"
 DarkestPrintText:
-	db "DARKEST @"
+	db "とてもこい　@"
 
 Func_41e7b:
 	ld a, [wPrinterSettings]
@@ -440,4 +440,4 @@ AllOptionsText:
 	next "PRINT:@"
 
 OptionMenuCancelText:
-	db "CANCEL@"
+	db "キャンセル@"

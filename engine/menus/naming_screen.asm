@@ -467,13 +467,13 @@ PrintNamingText:
 	jp PlaceString
 
 YourTextString:
-	db "YOUR @"
+	db "あなたの　@"
 
 RivalsTextString:
-	db "RIVAL's @"
+	db "ライバルの　@"
 
 NameTextString:
-	db "NAME?@"
+	db "なまえ？@"
 
 NicknameTextString:
-	db "NICKNAME?@"
+	db "ニックネーム？@"
