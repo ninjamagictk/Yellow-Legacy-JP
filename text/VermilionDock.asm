@@ -3,13 +3,12 @@ _VermilionDockUnusedText::
 	done
 
 _VermilionDockTruckText::
-	text "Sounds like"
-	line "something is"
-	cont "under here,"
+	text "したに　なにか"
+	line "いるような　おとが"
+	cont "する。"
 
-	para "I should take a"
-	line "look."
+	para "のぞいて　みよう。"
 
-	para "Oh, it's just a"
-	line "DITTO."
+	para "なんだ　ただの"
+	line "メタモンか。"
 	done

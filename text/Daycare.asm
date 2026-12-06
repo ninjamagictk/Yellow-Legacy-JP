@@ -1,97 +1,103 @@
 _DaycareGentlemanIntroText::
-	text "I run a DAYCARE."
-	line "Would you like me"
-	cont "to raise one of"
-	cont "your #MON?"
+	text "わしは"
+	line "そだてやを　しておる。"
+
+	para "おまえさんの"
+	line "ポケモンを　1ぴき"
+	cont "そだてて　やろうか？"
 	done
 
 _DaycareGentlemanWhichMonText::
-	text "Which #MON"
-	line "should I raise?"
+	text "どの　ポケモンを"
+	line "そだてるかね？"
 	prompt
 
 _DaycareGentlemanWillLookAfterMonText::
-	text "Fine, I'll look"
-	line "after @"
+	text "よし　しばらく"
+	line "@"
 	text_ram wcd6d
-	text_start
-	cont "for a while."
+	text "を"
+	cont "あずかろう。"
 	prompt
 
 _DaycareGentlemanComeSeeMeInAWhileText::
-	text "Come see me in"
-	line "a while."
+	text "しばらく　したら"
+	line "また　おいで。"
 	done
 
 _DaycareGentlemanMonHasGrownText::
-	text "Your @"
+	text "おまえさんの"
+	line "@"
 	text_ram wcd6d
-	text_start
-	line "has grown a lot!"
+	text "は"
+	cont "ずいぶん　せいちょう"
+	cont "したぞ！"
 
-	para "By level, it's"
-	line "grown by @"
+	para "レベルが　@"
 	text_decimal wDayCareNumLevelsGrown, 1, 3
-	text "!"
+	text "も"
+	line "あがったんじゃ！"
 
-	para "Aren't I great?"
+	para "わしは　すごいじゃろ？"
 	prompt
 
 _DaycareGentlemanOweMoneyText::
-	text "You owe me ¥@"
+	text "ひきとりには　@"
 	text_bcd wDayCareTotalCost, 2 | LEADING_ZEROES | LEFT_ALIGN
-	text_start
-	line "for the return"
-	cont "of this #MON."
+	text "円"
+	line "いただくよ。"
 	done
 
 _DaycareGentlemanGotMonBackText::
-	text "<PLAYER> got"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wDayCareMonName
-	text " back!"
+	text "を"
+	cont "ひきとった！"
 	done
 
 _DaycareGentlemanMonNeedsMoreTimeText::
-	text "Back already?"
-	line "Your @"
+	text "もう　きたのかね？"
+	line "@"
 	text_ram wcd6d
-	text_start
-	cont "needs some more"
-	cont "time with me."
+	text "は"
+	cont "もう　すこし"
+	cont "あずかって　おきたいの。"
 	prompt
 
 _DaycareGentlemanAllRightThenText::
-	text "All right then,"
+	text "それじゃ"
 	line "@"
 	text_end
 
 _DaycareGentlemanComeAgainText::
-	text "Come again."
+	text "また　おいで。"
 	done
 
 _DaycareGentlemanNoRoomForMonText::
-	text "You have no room"
-	line "for this #MON!"
+	text "ポケモンを　つれて"
+	line "いく　よゆうが"
+	cont "ないようじゃな！"
 	done
 
 _DaycareGentlemanOnlyHaveOneMonText::
-	text "You only have one"
-	line "#MON with you."
+	text "てもちの　ポケモンが"
+	line "1ぴき　だけでは"
+	cont "あずかれんよ。"
 	done
 
 _DaycareGentlemanCantAcceptMonWithHMText::
-	text "I can't accept a"
-	line "#MON that"
-	cont "knows an HM move."
+	text "ひでんわざを"
+	line "おぼえた　ポケモンは"
+	cont "あずかれんよ。"
 	done
 
 _DaycareGentlemanHeresYourMonText::
-	text "Thank you! Here's"
-	line "your #MON!"
+	text "ありがとう！"
+	line "ポケモンを　かえすよ！"
 	prompt
 
 _DaycareGentlemanNotEnoughMoneyText::
-	text "Hey, you don't"
-	line "have enough ¥!"
+	text "おいおい"
+	line "おかねが　たりんぞ！"
 	done

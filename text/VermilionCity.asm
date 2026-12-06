@@ -1,209 +1,217 @@
 _VermilionCityBeautyText::
-	text "We're careful"
-	line "about pollution!"
+	text "この　まちは"
+	line "おせんに　きを"
+	cont "つけているの！"
 
-	para "We've heard GRIMER"
-	line "multiplies in"
-	cont "toxic sludge!"
+	para "ベトベターは"
+	line "ヘドロの　なかで"
+	cont "ふえるんですって！"
 	done
 
 _VermilionCityGambler1DidYouSeeText::
-	text "Did you see S.S."
-	line "ANNE moored in"
-	cont "the harbor?"
+	text "みなとに　とまってる"
+	line "サントアンヌごうを"
+	cont "みたかい？"
 	done
 
 _VermilionCityGambler1SSAnneDepartedText::
-	text "So, S.S.ANNE has"
-	line "departed!"
+	text "サントアンヌごうは"
+	line "しゅっこう　しちまった！"
 
-	para "She'll be back in"
-	line "about a year."
+	para "つぎに　くるのは"
+	line "1ねんごだな。"
 	done
 
 _VermilionCitySailor1WelcomeToSSAnneText::
-	text "Welcome to S.S."
-	line "ANNE!"
+	text "サントアンヌごうへ"
+	line "ようこそ！"
 	done
 
 _VermilionCitySailor1DoYouHaveATicketText::
-	text "Welcome to S.S."
-	line "ANNE!"
+	text "サントアンヌごうへ"
+	line "ようこそ！"
 
-	para "Excuse me, do you"
-	line "have a ticket?"
+	para "しつれいですが"
+	line "チケットは"
+	cont "おもちですか？"
 	prompt
 
 _VermilionCitySailor1FlashedTicketText::
-	text "<PLAYER> flashed"
-	line "the S.S.TICKET!"
+	text "<PLAYER>は"
+	line "ふねのチケットを"
+	cont "みせた！"
 
-	para "Great! Welcome to"
-	line "S.S.ANNE!"
+	para "けっこうです！"
+	line "サントアンヌごうへ"
+	cont "ようこそ！"
 	done
 
 _VermilionCitySailor1YouNeedATicketText::
-	text "<PLAYER> doesn't"
-	line "have the needed"
-	cont "S.S.TICKET."
+	text "<PLAYER>は"
+	line "ふねのチケットを"
+	cont "もっていない。"
 
-	para "Sorry!"
+	para "もうしわけ"
+	line "ありません！"
 
-	para "You need a ticket"
-	line "to get aboard."
+	para "のるには　チケットが"
+	line "ひつようです。"
 	done
 
 _VermilionCitySailor1ShipSetSailText::
-	text "The ship set sail."
+	text "ふねは　しゅっこう"
+	line "しました。"
 	done
 
 _VermilionCityGambler2Text::
-	text "I'm putting up a"
-	line "building on this"
-	cont "plot of land."
+	text "この　とちに"
+	line "たてものを"
+	cont "たてるんだ。"
 
-	para "My #MON is"
-	line "tamping the land."
+	para "いまは　おれの"
+	line "ポケモンが"
+	cont "じならし　ちゅうさ。"
 	done
 
 _VermilionCityMachopText::
-	text "MACHOP: Guoh!"
-	line "Gogogoh!@"
+	text "ワンリキー『グオッ！"
+	line "ゴゴゴッ！』@"
 	text_end
 
 _VermilionCityMachopStompingTheLandFlatText::
 	text_start
-	para "A MACHOP is"
-	line "stomping the land"
-	cont "flat."
+	para "ワンリキーが"
+	line "じめんを　ふみかためて"
+	cont "いる。"
 	done
 
 _VermilionCitySailor2Text::
-	text "S.S.ANNE is a"
-	line "famous luxury"
-	cont "cruise ship."
+	text "サントアンヌごうは"
+	line "ゆうめいな"
+	cont "ごうかきゃくせんだ。"
 
-	para "We visit VERMILION"
-	line "once a year."
+	para "クチバには"
+	line "1ねんに　1かい"
+	cont "よるんだよ。"
 	done
 
 _OfficerJennyText1::
-	text "I just caught a"
-	line "SQUIRTLE that was"
-	cont "always getting"
-	cont "into mischief."
+	text "いつも　いたずら"
+	line "ばかり　していた"
+	cont "ゼニガメを"
+	cont "つかまえたの。"
 
-	para "I think it needs a"
-	line "good trainer to"
-	cont "set it straight."
+	para "いい　トレーナーに"
+	line "しつけて　もらうのが"
+	cont "いちばん　なんだけど。"
 	done
 
 _OfficerJennyText2::
-	text "You have the"
-	line "THUNDERBADGE!?"
+	text "オレンジバッジを"
+	line "もってるの！？"
 
-	para "You must be a"
-	line "good trainer!"
+	para "それなら　うでの"
+	line "いい　トレーナーね！"
 
-	para "I just caught a"
-	line "SQUIRTLE that was"
-	cont "always getting"
-	cont "into mischief."
+	para "いつも　いたずら"
+	line "ばかり　していた"
+	cont "ゼニガメを"
+	cont "つかまえたの。"
 
-	para "Would you take"
-	line "good care of it?"
+	para "あなたが"
+	line "そだてて　くれない？"
 	done
 
 _OfficerJennyText3::
-	text "OK! Please treat"
-	line "SQUIRTLE right!@"
+	text "よかった！"
+	line "ゼニガメを　よろしくね！@"
 	text_end
 
 _OfficerJennyText4::
-	text "Oh... What am I"
-	line "to do now?"
+	text "そう⋯"
+	line "どうしようかしら？"
 	done
 
 _OfficerJennyText5::
-	text "How is SQUIRTLE"
-	line "doing?"
+	text "ゼニガメは"
+	line "げんきに　してる？"
 	done
 
 _JennyBattleText::
-	text "As a CHAMPION,"
-	line "you've grown"
-	cont "strong."
+	text "チャンピオンに　なって"
+	line "ずいぶん"
+	cont "つよく　なったわね。"
 
-	para "And so has that"
-	line "SQUIRTLE I gave"
-	cont "you."
+	para "わたしが　あずけた"
+	line "ゼニガメも。"
 
-	para "I wonder how"
-	line "strong?"
+	para "どれくらい"
+	line "つよく　なったのかしら？"
 
-	para "Can I test your"
-	line "strength in a"
-	cont "battle?"
+	para "しょうぶで"
+	line "たしかめさせて"
+	cont "くれない？"
 	done
 
 _JennyRefusedText::
-	text "Oh, that's too"
-	line "bad. Maybe"
-	cont "another time."
+	text "あら　ざんねん。"
+	line "また　こんどね。"
 	done
 
 _JennyAcceptedText::
-	text "I knew you"
-	line "wouldn't back"
-	cont "down!"
+	text "あなたなら"
+	line "にげないと"
+	cont "おもってたわ！"
 	done
 
 _JennyAfterBattleText::
-    text "Incredible!"
+	text "すごいわ！"
 
-	para "You and SQUIRTLE"
-	line "are unstoppable!"
+	para "あなたと　ゼニガメは"
+	line "むてきね！"
 
-	para "Keep up the"
-	line "great work,"
-	cont "CHAMPION!"
-    done
+	para "これからも"
+	line "がんばってね"
+	cont "チャンピオン！"
+	done
 
 _VermilionCitySignText::
-	text "VERMILION CITY"
-	line "The Port of"
-	cont "Exquisite Sunsets"
+	text "クチバシティ"
+	line "うつくしい　ゆうひの"
+	cont "みなとまち"
 	done
 
 _VermilionCityNoticeSignText::
-	text "NOTICE!"
+	text "おしらせ！"
 
-	para "ROUTE 12 may be"
-	line "blocked off by a"
-	cont "sleeping #MON."
+	para "12ばんどうろは"
+	line "ねむっている　ポケモンで"
+	cont "とおれない　ことが"
+	cont "あります。"
 
-	para "Detour through"
-	line "ROCK TUNNEL to"
-	cont "LAVENDER TOWN."
+	para "シオンタウンへは"
+	line "イワヤマトンネルを"
+	cont "とおって　ください。"
 
-	para "VERMILION POLICE"
+	para "クチバけいさつ"
 	done
 
 _VermilionCityPokemonFanClubSignText::
-	text "#MON FAN CLUB"
-	line "All #MON fans"
-	cont "welcome!"
+	text "ポケモン"
+	line "だいすきクラブ"
+	cont "ポケモンファンなら"
+	cont "だれでも　かんげい！"
 	done
 
 _VermilionCityGymSignText::
-	text "VERMILION CITY"
-	line "#MON GYM"
-	cont "LEADER: LT.SURGE"
+	text "クチバシティ"
+	line "ポケモンジム"
+	cont "リーダー　マチス"
 
-	para "The Lightning "
-	line "American!"
+	para "いなずま"
+	line "アメリカン！"
 	done
 
 _VermilionCityHarborSignText::
-	text "VERMILION HARBOR"
+	text "クチバこう"
 	done

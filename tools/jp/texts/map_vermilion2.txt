@@ -1,0 +1,446 @@
+# クチバシティの建物
+@@ text/VermilionDock.asm
+_VermilionDockTruckText::
+	text "したに　なにか"
+	line "いるような　おとが"
+	cont "する。"
+
+	para "のぞいて　みよう。"
+
+	para "なんだ　ただの"
+	line "メタモンか。"
+	done
+
+@@ text/VermilionGym.asm
+_VermilionGymLTSurgePreBattleText::
+	text "きをつけ！"
+	line "クチバジムへ　ようこそ！"
+
+	para "ヘイ　みてみろ！"
+	line "ちびっこの"
+	cont "ちょうせんしゃだ！"
+
+	para "ハハハ！"
+	line "そんな　ちっぽけな"
+	cont "ちからで　ミーに"
+	cont "いどむとは"
+	cont "いい　どきょうだ！"
+
+	para "ポケモンバトルは"
+	line "せんそうだ！"
+	cont "おしえてやるぜ"
+	cont "シビリアン！"
+
+	para "しびれさせて"
+	line "こうさん　させてやる！"
+	done
+
+_VermilionGymLTSurgePostBattleAdviceText::
+	text "ひとつ　アドバイスだ"
+	line "キッド！"
+
+	para "でんきは"
+	line "たしかに　つよい！"
+
+	para "だが　じめんタイプの"
+	line "ポケモンには"
+	cont "まったく　きかない！"
+	done
+
+_VermilionGymRematchPreBattle1Text::
+	text "チャンピオン　だと？"
+	line "ミーも　パワーアップ"
+	cont "したぜ！"
+
+	para "みたことも　ない"
+	line "でんげきを"
+	cont "あびせて　やる！"
+
+	para "げんじつの　きびしさを"
+	line "あじわう　かくごは"
+	cont "いいか　チャンプ？"
+	done
+
+_VermilionGymPreRematchBattle2Text::
+	text "そのいきだ！"
+
+	para "てかげん　なしだ！"
+	done
+
+_VermilionGymRematchPostBattleText::
+	text "ユーの　チームの"
+	line "しびれる　ような"
+	cont "つよさ⋯"
+
+	para "ほんものだ！"
+
+	para "また　じつりょくを"
+	line "しょうめい　したな"
+	cont "チャンピオン。"
+
+	para "つぎまで"
+	line "じゅうでん　しておけよ！"
+	done
+
+_VermilionGymLTSurgeThunderBadgeInfoText::
+	text "オレンジバッジは"
+	line "ポケモンの　ぼうぎょを"
+	cont "あげるぞ！"
+
+	para "それに　そらをとぶが"
+	line "いつでも"
+	cont "つかえるように　なる！"
+
+	para "ユーは　たいした"
+	line "やつだ！"
+	cont "これも　もっていけ！"
+	done
+
+_VermilionGymLTSurgeReceivedTM24Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_TM24ExplanationText::
+	text_start
+
+	para "わざマシン24は"
+	line "10まんボルト！"
+
+	para "でんきの　ポケモンに"
+	line "おしえて　やれ！"
+	done
+
+_VermilionGymLTSurgeTM24NoRoomText::
+	text "ヘイ　キッド！"
+	line "にもつを　かたづけろ！"
+	done
+
+_VermilionGymLTSurgeReceivedThunderBadgeText::
+	text "ワオ！"
+
+	para "ユーは　ほんものだ"
+	line "キッド！"
+
+	para "よし　この"
+	line "オレンジバッジを"
+	cont "うけとれ！"
+	prompt
+
+_VermilionGymGentlemanBattleText::
+	text "ぐんたい　じだい"
+	line "マチスは　わたしの"
+	cont "きびしい　じょうかん"
+	cont "だった！"
+	done
+
+_VermilionGymGentlemanEndBattleText::
+	text "まいった！"
+	line "きみは　つよい！"
+	prompt
+
+_VermilionGymGentlemanAfterBattleText::
+	text "とびらが"
+	line "ひらかないって？"
+
+	para "マチスは　むかしから"
+	line "ようじんぶかいのだ！"
+	done
+
+_VermilionGymSuperNerdBattleText::
+	text "ぼくは　けいりょう"
+	line "きゅう　だけど"
+	cont "でんきには"
+	cont "つよいんだ！"
+	done
+
+_VermilionGymSuperNerdEndBattleText::
+	text "こげた！"
+	prompt
+
+_VermilionGymSuperNerdAfterBattleText::
+	text "わかった　はなすよ！"
+
+	para "マチスは　とびらの"
+	line "スイッチを　なにかの"
+	cont "なかに　かくしたって！"
+	done
+
+_VermilionGymSailorBattleText::
+	text "ここは　こどもの"
+	line "くる　ところじゃない！"
+	done
+
+_VermilionGymSailorEndBattleText::
+	text "うわっ！"
+	line "おどろいた！"
+	prompt
+
+_VermilionGymSailorAfterBattleText::
+	text "マチスは　ロックを"
+	line "ふたつ　かけている！"
+	cont "ヒントを　やろう！"
+
+	para "1つめの　ロックを"
+	line "はずしたら"
+	cont "2つめは　すぐ"
+	cont "となりに　あるぞ！"
+	done
+
+_VermilionGymGymGuideChampInMakingText::
+	text "よっ！　みらいの"
+	line "チャンピオン！"
+
+	para "マチスは"
+	line "ポケモンを　1ぴき"
+	cont "しか　つかわない"
+	cont "ことで　ゆうめいだ！"
+
+	para "その　おかげで"
+	line "エースは"
+	cont "とんでもなく"
+	cont "つよく　なってる！"
+
+	para "とりや　みずの"
+	line "ポケモンは　あぶない！"
+	cont "でも　それだけじゃ"
+	cont "ないぜ！"
+
+	para "マチスは　ポケモンに"
+	line "つよい　みずの"
+	cont "わざも"
+	cont "おしえてるんだ。"
+
+	para "1ぴきだけで"
+	line "たちむかうのは"
+	cont "むずかしいぞ！"
+
+	para "チームワークが"
+	line "しょうりの　かぎだ！"
+	done
+
+_VermilionGymGymGuideBeatLTSurgeText::
+	text "ふう！"
+	line "しびれる　しあい"
+	cont "だったな！"
+	done
+
+@@ text/VermilionMart.asm
+_VermilionMartCooltrainerMText::
+	text "ポケモンを　はんざいに"
+	line "つかう　わるい"
+	cont "ひとたちが　いる。"
+
+	para "ロケットだんは"
+	line "めずらしい　ポケモンを"
+	cont "みつばい　している。"
+
+	para "にんきが　ない"
+	line "やくに　たたない　と"
+	cont "おもった　ポケモンは"
+	cont "すてて　しまうんだ。"
+	done
+
+_VermilionMartCooltrainerFText::
+	text "ポケモンが"
+	line "いいこに　なるか"
+	cont "わるいこに　なるかは"
+	cont "トレーナーしだいよ。"
+	done
+
+@@ text/VermilionOldRodHouse.asm
+_VermilionGoodRodHouseFishingGuruText::
+	text "わしは"
+	line "つりめいじんの"
+	cont "あにじゃ！"
+
+	para "わしは　とにかく"
+	line "つりが　だいすきじゃ！"
+
+	para "おまえさんは"
+	line "つりは　すきか？"
+	done
+
+_VermilionGoodRodHouseFishingGuruReceivedGoodRodText::
+	text "そうか！"
+	line "きにいった！"
+
+	para "これで　つりを"
+	line "たのしむが　よい！"
+
+	para "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_VermilionGoodRodHouseFishingGuruThatsSoDisappointingText::
+	text "そうか⋯"
+	line "ざんねんじゃのう⋯"
+	done
+
+_VermilionGoodRodHouseFishingGuruHowAreTheFishText::
+	text "おお"
+	line "<PLAYER>！"
+
+	para "さかなは"
+	line "つれとるか？"
+	done
+
+_VermilionGoodRodHouseFishingGuruNoRoomText::
+	text "なんと！"
+
+	para "わしの　プレゼントが"
+	line "はいらんでは　ないか！"
+	done
+
+@@ text/VermilionPidgeyHouse.asm
+_VermilionPidgeyHouseYoungsterText::
+	text "ポッポに"
+	line "きたの　ヤマブキまで"
+	cont "てがみを"
+	cont "とどけて　もらうんだ！"
+	done
+
+_VermilionPidgeyHousePidgeyText::
+	text "ポッポ『クルックー！』@"
+	text_end
+
+_VermilionPidgeyHouseLetterText::
+	text "ピッピちゃんへ"
+	line "はやく　あいたいな。"
+
+	para "ヤマブキは"
+	line "ロケットだんの　せいで"
+	cont "たいへんみたいね。"
+
+	para "クチバは"
+	line "へいわ　みたい。"
+	done
+
+@@ text/VermilionPokecenter.asm
+_VermilionPokecenterFishingGuruText::
+	text "おなじ　レベルでも"
+	line "ポケモンの　つよさは"
+	cont "ずいぶん　ちがう。"
+
+	para "トレーナーが"
+	line "そだてた　ポケモンは"
+	cont "やせいより　つよいのだ。"
+	done
+
+_VermilionPokecenterSailorText::
+	text "ポケモンが"
+	line "どくに　やられてた！"
+	cont "あるいてる　うちに"
+	cont "たおれちゃった！"
+	done
+
+@@ text/Daycare.asm
+_DaycareGentlemanIntroText::
+	text "わしは"
+	line "そだてやを　しておる。"
+
+	para "おまえさんの"
+	line "ポケモンを　1ぴき"
+	cont "そだてて　やろうか？"
+	done
+
+_DaycareGentlemanWhichMonText::
+	text "どの　ポケモンを"
+	line "そだてるかね？"
+	prompt
+
+_DaycareGentlemanWillLookAfterMonText::
+	text "よし　しばらく"
+	line "@"
+	text_ram wcd6d
+	text "を"
+	cont "あずかろう。"
+	prompt
+
+_DaycareGentlemanComeSeeMeInAWhileText::
+	text "しばらく　したら"
+	line "また　おいで。"
+	done
+
+_DaycareGentlemanMonHasGrownText::
+	text "おまえさんの"
+	line "@"
+	text_ram wcd6d
+	text "は"
+	cont "ずいぶん　せいちょう"
+	cont "したぞ！"
+
+	para "レベルが　@"
+	text_decimal wDayCareNumLevelsGrown, 1, 3
+	text "も"
+	line "あがったんじゃ！"
+
+	para "わしは　すごいじゃろ？"
+	prompt
+
+_DaycareGentlemanOweMoneyText::
+	text "ひきとりには　@"
+	text_bcd wDayCareTotalCost, 2 | LEADING_ZEROES | LEFT_ALIGN
+	text "円"
+	line "いただくよ。"
+	done
+
+_DaycareGentlemanGotMonBackText::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wDayCareMonName
+	text "を"
+	cont "ひきとった！"
+	done
+
+_DaycareGentlemanMonNeedsMoreTimeText::
+	text "もう　きたのかね？"
+	line "@"
+	text_ram wcd6d
+	text "は"
+	cont "もう　すこし"
+	cont "あずかって　おきたいの。"
+	prompt
+
+_DaycareGentlemanAllRightThenText::
+	text "それじゃ"
+	line "@"
+	text_end
+
+_DaycareGentlemanComeAgainText::
+	text "また　おいで。"
+	done
+
+_DaycareGentlemanNoRoomForMonText::
+	text "ポケモンを　つれて"
+	line "いく　よゆうが"
+	cont "ないようじゃな！"
+	done
+
+_DaycareGentlemanOnlyHaveOneMonText::
+	text "てもちの　ポケモンが"
+	line "1ぴき　だけでは"
+	cont "あずかれんよ。"
+	done
+
+_DaycareGentlemanCantAcceptMonWithHMText::
+	text "ひでんわざを"
+	line "おぼえた　ポケモンは"
+	cont "あずかれんよ。"
+	done
+
+_DaycareGentlemanHeresYourMonText::
+	text "ありがとう！"
+	line "ポケモンを　かえすよ！"
+	prompt
+
+_DaycareGentlemanNotEnoughMoneyText::
+	text "おいおい"
+	line "おかねが　たりんぞ！"
+	done

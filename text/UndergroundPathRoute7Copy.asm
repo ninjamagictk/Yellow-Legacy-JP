@@ -1,35 +1,34 @@
 _UndergroundPathRoute7CopyUnusedGirlText::
-	text "I want to shop at"
-	line "the dept. store"
-	cont "in CELADON but..."
+	text "タマムシの　デパートで"
+	line "かいもの　したいけど⋯"
 
-	para "There are so many"
-	line "rough looking"
-	cont "people there."
+	para "あそこには"
+	line "こわそうな　ひとが"
+	cont "たくさん　いるの。"
 	done
 
 _UndergroundPathRoute7CopyUnusedTeamRocketHadAHideoutText::
-	text "TEAM ROCKET had a"
-	line "secret hideout in"
-	cont "CELADON CITY?"
+	text "タマムシシティに"
+	line "ロケットだんの"
+	cont "アジトが"
+	cont "あったんだって？"
 	done
 
 _UndergroundPathRoute7CopyUnusedMiddleAgedManText::
-	text "You're here to"
-	line "shop in CELADON?"
+	text "タマムシに"
+	line "かいものかい？"
 
-	para "Just step outside"
-	line "and head west!"
+	para "そとに　でて"
+	line "にしへ　いけば　すぐさ！"
 	done
 
 _UndergroundPathRoute7CopyUnusedGoesUnderSaffronText::
-	text "The UNDERGROUND"
-	line "PATH goes beneath"
-	cont "SAFFRON and leads"
-	cont "to LAVENDER."
+	text "ちかつうろは"
+	line "ヤマブキの　したを"
+	cont "とおって"
+	cont "シオンに　つづいてる。"
 
-	para "If you're heading"
-	line "to CERULEAN, go"
-	cont "to the building"
-	cont "across the road."
+	para "ハナダに　いくなら"
+	line "みちの　むこうの"
+	cont "たてものだよ。"
 	done

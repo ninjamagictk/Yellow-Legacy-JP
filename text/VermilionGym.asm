@@ -1,213 +1,215 @@
 _VermilionGymLTSurgePreBattleText::
-	text "Ten-hut! Welcome"
-	line "to VERMILION GYM!"
+	text "きをつけ！"
+	line "クチバジムへ　ようこそ！"
 
-	para "Will you look at"
-	line "that, a pint-size"
-	cont "challenger!"
+	para "ヘイ　みてみろ！"
+	line "ちびっこの"
+	cont "ちょうせんしゃだ！"
 
-	para "Hahaha! You've got"
-	line "big and brassy"
-	cont "nerves to take me"
-	cont "on with your puny"
-	cont "power!"
+	para "ハハハ！"
+	line "そんな　ちっぽけな"
+	cont "ちからで　ミーに"
+	cont "いどむとは"
+	cont "いい　どきょうだ！"
 
-	para "A #MON battle"
-	line "is war! I'll show"
-	cont "you, civilian!"
+	para "ポケモンバトルは"
+	line "せんそうだ！"
+	cont "おしえてやるぜ"
+	cont "シビリアン！"
 
-	para "I'll shock you"
-	line "into surrender!"
+	para "しびれさせて"
+	line "こうさん　させてやる！"
 	done
 
 _VermilionGymLTSurgePostBattleAdviceText::
-	text "A little word of"
-	line "advice, kid!"
+	text "ひとつ　アドバイスだ"
+	line "キッド！"
 
-	para "Electricity is"
-	line "sure powerful!"
+	para "でんきは"
+	line "たしかに　つよい！"
 
-	para "But, it's useless"
-	line "against ground-"
-	cont "type #MON!"
+	para "だが　じめんタイプの"
+	line "ポケモンには"
+	cont "まったく　きかない！"
 	done
 
 _VermilionGymRematchPreBattle1Text::
-	text "CHAMPION, huh?"
-	line "I've powered up!"
+	text "チャンピオン　だと？"
+	line "ミーも　パワーアップ"
+	cont "したぜ！"
 
-    para "This'll be a"
-	line "surge of power"
-	cont "you've never"
-	cont "seen before!"
+	para "みたことも　ない"
+	line "でんげきを"
+	cont "あびせて　やる！"
 
-	para "Care for a jolt"
-	line "of reality,"
-	cont "CHAMP?"
+	para "げんじつの　きびしさを"
+	line "あじわう　かくごは"
+	cont "いいか　チャンプ？"
 	done
 
 _VermilionGymPreRematchBattle2Text::
-	text "That's the"
-	line "spirit!"
-	
-	para "No holding back!"
+	text "そのいきだ！"
+
+	para "てかげん　なしだ！"
 	done
 
 _VermilionGymRematchPostBattleText::
-	text "Your team's"
-	line "electrifying"
-	cont "strength..."
+	text "ユーの　チームの"
+	line "しびれる　ような"
+	cont "つよさ⋯"
 
-	para "You're the real"
-	line "deal!"
+	para "ほんものだ！"
 
-	para "You've proven"
-	line "yourself again,"
-	cont "CHAMPION."
+	para "また　じつりょくを"
+	line "しょうめい　したな"
+	cont "チャンピオン。"
 
-	para "Until next time,"
-    line "stay charged!"
+	para "つぎまで"
+	line "じゅうでん　しておけよ！"
 	done
 
 _VermilionGymLTSurgeThunderBadgeInfoText::
-	text "The THUNDERBADGE"
-	line "cranks up your"
-	cont "#MON's DEFENSE!"
+	text "オレンジバッジは"
+	line "ポケモンの　ぼうぎょを"
+	cont "あげるぞ！"
 
-	para "It also lets your"
-	line "#MON FLY any-"
-	cont "time, kid!"
+	para "それに　そらをとぶが"
+	line "いつでも"
+	cont "つかえるように　なる！"
 
-	para "You're special,"
-	line "kid! Take this!"
+	para "ユーは　たいした"
+	line "やつだ！"
+	cont "これも　もっていけ！"
 	done
 
 _VermilionGymLTSurgeReceivedTM24Text::
-	text "<PLAYER> received "
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _TM24ExplanationText::
 	text_start
 
-	para "TM24 contains"
-	line "THUNDERBOLT!"
+	para "わざマシン24は"
+	line "10まんボルト！"
 
-	para "Teach it to an"
-	line "electric #MON!"
+	para "でんきの　ポケモンに"
+	line "おしえて　やれ！"
 	done
 
 _VermilionGymLTSurgeTM24NoRoomText::
-	text "Yo kid, make room"
-	line "in your pack!"
+	text "ヘイ　キッド！"
+	line "にもつを　かたづけろ！"
 	done
 
 _VermilionGymLTSurgeReceivedThunderBadgeText::
-	text "Whoa!"
+	text "ワオ！"
 
-	para "You're the real"
-	line "deal, kid!"
+	para "ユーは　ほんものだ"
+	line "キッド！"
 
-	para "Fine then, take"
-	line "the THUNDERBADGE!"
+	para "よし　この"
+	line "オレンジバッジを"
+	cont "うけとれ！"
 	prompt
 
 _VermilionGymGentlemanBattleText::
-	text "When I was in the"
-	line "Army, LT.SURGE"
-	cont "was my strict CO!"
+	text "ぐんたい　じだい"
+	line "マチスは　わたしの"
+	cont "きびしい　じょうかん"
+	cont "だった！"
 	done
 
 _VermilionGymGentlemanEndBattleText::
-	text "Stop!"
-	line "You're very good!"
+	text "まいった！"
+	line "きみは　つよい！"
 	prompt
 
 _VermilionGymGentlemanAfterBattleText::
-	text "The door won't"
-	line "open?"
+	text "とびらが"
+	line "ひらかないって？"
 
-	para "LT.SURGE always"
-	line "was cautious!"
+	para "マチスは　むかしから"
+	line "ようじんぶかいのだ！"
 	done
 
 _VermilionGymSuperNerdBattleText::
-	text "I'm a lightweight,"
-	line "but I'm good with"
-	cont "electricity!"
+	text "ぼくは　けいりょう"
+	line "きゅう　だけど"
+	cont "でんきには"
+	cont "つよいんだ！"
 	done
 
 _VermilionGymSuperNerdEndBattleText::
-	text "Fried!"
+	text "こげた！"
 	prompt
 
 _VermilionGymSuperNerdAfterBattleText::
-	text "OK, I'll talk!"
+	text "わかった　はなすよ！"
 
-	para "LT.SURGE said he"
-	line "hid door switches"
-	cont "inside something!"
+	para "マチスは　とびらの"
+	line "スイッチを　なにかの"
+	cont "なかに　かくしたって！"
 	done
 
 _VermilionGymSailorBattleText::
-	text "This is no place"
-	line "for kids!"
+	text "ここは　こどもの"
+	line "くる　ところじゃない！"
 	done
 
 _VermilionGymSailorEndBattleText::
-	text "Wow!"
-	line "Surprised me!"
+	text "うわっ！"
+	line "おどろいた！"
 	prompt
 
 _VermilionGymSailorAfterBattleText::
-	text "LT.SURGE set up"
-	line "double locks!"
-	cont "Here's a hint!"
+	text "マチスは　ロックを"
+	line "ふたつ　かけている！"
+	cont "ヒントを　やろう！"
 
-	para "When you open the"
-	line "1st lock, the 2nd"
-	cont "lock is right"
-	cont "next to it!"
+	para "1つめの　ロックを"
+	line "はずしたら"
+	cont "2つめは　すぐ"
+	cont "となりに　あるぞ！"
 	done
 
 _VermilionGymGymGuideChampInMakingText::
-	text "Yo! Champ in"
-	line "making!"
+	text "よっ！　みらいの"
+	line "チャンピオン！"
 
-	para "LT.SURGE is"
-	line "most known for"
-	cont "only using a"
-	cont "single #MON"
-	cont "for his team!"
+	para "マチスは"
+	line "ポケモンを　1ぴき"
+	cont "しか　つかわない"
+	cont "ことで　ゆうめいだ！"
 
-	para "In doing so,"
-	line "his ace has"
-	cont "become extremely"
-	cont "powerful!"
+	para "その　おかげで"
+	line "エースは"
+	cont "とんでもなく"
+	cont "つよく　なってる！"
 
-	para "Birds and water"
-	line "#MON are at"
-	cont "risk! But that"
-	cont "isn't all!"
+	para "とりや　みずの"
+	line "ポケモンは　あぶない！"
+	cont "でも　それだけじゃ"
+	cont "ないぜ！"
 
-	para "LT.SURGE has"
-	line "taught his"
-	cont "#MON a very"
-	cont "strong water"
-	cont "technique."
+	para "マチスは　ポケモンに"
+	line "つよい　みずの"
+	cont "わざも"
+	cont "おしえてるんだ。"
 
-	para "This makes it"
-	line "a hard fight for"
-	cont "any one #MON"
-	cont "to solo!"
+	para "1ぴきだけで"
+	line "たちむかうのは"
+	cont "むずかしいぞ！"
 
-	para "Teamwork is the"
-	line "key to winning!"
+	para "チームワークが"
+	line "しょうりの　かぎだ！"
 	done
 
 _VermilionGymGymGuideBeatLTSurgeText::
-	text "Whew! That match"
-	line "was animated!"
+	text "ふう！"
+	line "しびれる　しあい"
+	cont "だったな！"
 	done

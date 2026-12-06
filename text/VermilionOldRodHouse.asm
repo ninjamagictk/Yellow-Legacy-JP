@@ -1,44 +1,45 @@
 _VermilionGoodRodHouseFishingGuruText::
-	text "I'm the FISHING"
-	line "GURU's older"
-	cont "brother!"
+	text "わしは"
+	line "つりめいじんの"
+	cont "あにじゃ！"
 
-	para "I simply Looove"
-	line "fishing!"
+	para "わしは　とにかく"
+	line "つりが　だいすきじゃ！"
 
-	para "Do you like to"
-	line "fish?"
+	para "おまえさんは"
+	line "つりは　すきか？"
 	done
 
 _VermilionGoodRodHouseFishingGuruReceivedGoodRodText::
-	text "Grand! I like"
-	line "your style!"
+	text "そうか！"
+	line "きにいった！"
 
-	para "Take this and"
-	line "fish, young one!"
+	para "これで　つりを"
+	line "たのしむが　よい！"
 
-	para "<PLAYER> received"
-	line "a @"
+	para "<PLAYER>は"
+	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _VermilionGoodRodHouseFishingGuruThatsSoDisappointingText::
-	text "Oh... That's so"
-	line "disappointing..."
+	text "そうか⋯"
+	line "ざんねんじゃのう⋯"
 	done
 
 _VermilionGoodRodHouseFishingGuruHowAreTheFishText::
-	text "Hello there,"
-	line "<PLAYER>!"
+	text "おお"
+	line "<PLAYER>！"
 
-	para "How are the fish"
-	line "biting?"
+	para "さかなは"
+	line "つれとるか？"
 	done
 
 _VermilionGoodRodHouseFishingGuruNoRoomText::
-	text "Oh no!"
+	text "なんと！"
 
-	para "You have no room"
-	line "for my gift!"
+	para "わしの　プレゼントが"
+	line "はいらんでは　ないか！"
 	done

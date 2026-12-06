@@ -1,23 +1,21 @@
 _VermilionMartCooltrainerMText::
-	text "There are evil"
-	line "people who will"
-	cont "use #MON for"
-	cont "criminal acts."
+	text "ポケモンを　はんざいに"
+	line "つかう　わるい"
+	cont "ひとたちが　いる。"
 
-	para "TEAM ROCKET"
-	line "traffics in rare"
-	cont "#MON."
+	para "ロケットだんは"
+	line "めずらしい　ポケモンを"
+	cont "みつばい　している。"
 
-	para "They also abandon"
-	line "#MON that they"
-	cont "consider not to"
-	cont "be popular or"
-	cont "useful."
+	para "にんきが　ない"
+	line "やくに　たたない　と"
+	cont "おもった　ポケモンは"
+	cont "すてて　しまうんだ。"
 	done
 
 _VermilionMartCooltrainerFText::
-	text "I think #MON"
-	line "can be good or"
-	cont "evil. It depends"
-	cont "on the trainer."
+	text "ポケモンが"
+	line "いいこに　なるか"
+	cont "わるいこに　なるかは"
+	cont "トレーナーしだいよ。"
 	done
