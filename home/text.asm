@@ -114,7 +114,9 @@ NextChar::
 ; 日本語化: 未使用のデバッグ処理 NullChar を外し、濁点の書き込み処理を置いた。
 ; PlaceDakuten (home/header.asm) から jp で来る。a = 描く文字、b = ﾞ か ﾟ、hl = 描画先。
 ; スタックには PlaceDakuten が積んだ bc がある。
-; 描画先が画面の最上段のときは、1行上が画面外（スプライトのデータ）になるので書かない。
+; 描画先が画面の最上段のときは、1行上が画面外（スプライトのデータ）になるので、
+; 濁点を文字のすぐ右に並べて描く（「カ゛」のように1文字分広がる）。
+; 1行上が枠の上辺（─）のときも、枠を欠けさせないよう同じように描く。
 PlaceDakutenMark::
 	push hl
 	push af
@@ -124,7 +126,7 @@ PlaceDakutenMark::
 	jr nz, .write
 	ld a, l
 	cp LOW(wTileMap + SCREEN_WIDTH)
-	jr c, .skip
+	jr c, .inline
 .write
 	ld a, l
 	sub SCREEN_WIDTH
@@ -132,10 +134,20 @@ PlaceDakutenMark::
 	jr nc, .no_borrow
 	dec h
 .no_borrow
+	ld a, [hl]
+	cp "─" ; 1行上が枠の上辺なら、枠を消さずに右どなりへ描く
+	jr z, .inline
 	ld [hl], b
-.skip
 	pop af
 	pop hl
+	pop bc
+	ret
+
+.inline
+	pop af
+	pop hl
+	ld [hli], a ; 文字を置き、呼び出し元にはその右へ濁点を置かせる
+	ld a, b
 	pop bc
 	ret
 

@@ -2,6 +2,10 @@ PokemonLogoJapanGraphics: INCBIN "gfx/title/pokemon_logo_japan.2bpp"
 FontGraphics:: INCBIN "gfx/font/font.1bpp"
 FontGraphicsEnd::
 
+; 日本語化: 図鑑に登録済みのポケモンを示すボールの印。
+; 戦闘中だけ「．」の位置に読み込む（engine/battle/core.asm）
+OwnedBallGraphics:: INCBIN "gfx/font/owned_ball.1bpp"
+
 ABTiles: INCBIN "gfx/font/AB.2bpp"
 
 HpBarAndStatusGraphics:: INCBIN "gfx/font/font_battle_extra.2bpp"

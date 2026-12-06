@@ -186,7 +186,7 @@ StatusScreen:
 	ld de, wd11e
 	lb bc, LEADING_ZEROES | 1, 3
 	call PrintNumber ; Pokémon no.
-	coord hl, 11, 10
+	coord hl, 15, 9 ; 日本語化: 見出しと同じ行に書く
 	predef PrintMonType
 	ld hl, NamePointers2
 	call .GetStringPointer
@@ -262,26 +262,26 @@ NamePointers2:
 	dw wDayCareMonName
 
 Type1Text:
-	db   "TYPE1/"
+	db   "タイプ１／"
 	next ""
 	; fallthrough
 Type2Text:
-	db   "TYPE2/"
+	db   "タイプ２／"
 	next ""
 	; fallthrough
 IDNoText:
-	db   "<ID>№/"
+	db   "<ID>№／"
 	next ""
 	; fallthrough
 OTText:
-	db   "OT/"
+	db   "おや／"
 	next "@"
 
 StatusText:
-	db "STATUS/@"
+	db "じょうたい／@"
 
 OKText:
-	db "OK@"
+	db "ふつう@"
 
 ; Draws a line starting from hl high b and wide c
 DrawLineBox:
@@ -373,10 +373,10 @@ PrintStat:
 	ret
 
 StatsText:
-	db   "ATTACK"
-	next "DEFENSE"
-	next "SPEED"
-	next "SPECIAL@"
+	db   "こうげき"
+	next "ぼうぎょ"
+	next "すばやさ"
+	next "とくしゅ@"
 
 StatusScreen2:
 	ldh a, [hTileAnimations]
@@ -481,7 +481,7 @@ StatusScreen2:
 	inc a
 	ld [wLoadedMonLevel], a ; Increase temporarily if not 100
 .Level100
-	hlcoord 14, 6
+	hlcoord 14, 4
 	ld [hl], "<to>"
 	inc hl
 	inc hl
@@ -489,12 +489,12 @@ StatusScreen2:
 	pop af
 	ld [wLoadedMonLevel], a
 	ld de, wLoadedMonExp
-	hlcoord 12, 4
+	hlcoord 12, 6
 	lb bc, 3, 7
 	call PrintNumber ; exp
 	call CalcExpToLevelUp
 	ld de, wLoadedMonExp
-	hlcoord 7, 6
+	hlcoord 7, 4
 	lb bc, 3, 7
 	call PrintNumber ; exp needed to level up
 	hlcoord 9, 0
@@ -545,9 +545,10 @@ CalcExpToLevelUp:
 	ld [hl], a
 	ret
 
+; 日本語化: 「つぎのレベルまで」の濁点が数字に重ならないよう、上下を入れ替えた
 StatusScreenExpText:
-	db   "EXP POINTS"
-	next "LEVEL UP@"
+	db   "つぎのレベルまで"
+	next "けいけんち@"
 
 StatusScreen_ClearName:
 	ld bc, 10

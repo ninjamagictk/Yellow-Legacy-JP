@@ -24,11 +24,18 @@ PrintType:
 	jr PrintType_
 
 ; erase "TYPE2/" if the mon only has 1 type
+; 日本語化: タイプ名は見出し「タイプ１／」と同じ行の5文字右に書くので、
+; 2行下の5文字左にある「タイプ２／」（5文字）を消す。
+; 見出しの1行上にある半濁点（プ の ゜）もいっしょに消す。
 EraseType2Text:
 	ld a, " "
-	ld bc, $13
+	ld bc, SCREEN_WIDTH - 5
 	add hl, bc
-	ld bc, $6
+	ld bc, 5
+	call FillMemory
+	ld bc, SCREEN_WIDTH - 5
+	add hl, bc
+	ld bc, 5
 	jp FillMemory
 
 PrintMoveType:

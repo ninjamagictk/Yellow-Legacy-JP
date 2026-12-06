@@ -1,8 +1,7 @@
 TeachingHMsText::
-	text "HMs are really"
-	line "important!"
+	text "ひでんマシンは"
+	line "とても　だいじな　ものだ！"
 
-	para "You should keep"
-	line "them on you at"
-	cont "all times."
+	para "いつも　みに　つけて"
+	line "おいたほうが　いいぞ。"
 	done

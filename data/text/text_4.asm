@@ -1,6 +1,6 @@
 _FileDataDestroyedText::
-	text "The file data is"
-	line "destroyed!"
+	text "レポートの　ないようが"
+	line "こわれています！"
 	prompt
 
 ; _WouldYouLikeToSaveText::
@@ -13,59 +13,60 @@ _FileDataDestroyedText::
 ; 	done
 
 _GameSavedText::
-	text "<PLAYER> saved"
-	line "the game!"
+	text "<PLAYER>は"
+	line "レポートに　しっかり　かきのこした！"
 	done
 
 _OlderFileWillBeErasedText::
-	text "The older file"
-	line "will be erased to"
-	cont "save. Okay?"
+	text "まえの　レポートが"
+	line "きえてしまいますが"
+	cont "かいても　いいですか？"
 	done
 
 _WhenYouChangeBoxText::
-	text "When you change a"
-	line "#MON BOX, data"
-	cont "will be saved."
+	text "ボックスを　かえると"
+	line "どうじに　レポートが"
+	cont "かかれます。"
 
-	para "Is that okay?"
+	para "それでも　いいですか？"
 	done
 
 _ChooseABoxText::
-	text "Choose a"
-	line "<PKMN> BOX.@"
+	text "ボックスを"
+	line "えらんでください@"
 	text_end
 
 _EvolvedText::
+	text "おめでとう！　@"
 	text_ram wStringBuffer
-	text " evolved"
+	text "は"
 	done
 
 _IntoText::
 	text_start
-	line "into @"
+	line "@"
 	text_ram wcd6d
-	text "!"
+	text "に　しんかした！"
 	done
 
 _StoppedEvolvingText::
-	text "Huh? @"
+	text "あれ⋯？　@"
 	text_ram wStringBuffer
-	text_start
-	line "stopped evolving!"
+	text "の"
+	line "へんかが　とまった！"
 	prompt
 
 _SortItemsText::
-	text "Would you like to"
-	next "sort items?"
+	text "どうぐを"
+	next "せいとん　しますか？"
 	done
 
 _SortComplete::
-	text "Sorting is"
-	next "complete."
+	text "せいとんが"
+	next "おわりました。"
 	prompt
 
 _NothingToSort::
-	text "There is nothing"
-	next "to sort."
+	text "せいとんする　ものが"
+	next "ありません。"
 	prompt

@@ -176,18 +176,18 @@ HoFDisplayMonInfo:
 	hlcoord 0, 2
 	lb bc, 9, 10
 	call TextBoxBorder
-	hlcoord 2, 6
+	hlcoord 1, 6
 	ld de, HoFMonInfoText
 	call PlaceString
 	hlcoord 1, 4
 	ld de, wcd6d
 	call PlaceString
 	ld a, [wHoFMonLevel]
-	hlcoord 8, 7
+	hlcoord 6, 6
 	call PrintLevelCommon
 	ld a, [wHoFMonSpecies]
 	ld [wd0b5], a
-	hlcoord 3, 9
+	hlcoord 6, 8
 	predef PrintMonType
 	ret
 

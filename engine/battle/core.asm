@@ -2011,8 +2011,14 @@ DrawEnemyHUDAndHPBar:
 	ld a, c
 	and a
 	jr z, .notOwned
+	; 日本語化: 英語版のフォントでは $D0 がボールの形だったが、日本語フォントではかなになるので、
+	; 戦闘中は使わない「．」の位置にボールの画像を読み込んで使う。
+	ld de, OwnedBallGraphics
+	ld hl, vFont + ("．" - $80) * $10
+	lb bc, BANK(OwnedBallGraphics), 1
+	call CopyVideoDataDouble
 	coord hl, 1, 1;horizontal/vertical
-	ld [hl], $D0 ;replace this with your Poké Ball icon or other character
+	ld [hl], "．"
 .notOwned
 	pop hl
 	ld de, wEnemyMonNick
