@@ -1,115 +1,116 @@
 _SilphCo11FSilphPresidentText::
-	text "PRESIDENT: Thank"
-	line "you for saving"
-	cont "SILPH!"
+	text "しゃちょう『シルフを"
+	line "すくって　くれて"
+	cont "ありがとう！"
 
-	para "I will never"
-	line "forget you saved"
-	cont "us in our moment"
-	cont "of peril!"
+	para "ききの　ときに"
+	line "たすけて　くれた　ことは"
+	cont "けっして　わすれない！"
 
-	para "I have to thank"
-	line "you in some way!"
+	para "なにか"
+	line "おれいを　しなければ！"
 
-	para "Because I am rich,"
-	line "I can give you"
-	cont "anything!"
+	para "わたしは"
+	line "かねもち　だから"
+	cont "なんでも　あげられる！"
 
-	para "Here, maybe this"
-	line "will do!"
+	para "そうだ"
+	line "これなんか　どうだね！』"
 	prompt
 
 _SilphCo11FSilphPresidentReceivedMasterBallText::
-	text "<PLAYER> got a"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _SilphCo11FSilphPresidentMasterBallDescriptionText::
-	text "PRESIDENT: You"
-	line "can't buy that"
-	cont "anywhere!"
+	text "しゃちょう『それは"
+	line "どこにも"
+	cont "うっていない！"
 
-	para "It's our secret"
-	line "prototype MASTER"
-	cont "BALL!"
+	para "わが　しゃの"
+	line "ひみつの　しさくひん"
+	cont "マスターボールだ！"
 
-	para "It will catch any"
-	line "#MON without"
-	cont "fail!"
+	para "どんな　ポケモンでも"
+	line "かならず"
+	cont "つかまえられる！"
 
-	para "You should be"
-	line "quiet about using"
-	cont "it, though."
+	para "でも　つかう　ときは"
+	line "ないしょに"
+	cont "しておいて　くれ。』"
 	done
 
 _SilphCo11FSilphPresidentNoRoomText::
-	text "You have no"
-	line "room for this."
+	text "にもつが"
+	line "いっぱいの　ようだね。"
 	done
 
 _SilphCo11FBeautyText::
-	text "SECRETARY: Thank"
-	line "you for rescuing"
-	cont "all of us!"
+	text "ひしょ『みんなを"
+	line "たすけて　くれて"
+	cont "ありがとう！"
 
-	para "We admire your"
-	line "courage."
+	para "あなたの　ゆうきに"
+	line "かんしん　しました。』"
 	done
 
 _SilphCo11FGiovanniText::
-	text "Ah, <PLAYER>!"
-	line "So we meet again!"
+	text "ほう　<PLAYER>！"
+	line "また　あったな！"
 
-	para "The PRESIDENT and"
-	line "I are discussing"
-	cont "a vital business"
-	cont "proposition."
+	para "しゃちょうと　わたしは"
+	line "だいじな"
+	cont "ビジネスの　はなしを"
+	cont "して　いるのだ。"
 
-	para "Keep your nose"
-	line "out of grown-up"
-	cont "matters..."
+	para "おとなの　はなしに"
+	line "くびを　つっこむな⋯"
 
-	para "or, experience a"
-	line "world of pain!"
+	para "さもなくば"
+	line "いたい　めに　あうぞ！"
 	done
 
 _SilphCo10FGiovanniILostAgainText::
-	text "Arrgh!!"
-	line "I lost again!?"
+	text "ぐっ！！"
+	line "また　まけたと　いうのか！？"
 	prompt
 
 _SilphCo11FGiovanniYouRuinedOurPlansText::
-	text "Blast it all!"
-	line "You ruined our"
-	cont "plans for SILPH!"
+	text "おのれ！"
+	line "シルフの　けいかくが"
+	cont "だいなしだ！"
 
-	para "But, TEAM ROCKET"
-	line "will never fall!"
+	para "だが　ロケットだんは"
+	line "けっして　ほろびぬ！"
 
-	para "<PLAYER>! Never"
-	line "forget that all"
-	cont "#MON exist"
-	cont "for TEAM ROCKET!"
+	para "<PLAYER>！"
+	line "わすれるな"
+	cont "すべての　ポケモンは"
+	cont "ロケットだんの　ために"
+	cont "あるのだ！"
 
-	para "I must go, but I"
-	line "shall return!"
+	para "わたしは　さるが"
+	line "かならず　もどって"
+	cont "くるぞ！"
 	done
 
 _SilphCo11FRocket2BattleText::
-	text "Halt! Do you have"
-	line "an appointment"
-	cont "with my BOSS?"
+	text "とまれ！"
+	line "ボスと　やくそくは"
+	cont "あるのか？"
 	done
 
 _SilphCo11FRocket2EndBattleText::
-	text "Gaah!"
-	line "Demolished!"
+	text "ぐあっ！"
+	line "こなごなだ！"
 	prompt
 
 _SilphCo11FRocket2AfterBattleText::
-	text "Watch your step,"
-	line "my BOSS likes his"
-	cont "#MON tough!"
+	text "きを　つけな"
+	line "ボスは　つよい"
+	cont "ポケモンが　すきだぜ！"
 	done

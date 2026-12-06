@@ -1,68 +1,68 @@
 _SilphCo10FSilphWorkerFImScaredText::
-	text "Waaaaa!"
-	line "I'm scared!"
+	text "うわーん！"
+	line "こわいよう！"
 	done
 
 _SilphCo10FSilphWorkerFQuietAboutMyCryingText::
-	text "Please keep quiet"
-	line "about my crying!"
+	text "ないてた　ことは"
+	line "ないしょに　してね！"
 	done
 
 _SilphCo10FRocketBattleText::
-	text "Welcome to the"
-	line "10F! So good of"
-	cont "you to join me!"
+	text "10かいへ　ようこそ！"
+	line "よく　きて　くれたな！"
 	done
 
 _SilphCo10FRocketEndBattleText::
-	text "I'm"
-	line "stunned!"
+	text "あぜんと"
+	line "したぜ！"
 	prompt
 
 _SilphCo10FRocketAfterBattleText::
-	text "Nice try, but the"
-	line "boardroom is up"
-	cont "one more floor!"
+	text "おしかったな。"
+	line "やくいんしつは"
+	cont "もう　ひとつ"
+	cont "うえの　かいだ！"
 	done
 
 _SilphCo10FScientistBattleText::
-	text "Enough of your"
-	line "silly games!"
+	text "くだらない　あそびは"
+	line "もう　たくさんだ！"
 	done
 
 _SilphCo10FScientistEndBattleText::
-	text "No"
-	line "continues left!"
+	text "コンティニューが"
+	line "もう　ない！"
 	prompt
 
 _SilphCo10FScientistAfterBattleText::
-	text "Are you satisfied"
-	line "with beating me?"
-	cont "Then go on home!"
+	text "わたしに　かって"
+	line "まんぞくか？"
+	cont "なら　かえりたまえ！"
 	done
 
 _SilphCoJessieJamesText1::
-	text "Hold it right"
-	line "there, brat!@"
+	text "そこまでよ"
+	line "ガキんちょ！@"
 	text_end
 
 _SilphCoJessieJamesText2::
-	text "Our BOSS is in a"
-	line "meeting!"
+	text "ボスは"
+	line "かいぎ　ちゅうだ！"
 
-	para "You better not"
-	line "disturb him!"
+	para "じゃまは"
+	line "させないよ！"
 	done
 
 _SilphCoJessieJamesText3::
-	text "Like"
-	line "always..."
+	text "いつも"
+	line "こうなる⋯"
 	prompt
 
 _SilphCoJessieJamesText4::
-	text "TEAM ROCKET, blast"
-	line "off at the speed"
-	cont "of light!"
+	text "ロケットだんは"
+	line "ひかりの　はやさで"
+	cont "さっていくー！"
 
-	para "Again...@"
+	para "また　かよ⋯@"
 	text_end

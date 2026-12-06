@@ -1,56 +1,57 @@
 __SilphCo8FSilphWorkerMThanksForSavingUsText::
-	text "I wonder if SILPH"
-	line "is finished..."
+	text "シルフは　もう"
+	line "おしまい　なのかな⋯"
 	done
 
 _SilphCo8FSilphWorkerMThanksForSavingUsText::
-	text "Thanks for saving"
-	line "us!"
+	text "たすけて　くれて"
+	line "ありがとう！"
 	done
 
 _SilphCo8FRocket1BattleText::
-	text "That's as far as"
-	line "you'll go!"
+	text "ここから　さきへは"
+	line "いかせないぜ！"
 	done
 
 _SilphCo8FRocket1EndBattleText::
-	text "Not"
-	line "enough grit!"
+	text "こんじょうが"
+	line "たりなかった！"
 	prompt
 
 _SilphCo8FRocket1AfterBattleText::
-	text "If you don't turn"
-	line "back, I'll call"
-	cont "for backup!"
+	text "ひきかえさないと"
+	line "おうえんを　よぶぞ！"
 	done
 
 _SilphCo8FScientistBattleText::
-	text "You're causing us"
-	line "problems!"
+	text "きみの　せいで"
+	line "こまって　いるんだ！"
 	done
 
 _SilphCo8FScientistEndBattleText::
-	text "Huh?"
-	line "I lost?"
+	text "あれ？"
+	line "まけた？"
 	prompt
 
 _SilphCo8FScientistAfterBattleText::
-	text "So, what do you"
-	line "think of SILPH"
-	cont "BUILDING's maze?"
+	text "で　シルフビルの"
+	line "めいろは"
+	cont "どうだった？"
 	done
 
 _SilphCo8FRocket2BattleText::
-	text "I am one of the 4"
-	line "ROCKET BROTHERS!"
+	text "おれは　ロケット"
+	line "4きょうだいの"
+	cont "ひとりだ！"
 	done
 
 _SilphCo8FRocket2EndBattleText::
-	text "Whoo!"
-	line "Oh brothers!"
+	text "うおっ！"
+	line "きょうだいよ！"
 	prompt
 
 _SilphCo8FRocket2AfterBattleText::
-	text "I'll leave you up"
-	line "to my brothers!"
+	text "あとは"
+	line "きょうだいに"
+	cont "まかせるぜ！"
 	done

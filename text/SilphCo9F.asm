@@ -1,62 +1,65 @@
 SilphCo9FNurseYouLookTiredText::
-	text "You look tired!"
-	line "You should take a"
-	cont "quick nap!"
+	text "つかれてる　みたいね！"
+	line "すこし"
+	cont "やすんで　いきなさい！"
 	prompt
 
 SilphCo9FNurseDontGiveUpText::
-	text "Don't give up!"
+	text "あきらめないで！"
 	done
 
 SilphCo9FNurseThankYouText::
-	text "Thank you so"
-	line "much!"
+	text "ほんとうに"
+	line "ありがとう！"
 	done
 
 _SilphCo9FRocket1BattleText::
-	text "Your #MON seem"
-	line "to adore you, kid!"
+	text "おまえの　ポケモン"
+	line "ずいぶん　なついてる"
+	cont "みたいだな！"
 	done
 
 _SilphCo9FRocket1EndBattleText::
-	text "Ghaaah!"
+	text "ぐはあっ！"
 	prompt
 
 _SilphCo9FRocket1AfterBattleText::
-	text "If I had started"
-	line "as a trainer at"
-	cont "your age..."
+	text "おれも　おまえくらいの"
+	line "としから　トレーナーを"
+	cont "してたらなあ⋯"
 	done
 
 _SilphCo9FScientistBattleText::
-	text "Your #MON have"
-	line "weak points! I"
-	cont "can nail them!"
+	text "きみの　ポケモンには"
+	line "じゃくてんが　ある！"
+	cont "そこを　つかせて"
+	cont "もらうよ！"
 	done
 
 _SilphCo9FScientistEndBattleText::
-	text "You"
-	line "hammered me!"
+	text "こてんぱんに"
+	line "やられた！"
 	prompt
 
 _SilphCo9FScientistAfterBattleText::
-	text "Exploiting weak"
-	line "spots does work!"
-	cont "Think about"
-	cont "element types!"
+	text "じゃくてんを　つくのは"
+	line "こうかてきだ！"
+	cont "タイプの　あいしょうを"
+	cont "かんがえよう！"
 	done
 
 _SilphCo9FRocket2BattleText::
-	text "I am one of the 4"
-	line "ROCKET BROTHERS!"
+	text "おれは　ロケット"
+	line "4きょうだいの"
+	cont "ひとりだ！"
 	done
 
 _SilphCo9FRocket2EndBattleText::
-	text "Warg!"
-	line "Brothers, I lost!"
+	text "ぐわっ！"
+	line "きょうだい　まけたぜ！"
 	prompt
 
 _SilphCo9FRocket2AfterBattleText::
-	text "My brothers will"
-	line "avenge me!"
+	text "きょうだいが"
+	line "かたきを　うつ！"
 	done
