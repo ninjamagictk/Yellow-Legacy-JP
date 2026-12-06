@@ -1,189 +1,189 @@
 _GameCornerBeauty1Text::
-	text "Welcome!"
+	text "いらっしゃいませ！"
 
-	para "You can exchange"
-	line "your coins for"
-	cont "fabulous prizes"
-	cont "next door."
+	para "コインは　となりで"
+	line "すてきな　けいひんと"
+	cont "こうかん　できます。"
 	done
 
 _GameCornerClerkDoYouNeedSomeGameCoinsText::
-	text "Welcome to ROCKET"
-	line "GAME CORNER!"
+	text "ロケットゲームコーナーへ"
+	line "ようこそ！"
 
-	para "Do you need some"
-	line "game coins?"
+	para "ゲームの　コインは"
+	line "いかがですか？"
 
-	para "It's ¥1000 for 50"
-	line "coins. Would you"
-	cont "like some?"
+	para "50まいで　1000円です。"
+	line "おかいに　なりますか？"
 	done
 
 _GameCornerClerkThanksHereAre50CoinsText::
-	text "Thanks! Here are"
-	line "your 50 coins!"
+	text "ありがとうございます！"
+	line "コイン　50まいです！"
 	done
 
 _GameCornerClerkPleaseComePlaySometimeText::
-	text "No? Please come"
-	line "play sometime!"
+	text "そうですか。"
+	line "また　あそびに"
+	cont "きて　くださいね！"
 	done
 
 _GameCornerClerkCantAffordTheCoinsText::
-	text "You can't afford"
-	line "the coins!"
+	text "おかねが"
+	line "たりませんね！"
 	done
 
 _GameCornerClerkCoinCaseIsFullText::
-	text "Oops! Your COIN"
-	line "CASE is full."
+	text "おっと！"
+	line "コインケースが"
+	cont "いっぱいです。"
 	done
 
 _GameCornerClerkDontHaveCoinCaseText::
-	text "You don't have a"
-	line "COIN CASE!"
+	text "コインケースを"
+	line "おもちでは"
+	cont "ありませんね！"
 	done
 
 _GameCornerMiddleAgedMan1Text::
-	text "Keep this quiet."
+	text "ないしょの"
+	line "はなしだけど。"
 
-	para "It's rumored that"
-	line "this place is run"
-	cont "by TEAM ROCKET."
+	para "ここは　ロケットだんが"
+	line "やってるって"
+	cont "うわさだよ。"
 	done
 
 _GameCornerBeauty2Text::
-	text "I think these"
-	line "machines have"
-	cont "different odds."
+	text "きかいに　よって"
+	line "あたりやすさが"
+	cont "ちがう　きがするの。"
 	done
 
 _GameCornerFishingGuru1WantToPlayText::
-	text "Kid, do you want"
-	line "to play?"
+	text "あそびたいのかい？"
 	prompt
 
 _GameCornerFishingGuru1Received10CoinsText::
-	text "<PLAYER> received"
-	line "10 coins!@"
+	text "<PLAYER>は"
+	line "コインを　10まい"
+	cont "もらった！@"
 	text_end
 
 _GameCornerFishingGuru1DontNeedMyCoinsText::
-	text "You don't need my"
-	line "coins!"
+	text "わしの　コインは"
+	line "いらんようだな！"
 	done
 
 _GameCornerFishingGuru1WinsComeAndGoText::
-	text "Wins seem to come"
-	line "and go."
+	text "かったり　まけたり"
+	line "じゃのう。"
 	done
 
 _GameCornerMiddleAgedWomanText::
-	text "I'm having a"
-	line "wonderful time!"
+	text "とっても"
+	line "たのしいわ！"
 	done
 
 _GameCornerGymGuideChampInMakingText::
-	text "Hey!"
-	line "You found me!"
+	text "おっ！"
+	line "みつかったか！"
 
-	para "CELADON GYM's"
-	line "LEADER is ERIKA!"
-	cont "She uses grass-"
-	cont "type #MON!"
+	para "タマムシジムの"
+	line "リーダーは　エリカ！"
+	cont "くさタイプの"
+	cont "ポケモンを　つかうぞ！"
 
-	para "They wouldn't"
-	line "let me in so"
-	cont "I don't know"
-	cont "anything else!"
+	para "おれは　なかに"
+	line "いれて　もらえなくて"
+	cont "それしか"
+	cont "わからないんだ！"
 
-	para "Maybe the JUNIOR"
-	line "TRAINERs will"
-	cont "let some info"
-	cont "slip if you"
-	cont "beat them!"
+	para "ジムの　トレーナーに"
+	line "かてば　なにか"
+	cont "おしえて　くれる"
+	cont "かもしれないぞ！"
 	done
 
 _GameCornerGymGuideTheyOfferRarePokemonText::
-	text "They offer rare"
-	line "#MON that can"
-	cont "be exchanged for"
-	cont "your coins."
+	text "コインと"
+	line "めずらしい　ポケモンを"
+	cont "こうかん　できるんだ。"
 
-	para "But, I just can't"
-	line "seem to win!"
+	para "でも　ぜんぜん"
+	line "かてないんだよ！"
 	done
 
 _GameCornerGamblerText::
-	text "Games are scary!"
-	line "It's so easy to"
-	cont "get hooked!"
+	text "ゲームは　こわい！"
+	line "すぐ　はまっちまう！"
 	done
 
 _GameCornerMiddleAgedMan2WantSomeCoinsText::
-	text "What's up? Want"
-	line "some coins?"
+	text "どうした？"
+	line "コインが　ほしいのか？"
 	prompt
 
 _GameCornerMiddleAgedMan2Received20CoinsText::
-	text "<PLAYER> received"
-	line "20 coins!@"
+	text "<PLAYER>は"
+	line "コインを　20まい"
+	cont "もらった！@"
 	text_end
 
 _GameCornerMiddleAgedMan2YouHaveLotsOfCoinsText::
-	text "You have lots of"
-	line "coins!"
+	text "コインなら"
+	line "たくさん　もってるな！"
 	done
 
 _GameCornerMiddleAgedMan2INeedMoreCoinsText::
-	text "Darn! I need more"
-	line "coins for the"
-	cont "#MON I want!"
+	text "くそっ！　ほしい"
+	line "ポケモンには"
+	cont "コインが　たりない！"
 	done
 
 _GameCornerFishingGuru2ThrowingMeOffText::
-	text "Hey, what? You're"
-	line "throwing me off!"
-	cont "Here are some"
-	cont "coins, shoo!"
+	text "な　なんだ？"
+	line "きが　ちるだろ！"
+	cont "コインを　やるから"
+	cont "あっちへ　いけ！"
 	prompt
 
 _GameCornerFishingGuru2Received20CoinsText::
-	text "<PLAYER> received"
-	line "20 coins!@"
+	text "<PLAYER>は"
+	line "コインを　20まい"
+	cont "もらった！@"
 	text_end
 
 _GameCornerFishingGuru2YouGotYourOwnCoinsText::
-	text "You've got your"
-	line "own coins!"
+	text "じぶんの　コインを"
+	line "もってるじゃないか！"
 	done
 
 _GameCornerFishingGuru2CloselyWatchTheReelsText::
-	text "The trick is to"
-	line "watch the reels"
-	cont "closely!"
+	text "コツは　リールを"
+	line "よく　みる　ことさ！"
 	done
 
 _GameCornerRocketImGuardingThisPosterText::
-	text "I'm guarding this"
-	line "poster!"
-	cont "Go away, or else!"
+	text "おれは　この"
+	line "ポスターの　みはりだ！"
+	cont "あっちへ　いけ！"
 	done
 
 _GameCornerRocketBattleEndText::
-	text "Dang!"
+	text "くそっ！"
 	prompt
 
 _GameCornerRocketAfterBattleText::
-	text "Our hideout might"
-	line "be discovered! I"
-	cont "better tell BOSS!"
+	text "アジトが"
+	line "ばれるかも！"
+	cont "ボスに　しらせなきゃ！"
 	done
 
 _GameCornerPosterSwitchBehindPosterText::
-	text "Hey!"
+	text "あれ！"
 
-	para "A switch behind"
-	line "the poster!?"
-	cont "Let's push it!@"
+	para "ポスターの　うらに"
+	line "スイッチが！？"
+	cont "おしてみよう！@"
 	text_end

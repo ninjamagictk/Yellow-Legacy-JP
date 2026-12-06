@@ -1,17 +1,17 @@
 _RocketHideoutB1FRocketBattleText::
-	text "BOSS said you can"
-	line "see GHOSTs with"
-	cont "the SILPH SCOPE!"
+	text "シルフスコープで"
+	line "ゆうれいが　みえると"
+	cont "ボスが　いってた！"
 	done
 
 _RocketHideoutB1FRocketEndBattleText::
-	text "I"
-	line "surrender!"
+	text "こうさん"
+	line "だ！"
 	prompt
 
 _RocketHideoutB1FRocketAfterBattleText::
-	text "The TEAM ROCKET"
-	line "HQ has 4 basement"
-	cont "floors. Can you"
-	cont "reach the BOSS?"
+	text "ロケットだんの"
+	line "アジトは　ちか4かい"
+	cont "まで　ある。"
+	cont "ボスまで　たどりつけるか？"
 	done

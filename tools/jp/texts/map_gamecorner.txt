@@ -1,0 +1,468 @@
+# ゲームコーナー
+@@ text/GameCorner.asm
+_GameCornerBeauty1Text::
+	text "いらっしゃいませ！"
+
+	para "コインは　となりで"
+	line "すてきな　けいひんと"
+	cont "こうかん　できます。"
+	done
+
+_GameCornerClerkDoYouNeedSomeGameCoinsText::
+	text "ロケットゲームコーナーへ"
+	line "ようこそ！"
+
+	para "ゲームの　コインは"
+	line "いかがですか？"
+
+	para "50まいで　1000円です。"
+	line "おかいに　なりますか？"
+	done
+
+_GameCornerClerkThanksHereAre50CoinsText::
+	text "ありがとうございます！"
+	line "コイン　50まいです！"
+	done
+
+_GameCornerClerkPleaseComePlaySometimeText::
+	text "そうですか。"
+	line "また　あそびに"
+	cont "きて　くださいね！"
+	done
+
+_GameCornerClerkCantAffordTheCoinsText::
+	text "おかねが"
+	line "たりませんね！"
+	done
+
+_GameCornerClerkCoinCaseIsFullText::
+	text "おっと！"
+	line "コインケースが"
+	cont "いっぱいです。"
+	done
+
+_GameCornerClerkDontHaveCoinCaseText::
+	text "コインケースを"
+	line "おもちでは"
+	cont "ありませんね！"
+	done
+
+_GameCornerMiddleAgedMan1Text::
+	text "ないしょの"
+	line "はなしだけど。"
+
+	para "ここは　ロケットだんが"
+	line "やってるって"
+	cont "うわさだよ。"
+	done
+
+_GameCornerBeauty2Text::
+	text "きかいに　よって"
+	line "あたりやすさが"
+	cont "ちがう　きがするの。"
+	done
+
+_GameCornerFishingGuru1WantToPlayText::
+	text "あそびたいのかい？"
+	prompt
+
+_GameCornerFishingGuru1Received10CoinsText::
+	text "<PLAYER>は"
+	line "コインを　10まい"
+	cont "もらった！@"
+	text_end
+
+_GameCornerFishingGuru1DontNeedMyCoinsText::
+	text "わしの　コインは"
+	line "いらんようだな！"
+	done
+
+_GameCornerFishingGuru1WinsComeAndGoText::
+	text "かったり　まけたり"
+	line "じゃのう。"
+	done
+
+_GameCornerMiddleAgedWomanText::
+	text "とっても"
+	line "たのしいわ！"
+	done
+
+_GameCornerGymGuideChampInMakingText::
+	text "おっ！"
+	line "みつかったか！"
+
+	para "タマムシジムの"
+	line "リーダーは　エリカ！"
+	cont "くさタイプの"
+	cont "ポケモンを　つかうぞ！"
+
+	para "おれは　なかに"
+	line "いれて　もらえなくて"
+	cont "それしか"
+	cont "わからないんだ！"
+
+	para "ジムの　トレーナーに"
+	line "かてば　なにか"
+	cont "おしえて　くれる"
+	cont "かもしれないぞ！"
+	done
+
+_GameCornerGymGuideTheyOfferRarePokemonText::
+	text "コインと"
+	line "めずらしい　ポケモンを"
+	cont "こうかん　できるんだ。"
+
+	para "でも　ぜんぜん"
+	line "かてないんだよ！"
+	done
+
+_GameCornerGamblerText::
+	text "ゲームは　こわい！"
+	line "すぐ　はまっちまう！"
+	done
+
+_GameCornerMiddleAgedMan2WantSomeCoinsText::
+	text "どうした？"
+	line "コインが　ほしいのか？"
+	prompt
+
+_GameCornerMiddleAgedMan2Received20CoinsText::
+	text "<PLAYER>は"
+	line "コインを　20まい"
+	cont "もらった！@"
+	text_end
+
+_GameCornerMiddleAgedMan2YouHaveLotsOfCoinsText::
+	text "コインなら"
+	line "たくさん　もってるな！"
+	done
+
+_GameCornerMiddleAgedMan2INeedMoreCoinsText::
+	text "くそっ！　ほしい"
+	line "ポケモンには"
+	cont "コインが　たりない！"
+	done
+
+_GameCornerFishingGuru2ThrowingMeOffText::
+	text "な　なんだ？"
+	line "きが　ちるだろ！"
+	cont "コインを　やるから"
+	cont "あっちへ　いけ！"
+	prompt
+
+_GameCornerFishingGuru2Received20CoinsText::
+	text "<PLAYER>は"
+	line "コインを　20まい"
+	cont "もらった！@"
+	text_end
+
+_GameCornerFishingGuru2YouGotYourOwnCoinsText::
+	text "じぶんの　コインを"
+	line "もってるじゃないか！"
+	done
+
+_GameCornerFishingGuru2CloselyWatchTheReelsText::
+	text "コツは　リールを"
+	line "よく　みる　ことさ！"
+	done
+
+_GameCornerRocketImGuardingThisPosterText::
+	text "おれは　この"
+	line "ポスターの　みはりだ！"
+	cont "あっちへ　いけ！"
+	done
+
+_GameCornerRocketBattleEndText::
+	text "くそっ！"
+	prompt
+
+_GameCornerRocketAfterBattleText::
+	text "アジトが"
+	line "ばれるかも！"
+	cont "ボスに　しらせなきゃ！"
+	done
+
+_GameCornerPosterSwitchBehindPosterText::
+	text "あれ！"
+
+	para "ポスターの　うらに"
+	line "スイッチが！？"
+	cont "おしてみよう！@"
+	text_end
+
+@@ text/GameCornerPrizeRoom.asm
+_GameCornerPrizeRoomBaldingGuyText::
+	text "あの　ポリゴンが"
+	line "ほしいなあ！"
+
+	para "でも　スロットで"
+	line "かつのは　むずかしい！"
+	done
+
+_GameCornerPrizeRoomGamblerText::
+	text "はかいこうせんを"
+	line "めあてに"
+	cont "コインを　ためてるんだ！"
+
+	para "すごい　ダメージだけど"
+	line "つかったら　つぎの"
+	cont "ターンは　うごけない。"
+
+	para "でも　あいてを"
+	line "たおせば"
+	cont "はんどうは　ないんだ。"
+
+	para "あいてが　つぎの"
+	line "ポケモンを　だす"
+	cont "あいだに"
+	cont "うごけるように　なるのさ。"
+	done
+
+_GameCornerPrizeRoomClerkDoYouNeedSomeGameCoinsText::
+	text "となりの　てんいんは"
+	line "コインを　だすのが"
+	cont "おそいから"
+
+	para "まとめうりで"
+	line "もうけさせて"
+	cont "もらってるよ。"
+
+	para "500まいで"
+	line "11000円だ。"
+
+	para "かうかい？"
+	done
+
+_GameCornerPrizeRoomClerkThanksHereAre50CoinsText::
+	text "まいど！"
+	line "コイン　500まいだ！"
+	done
+
+_GameCornerPrizeRoomClerkPleaseComePlaySometimeText::
+	text "いらない？"
+	line "すきに　しな。"
+	done
+
+_GameCornerPrizeRoomClerkCantAffordTheCoinsText::
+	text "おかねが"
+	line "たりないね！"
+	done
+
+_GameCornerPrizeRoomClerkCoinCaseIsFullText::
+	text "おっと！"
+	line "コインケースが"
+	cont "いっぱいだ。"
+	done
+
+_GameCornerPrizeRoomClerkDontHaveCoinCaseText::
+	text "コインケースを"
+	line "もってないじゃないか！"
+	done
+
+@@ text/RocketHideoutB1F.asm
+_RocketHideoutB1FRocket5EndBattleText::
+	text "なぜだ⋯？@"
+	text_end
+
+_RocketHideoutB1FRocket1BattleText::
+	text "なにものだ？"
+	line "どうやって　はいった？"
+	done
+
+_RocketHideoutB1FRocket1EndBattleText::
+	text "いてっ！"
+	line "まけた！"
+	prompt
+
+_RocketHideoutB1FRocket1AfterBattleText::
+	text "ロケットだんを"
+	line "なめてるのか？"
+	done
+
+_RocketHideoutB1FRocket2BattleText::
+	text "おれたちの　しごとに"
+	line "しのびこんだのか？"
+	done
+
+_RocketHideoutB1FRocket2EndBattleText::
+	text "やられた！"
+	prompt
+
+_RocketHideoutB1FRocket2AfterBattleText::
+	text "ただで　すむと"
+	line "おもうなよ　ガキ！"
+	done
+
+_RocketHideoutB1FRocket3BattleText::
+	text "しんにゅうしゃだ！"
+	done
+
+_RocketHideoutB1FRocket3EndBattleText::
+	text "だめだ"
+	line "かなわない！"
+	prompt
+
+_RocketHideoutB1FRocket3AfterBattleText::
+	text "シルフスコープ？"
+	line "どこに　あるかは"
+	cont "しらないね！"
+	done
+
+_RocketHideoutB1FRocket4BattleText::
+	text "なにしに"
+	line "きやがった？"
+	done
+
+_RocketHideoutB1FRocket4EndBattleText::
+	text "こりゃ"
+	line "だめだ！"
+	prompt
+
+_RocketHideoutB1FRocket4AfterBattleText::
+	text "わかった　はなす！"
+	line "ボスに　あうなら"
+	cont "エレベーターだ！"
+	done
+
+_RocketHideoutB1FRocket5BattleText::
+	text "まいごか？"
+	line "ちびネズミめ。"
+	done
+
+_RocketHideoutB1FRocket5AfterBattleText::
+	text "しまった　いまの"
+	line "しょうぶで"
+	cont "とびらが　ひらいた！"
+	done
+
+@@ text/RocketHideoutB2F.asm
+_RocketHideoutB1FRocketBattleText::
+	text "シルフスコープで"
+	line "ゆうれいが　みえると"
+	cont "ボスが　いってた！"
+	done
+
+_RocketHideoutB1FRocketEndBattleText::
+	text "こうさん"
+	line "だ！"
+	prompt
+
+_RocketHideoutB1FRocketAfterBattleText::
+	text "ロケットだんの"
+	line "アジトは　ちか4かい"
+	cont "まで　ある。"
+	cont "ボスまで　たどりつけるか？"
+	done
+
+@@ text/RocketHideoutB3F.asm
+_RocketHideoutB3FRocket1BattleText::
+	text "ロケットだんの"
+	line "じゃまを　するな！"
+	done
+
+_RocketHideoutB3FRocket1EndBattleText::
+	text "うおっ！"
+	line "やられた！"
+	prompt
+
+_RocketHideoutB3FRocket1AfterBattleText::
+	text "シルフスコープ？"
+	line "ボスが　ぬすんだ"
+	cont "きかいだ。"
+	cont "どこかに　あるぜ。"
+	done
+
+_RocketHideout3BattleTxt::
+	text "おまえが　くると"
+	line "うえから　れんらくが"
+	cont "あったぞ！"
+	done
+
+_RocketHideout3EndBattleText3::
+	text "なに？"
+	line "まけた？　そんな！"
+	prompt
+
+_RocketHide3AfterBattleText3::
+	text "いけよ！"
+	line "でも　エレベーターを"
+	cont "うごかすには"
+	cont "エレベータのカギが"
+	cont "いるぜ！"
+	done
+
+@@ text/RocketHideoutB4F.asm
+_RocketHideoutJessieJamesText1::
+	text "そこまでよ！"
+	line "ガキんちょ！@"
+	text_end
+
+_RocketHideoutJessieJamesText2::
+	text "おつきみやまでは"
+	line "よくも　はじを"
+	cont "かかせて　くれたわね！"
+
+	para "しかえしの"
+	line "じかんだ　ガキんちょ！"
+	done
+
+_RocketHideoutJessieJamesText3::
+	text "なんて"
+	line "にくたらしい　ガキ！"
+	prompt
+
+_RocketHideoutJessieJamesText4::
+	text "ロケットだんは"
+	line "また　ひかりの　はやさで"
+	cont "さっていくー！@"
+	text_end
+
+_RocketHideoutB4FGiovanniImpressedYouGotHereText::
+	text "ほう！　ここまで"
+	line "くるとは"
+	cont "たいした　ものだ！"
+	done
+
+_RocketHideoutB4FGiovanniWhatCannotBeText::
+	text "なに！"
+	line "そんな　ばかな！"
+	prompt
+
+_RocketHideoutB4FGiovanniHopeWeMeetAgainText::
+	text "きみは　ポケモンを"
+	line "だいじに"
+	cont "そだてて　いるようだ。"
+
+	para "きみのような　こどもに"
+	line "わたしの　めざす"
+	cont "ものは"
+	cont "わかるまい。"
+
+	para "こんかいは"
+	line "ひきさがろう！"
+
+	para "また　あおう⋯"
+	done
+
+_RocketHideoutB4FRocket2BattleText::
+	text "エレベーターが"
+	line "うごかない？"
+	cont "カギは　だれが"
+	cont "もってるんだ？"
+	done
+
+_RocketHideoutB4FRocket2EndBattleText::
+	text "そんな！"
+	prompt
+
+_RocketHideoutB4FRocket2AfterBattleText::
+	text "しまった！"
+	line "エレベータのカギを"
+	cont "おとしちまった！"
+	done
+
+@@ text/RocketHideoutElevator.asm
+_RocketHideoutElevatorAppearsToNeedKeyText::
+	text "カギが　ひつよう"
+	line "みたいだ。@"
+	text_end

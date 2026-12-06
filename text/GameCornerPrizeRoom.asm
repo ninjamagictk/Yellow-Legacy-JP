@@ -1,70 +1,67 @@
 _GameCornerPrizeRoomBaldingGuyText::
-	text "I sure do fancy"
-	line "that PORYGON!"
+	text "あの　ポリゴンが"
+	line "ほしいなあ！"
 
-	para "But, it's hard to"
-	line "win at slots!"
+	para "でも　スロットで"
+	line "かつのは　むずかしい！"
 	done
 
 _GameCornerPrizeRoomGamblerText::
-	text "I want to save"
-	line "up for HYPER"
-	cont "BEAM!"
+	text "はかいこうせんを"
+	line "めあてに"
+	cont "コインを　ためてるんだ！"
 
-	para "It does huge"
-	line "damage, but"
-	cont "your #MON"
-	cont "will need a turn"
-	cont "to recharge"
-	cont "when used."
+	para "すごい　ダメージだけど"
+	line "つかったら　つぎの"
+	cont "ターンは　うごけない。"
 
-	para "If you faint your"
-	line "opponent though"
-	cont "that isn't"
-	cont "the case."
+	para "でも　あいてを"
+	line "たおせば"
+	cont "はんどうは　ないんだ。"
 
-	para "Your #MON"
-	line "will recharge"
-	cont "as your opponent"
-	cont "brings out their"
-	cont "next #MON."
+	para "あいてが　つぎの"
+	line "ポケモンを　だす"
+	cont "あいだに"
+	cont "うごけるように　なるのさ。"
 	done
 
 _GameCornerPrizeRoomClerkDoYouNeedSomeGameCoinsText::
-	text "That clerk next"
-	line "door is so slow"
-	cont "giving out coins"
-	
-	para "that I can make a"
-	line "profit selling"
-	cont "them in bulk."
-	
-	para "It's ¥11000 for 500"
-	line "coins."
-	
-	para "Want some?"
+	text "となりの　てんいんは"
+	line "コインを　だすのが"
+	cont "おそいから"
+
+	para "まとめうりで"
+	line "もうけさせて"
+	cont "もらってるよ。"
+
+	para "500まいで"
+	line "11000円だ。"
+
+	para "かうかい？"
 	done
 
 _GameCornerPrizeRoomClerkThanksHereAre50CoinsText::
-	text "Thanks! Here are"
-	line "your 500 coins!"
+	text "まいど！"
+	line "コイン　500まいだ！"
 	done
 
 _GameCornerPrizeRoomClerkPleaseComePlaySometimeText::
-	text "No? Suit yourself."
+	text "いらない？"
+	line "すきに　しな。"
 	done
 
 _GameCornerPrizeRoomClerkCantAffordTheCoinsText::
-	text "You can't afford"
-	line "the coins!"
+	text "おかねが"
+	line "たりないね！"
 	done
 
 _GameCornerPrizeRoomClerkCoinCaseIsFullText::
-	text "Oops! Your COIN"
-	line "CASE is full."
+	text "おっと！"
+	line "コインケースが"
+	cont "いっぱいだ。"
 	done
 
 _GameCornerPrizeRoomClerkDontHaveCoinCaseText::
-	text "You don't have a"
-	line "COIN CASE!"
+	text "コインケースを"
+	line "もってないじゃないか！"
 	done

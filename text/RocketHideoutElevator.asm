@@ -1,4 +1,4 @@
 _RocketHideoutElevatorAppearsToNeedKeyText::
-	text "It appears to"
-	line "need a key.@"
+	text "カギが　ひつよう"
+	line "みたいだ。@"
 	text_end

@@ -1,35 +1,35 @@
 _RocketHideoutB3FRocket1BattleText::
-	text "Stop meddling in"
-	line "TEAM ROCKET's"
-	cont "affairs!"
+	text "ロケットだんの"
+	line "じゃまを　するな！"
 	done
 
 _RocketHideoutB3FRocket1EndBattleText::
-	text "Oof!"
-	line "Taken down!"
+	text "うおっ！"
+	line "やられた！"
 	prompt
 
 _RocketHideoutB3FRocket1AfterBattleText::
-	text "SILPH SCOPE?"
-	line "The machine the"
-	cont "BOSS stole. It's"
-	cont "here somewhere."
+	text "シルフスコープ？"
+	line "ボスが　ぬすんだ"
+	cont "きかいだ。"
+	cont "どこかに　あるぜ。"
 	done
 
 _RocketHideout3BattleTxt::
-	text "We got word from"
-	line "upstairs that you"
-	cont "were coming!"
+	text "おまえが　くると"
+	line "うえから　れんらくが"
+	cont "あったぞ！"
 	done
 
 _RocketHideout3EndBattleText3::
-	text "What?"
-	line "I lost? No!"
+	text "なに？"
+	line "まけた？　そんな！"
 	prompt
 
 _RocketHide3AfterBattleText3::
-	text "Go ahead and go!"
-	line "But, you need the"
-	cont "LIFT KEY to run"
-	cont "the elevator!"
+	text "いけよ！"
+	line "でも　エレベーターを"
+	cont "うごかすには"
+	cont "エレベータのカギが"
+	cont "いるぜ！"
 	done

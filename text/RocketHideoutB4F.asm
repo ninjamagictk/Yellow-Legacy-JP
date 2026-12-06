@@ -1,67 +1,68 @@
 _RocketHideoutJessieJamesText1::
-	text "Not another step,"
-	line "brat!@"
+	text "そこまでよ！"
+	line "ガキんちょ！@"
 	text_end
 
 _RocketHideoutJessieJamesText2::
-	text "How dare you"
-	line "humiliate us at"
-	cont "MT.MOON!"
+	text "おつきみやまでは"
+	line "よくも　はじを"
+	cont "かかせて　くれたわね！"
 
-	para "It's payback time,"
-	line "you brat!"
+	para "しかえしの"
+	line "じかんだ　ガキんちょ！"
 	done
 
 _RocketHideoutJessieJamesText3::
-	text "Such"
-	line "a dreadful twerp!"
+	text "なんて"
+	line "にくたらしい　ガキ！"
 	prompt
 
 _RocketHideoutJessieJamesText4::
-	text "Looks like TEAM"
-	line "ROCKET's blasting"
-	cont "off again!@"
+	text "ロケットだんは"
+	line "また　ひかりの　はやさで"
+	cont "さっていくー！@"
 	text_end
 
 _RocketHideoutB4FGiovanniImpressedYouGotHereText::
-	text "So! I must say, I"
-	line "am impressed you"
-	cont "got here!"
+	text "ほう！　ここまで"
+	line "くるとは"
+	cont "たいした　ものだ！"
 	done
 
 _RocketHideoutB4FGiovanniWhatCannotBeText::
-	text "WHAT!"
-	line "This cannot be!"
+	text "なに！"
+	line "そんな　ばかな！"
 	prompt
 
 _RocketHideoutB4FGiovanniHopeWeMeetAgainText::
-	text "I see that you"
-	line "raise #MON"
-	cont "with utmost care."
+	text "きみは　ポケモンを"
+	line "だいじに"
+	cont "そだてて　いるようだ。"
 
-	para "A child like you"
-	line "would never"
-	cont "understand what I"
-	cont "hope to achieve."
+	para "きみのような　こどもに"
+	line "わたしの　めざす"
+	cont "ものは"
+	cont "わかるまい。"
 
-	para "I shall step"
-	line "aside this time!"
+	para "こんかいは"
+	line "ひきさがろう！"
 
-	para "I hope we meet"
-	line "again..."
+	para "また　あおう⋯"
 	done
 
 _RocketHideoutB4FRocket2BattleText::
-	text "The elevator"
-	line "doesn't work? Who"
-	cont "has the LIFT KEY?"
+	text "エレベーターが"
+	line "うごかない？"
+	cont "カギは　だれが"
+	cont "もってるんだ？"
 	done
 
 _RocketHideoutB4FRocket2EndBattleText::
-	text "No!"
+	text "そんな！"
 	prompt
 
 _RocketHideoutB4FRocket2AfterBattleText::
-	text "Oh no! I dropped"
-	line "the LIFT KEY!"
+	text "しまった！"
+	line "エレベータのカギを"
+	cont "おとしちまった！"
 	done

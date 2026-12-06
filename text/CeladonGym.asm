@@ -1,270 +1,269 @@
 _CeladonGymErikaPreBattleText::
-	text "Hello. Lovely"
-	line "weather isn't it?"
-	cont "It's so pleasant."
+	text "こんにちは。"
+	line "いい　おてんきですね。"
+	cont "ほんとうに　きもちいい。"
 
-	para "...Oh dear..."
-	line "I must have dozed"
-	cont "off. Welcome."
+	para "⋯あら⋯"
+	line "うとうと　して"
+	cont "しまいましたわ。"
+	cont "ようこそ。"
 
-	para "My name is ERIKA."
-	line "I am the LEADER"
-	cont "of CELADON GYM."
+	para "わたくしは　エリカ。"
+	line "タマムシジムの"
+	cont "リーダーです。"
 
-	para "I teach the art of"
-	line "flower arranging."
-	cont "My #MON are of"
-	cont "the grass-type."
+	para "いけばなを"
+	line "おしえて　いますの。"
+	cont "ポケモンは"
+	cont "くさタイプですわ。"
 
-	para "Oh, I'm sorry, I"
-	line "had no idea that"
-	cont "you wished to"
-	cont "challenge me."
+	para "まあ　ごめんなさい。"
+	line "ちょうせんに"
+	cont "いらしたとは"
+	cont "しりませんでした。"
 
-	para "Very well, but I"
-	line "shall not lose."
+	para "いいでしょう。"
+	line "でも　まけませんわ。"
 	done
 
 _CeladonGymErikaReceivedRainbowBadgeText::
-	text "Oh!"
-	line "I concede defeat."
+	text "まあ！"
+	line "わたくしの　まけですわ。"
 
-	para "You are remarkably"
-	line "strong."
+	para "あなた　ほんとうに"
+	line "おつよいのね。"
 
-	para "I must confer you"
-	line "the RAINBOWBADGE."
+	para "レインボーバッジを"
+	line "さしあげますわ。"
 	prompt
 
 _CeladonGymErikaPostBattleAdviceText::
-	text "You are cataloging"
-	line "#MON? I must"
-	cont "say I'm impressed."
+	text "ポケモンを"
+	line "あつめて　いるの？"
+	cont "かんしん　しますわ。"
 
-	para "I would never"
-	line "collect #MON"
-	cont "if they were"
-	cont "unattractive."
+	para "わたくしなら"
+	line "うつくしくない"
+	cont "ポケモンは"
+	cont "あつめませんけれど。"
 	done
 
 _CeladonGymRematchPreBattle1Text::
-	text "You've grown much"
-	line "stronger."
-	
-	para "It's inspiring!"
+	text "ずいぶん"
+	line "つよく　なりましたね。"
 
-	para "How about a"
-	line "rematch for old"
-	cont "times' sake?"
+	para "しげきを　うけますわ！"
+
+	para "むかしを　おもいだして"
+	line "もういちど"
+	cont "しょうぶ　しません？"
 	done
 
 _CeladonGymPreRematchBattle2Text::
-	text "Prepare yourself!"
+	text "かくごなさい！"
 
-	para "My #MON have"
-	line "reached full"
-	cont "bloom!"
+	para "わたくしの　ポケモンは"
+	line "まんかいですわ！"
 	done
 
 _CeladonGymRematchPostBattleText::
-	text "Incredible!"
+	text "おみごと！"
 
-	para "Your strength"
-	line "surpasses even"
-	cont "the beauty of"
-	cont "full bloom."
+	para "あなたの　つよさは"
+	line "まんかいの　はなの"
+	cont "うつくしさをも"
+	cont "こえていますわ。"
 
-	para "Your victory"
-	line "is well earned."
+	para "とうぜんの"
+	line "しょうりですわね。"
 
-	para "Well done!"
+	para "よく　がんばりました！"
 	done
 
 _CeladonGymRainbowBadgeInfoText::
-	text "The RAINBOWBADGE"
-	line "will make #MON"
-	cont "up to L50 obey."
+	text "レインボーバッジが"
+	line "あれば　レベル50までの"
+	cont "ポケモンが"
+	cont "いうことを　ききます。"
 
-	para "It also allows"
-	line "#MON to use"
-	cont "STRENGTH in and"
-	cont "out of battle."
+	para "それに　かいりきが"
+	line "せんとうの　なかでも"
+	cont "そとでも"
+	cont "つかえるように　なります。"
 
-	para "Please also take"
-	line "this with you."
+	para "これも"
+	line "おもちに　なって。"
 	done
 
 _CeladonGymReceivedTM21Text::
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _TM21ExplanationText::
 	text_start
 
-	para "TM21 contains"
-	line "MEGA DRAIN."
+	para "わざマシン21は"
+	line "メガドレイン。"
 
-	para "Half the damage"
-	line "it inflicts is"
-	cont "drained to heal"
-	cont "your #MON!"
+	para "あたえた　ダメージの"
+	line "はんぶんを　すいとって"
+	cont "かいふく　できますわ！"
 	done
 
 _CeladonGymTM21NoRoomText::
-	text "You should make"
-	line "room for this."
+	text "にもつを"
+	line "かたづけて　いらして。"
 	done
 
 _CeladonGymBattleText2::
-	text "Hey!"
+	text "ちょっと！"
 
-	para "You are not"
-	line "allowed in here!"
+	para "ここは　はいっちゃ"
+	line "だめよ！"
 	done
 
 _CeladonGymEndBattleText2::
-	text "You're"
-	line "too rough!"
+	text "らんぼう"
+	line "すぎるわ！"
 	prompt
 
 _CeladonGymAfterBattleText2::
-	text "Bleaah!"
-	line "I hope ERIKA"
-	cont "wipes you with"
-	cont "her strong moves!"
+	text "べーだ！"
+	line "エリカさんの"
+	cont "つよい　わざで"
+	cont "やられちゃえ！"
 	done
 
 _CeladonGymBattleText3::
-	text "I was getting"
-	line "bored."
+	text "たいくつ　してたのよ。"
 	done
 
 _CeladonGymEndBattleText3::
-	text "My"
-	line "makeup!"
+	text "おけしょうが"
+	line "くずれちゃう！"
 	prompt
 
 _CeladonGymAfterBattleText3::
-	text "Grass-type #MON"
-	line "have a lot of"
-	cont "strong attack"
-	cont "and status moves!"
+	text "くさタイプの"
+	line "ポケモンは"
+	cont "つよい　こうげきや"
+	cont "じょうたいわざが"
+	cont "たくさん　あるの！"
 
-	para "This makes up for"
-	line "their high"
-	cont "number of"
-	cont "weaknesses!"
+	para "じゃくてんが"
+	line "おおい　ぶん"
+	cont "それで　おぎなってるのよ！"
 	done
 
 _CeladonGymBattleText4::
-	text "Aren't you the"
-	line "peeping Tom?"
+	text "あなた"
+	line "のぞきの　ひと？"
 	done
 
 _CeladonGymEndBattleText4::
-	text "I'm"
-	line "in shock!"
+	text "ショック"
+	line "だわ！"
 	prompt
 
 _CeladonGymAfterBattleText4::
-	text "Oh, you weren't"
-	line "peeping? We get a"
-	cont "lot of gawkers!"
+	text "のぞきじゃ　ないの？"
+	line "やじうまが"
+	cont "おおいのよね！"
 	done
 
 _CeladonGymBattleText5::
-	text "Look at my grass"
-	line "#MON!"
+	text "わたしの　くさ"
+	line "ポケモンを　みて！"
 
-	para "They're so easy"
-	line "to raise!"
+	para "とっても"
+	line "そだてやすいのよ！"
 	done
 
 _CeladonGymEndBattleText5::
-	text "No!"
+	text "いやっ！"
 	prompt
 
 _CeladonGymAfterBattleText5::
-	text "We only use grass-"
-	line "type #MON at"
-	cont "our GYM!"
+	text "うちの　ジムでは"
+	line "くさタイプの"
+	cont "ポケモンしか"
+	cont "つかわないの！"
 
-	para "A lot of them"
-	line "are dual"
-	cont "poison-types!"
+	para "どくタイプも"
+	line "もってる　こが"
+	cont "おおいのよ！"
 	done
 
 _CeladonGymBattleText6::
-	text "Don't bring any"
-	line "bugs or fire"
-	cont "#MON in here!"
+	text "むしや　ほのおの"
+	line "ポケモンを"
+	cont "つれて　こないで！"
 	done
 
 _CeladonGymEndBattleText6::
-	text "Oh!"
-	line "You!"
+	text "あら！"
+	line "あなた！"
 	prompt
 
 _CeladonGymAfterBattleText6::
-	text "Our LEADER, ERIKA,"
-	line "might be quiet,"
-	cont "but she's also"
-	cont "very skilled!"
+	text "リーダーの　エリカさんは"
+	line "おとなしいけど"
+	cont "とても　つよいのよ！"
 
-	para "You better"
-	line "watch out for"
-	cont "her SOLARBEAM!"
+	para "ソーラービームに"
+	line "きを　つけてね！"
 	done
 
 _CeladonGymBattleText7::
-	text "Pleased to meet"
-	line "you. My hobby is"
-	cont "#MON training."
+	text "はじめまして。"
+	line "しゅみは"
+	cont "ポケモンを　そだてる"
+	cont "ことです。"
 	done
 
 _CeladonGymEndBattleText7::
-	text "Oh!"
-	line "Splendid!"
+	text "まあ！"
+	line "おみごと！"
 	prompt
 
 _CeladonGymAfterBattleText7::
-	text "I have a blind"
-	line "date coming up"
-	cont "and I'm nervous!"
+	text "こんど　おみあいが"
+	line "あって　きんちょう"
+	cont "してるの！"
 
-	para "Going into an"
-	line "uncertain event"
-	cont "can be scary!"
+	para "どうなるか"
+	line "わからない　ことって"
+	cont "こわいわよね！"
 
-	para "It's important"
-	line "to prepare for"
-	cont "all possible"
-	cont "outcomes!"
+	para "どんな　けっかにも"
+	line "そなえて　おくのが"
+	cont "だいじなのよ！"
 	done
 
 _CeladonGymBattleText8::
-	text "Welcome to"
-	line "CELADON GYM!"
+	text "タマムシジムへ"
+	line "ようこそ！"
 
-	para "You better not"
-	line "underestimate"
-	cont "girl power!"
+	para "おんなのこの"
+	line "パワーを"
+	cont "あまく　みないでね！"
 	done
 
 _CeladonGymEndBattleText8::
-	text "Oh!"
-	line "Beaten!"
+	text "あら！"
+	line "まけちゃった！"
 	prompt
 
 _CeladonGymAfterBattleText8::
-	text "I may have lost"
-	line "but watch out!"
+	text "まけたけど"
+	line "きを　つけて！"
 
-	para "ERIKA has a"
-	line "dynamic team"
-	cont "with lots of"
-	cont "strategies!"
+	para "エリカさんは"
+	line "さくせん　ゆたかな"
+	cont "ダイナミックな"
+	cont "チームなのよ！"
 	done
