@@ -257,7 +257,7 @@ LoadTownMap_Fly::
 	jr .pressedDown
 
 ToText:
-	db "To@"
+	db "いき@" ; 日本語化: 行き先（最上段なので濁点のない言葉にする）
 
 BuildFlyLocationsList:
 	ld hl, wFlyAnimUsingCoordList
