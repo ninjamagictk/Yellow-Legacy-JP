@@ -1,111 +1,116 @@
 _SilphCo5FSilphWorkerMThatsYouRightText::
-	text "TEAM ROCKET is"
-	line "in an uproar over"
-	cont "some intruder."
-	cont "That's you right?"
+	text "ロケットだんが"
+	line "しんにゅうしゃの　ことで"
+	cont "おおさわぎ　してる。"
+	cont "それって　きみだろ？"
 	done
 
 _SilphCo5FSilphWorkerMYoureOurHeroText::
-	text "TEAM ROCKET took"
-	line "off! You're our"
-	cont "hero! Thank you!"
+	text "ロケットだんが"
+	line "にげて　いった！"
+	cont "きみは　えいゆうだ！"
+	cont "ありがとう！"
 	done
 
 _SilphCo5FRocket1BattleText::
-	text "I heard a kid was"
-	line "wandering around."
+	text "ガキが　うろついてると"
+	line "きいたぜ。"
 	done
 
 _SilphCo5FRocket1EndBattleText::
-	text "Boom!"
+	text "ドカーン！"
 	prompt
 
 _SilphCo5FRocket1AfterBattleText::
-	text "It's not smart"
-	line "to pick a fight"
-	cont "with TEAM ROCKET!"
+	text "ロケットだんに"
+	line "けんかを　うるなんて"
+	cont "かしこく　ないぜ！"
 	done
 
 _SilphCo5FScientistBattleText::
-	text "We study #"
-	line "BALL technology"
-	cont "on this floor!"
+	text "この　フロアでは"
+	line "モンスターボールの"
+	cont "ぎじゅつを"
+	cont "けんきゅう　している！"
 	done
 
 _SilphCo5FScientistEndBattleText::
-	text "Dang!"
-	line "Blast it!"
+	text "くそっ！"
+	line "いまいましい！"
 	prompt
 
 _SilphCo5FScientistAfterBattleText::
-	text "We worked on the"
-	line "ultimate #"
-	cont "BALL which would"
-	cont "catch anything!"
+	text "どんな　ポケモンでも"
+	line "つかまえられる"
+	cont "さいきょうの　ボールを"
+	cont "かいはつ　していたのだ！"
 	done
 
 _SilphCo5FRockerBattleText::
-	text "Whaaat? There"
-	line "shouldn't be any"
-	cont "children here!"
+	text "なにー？"
+	line "こんな　ところに"
+	cont "こどもが？"
 	done
 
 _SilphCo5FRockerEndBattleText::
-	text "Oh"
-	line "goodness!"
+	text "なんて"
+	line "こった！"
 	prompt
 
 _SilphCo5FRockerAfterBattleText::
-	text "You're only on 5F."
-	line "It's a long way"
-	cont "to my BOSS!"
+	text "まだ　5かいだぜ。"
+	line "ボスの　ところまでは"
+	cont "とおいぞ！"
 	done
 
 _SilphCo5FRocket2BattleText::
-	text "Show TEAM ROCKET"
-	line "a little respect!"
+	text "ロケットだんに"
+	line "すこしは　けいいを"
+	cont "はらえ！"
 	done
 
 _SilphCo5FRocket2EndBattleText::
-	text "Cough..."
-	line "Cough..."
+	text "ゴホッ⋯"
+	line "ゴホッ⋯"
 	prompt
 
 _SilphCo5FRocket2AfterBattleText::
-	text "Which reminds me."
+	text "そういえば。"
 
-	para "KOFFING evolves"
-	line "into WEEZING!"
+	para "ドガースは"
+	line "マタドガスに"
+	cont "しんか　するんだ！"
 	done
 
 _SilphCo5FPokemonReport1Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "ポケモンの"
+	line "レポートだ！"
 
-	para "#MON LAB"
-	line "created PORYGON,"
-	cont "the first virtual"
-	cont "reality #MON."
+	para "ポケモンラボが"
+	line "はじめての　かそう"
+	cont "ポケモン　ポリゴンを"
+	cont "つくりだした。"
 	done
 
 _SilphCo5FPokemonReport2Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "ポケモンの"
+	line "レポートだ！"
 
-	para "Over 160 #MON"
-	line "techniques have"
-	cont "been confirmed."
+	para "ポケモンの　わざは"
+	line "160しゅるい　いじょう"
+	cont "かくにん　されている。"
 	done
 
 _SilphCo5FPokemonReport3Text::
-	text "It's a #MON"
-	line "REPORT!"
+	text "ポケモンの"
+	line "レポートだ！"
 
-	para "They say some"
-	line "#MON evolve"
-	cont "only when traded"
-	cont "by link-cable,"
+	para "つうしんケーブルで"
+	line "こうかん　しないと"
+	cont "しんか　しない"
+	cont "ポケモンが　いると"
+	cont "いわれているが"
 
-	para "but it's not"
-	line "true."
+	para "それは"
+	line "ほんとうでは　ない。"
 	done

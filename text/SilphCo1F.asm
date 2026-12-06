@@ -1,7 +1,8 @@
 _SilphCo1FLinkReceptionistText::
-	text "Welcome!"
+	text "いらっしゃいませ！"
 
-	para "The PRESIDENT is"
-	line "in the boardroom"
-	cont "on 11F!"
+	para "しゃちょうは"
+	line "11かいの"
+	cont "やくいんしつに"
+	cont "おります！"
 	done

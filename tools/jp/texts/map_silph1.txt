@@ -1,0 +1,452 @@
+# シルフカンパニー　1〜4かい
+@@ text/SilphCo1F.asm
+_SilphCo1FLinkReceptionistText::
+	text "いらっしゃいませ！"
+
+	para "しゃちょうは"
+	line "11かいの"
+	cont "やくいんしつに"
+	cont "おります！"
+	done
+
+@@ text/SilphCo2F.asm
+SilphCo2FSilphWorkerFPleaseTakeThisText::
+	text "きゃあ！"
+	line "やめて！　たすけて！"
+
+	para "あら　ロケットだんじゃ"
+	line "ないのね。"
+	cont "かんちがい　しちゃった⋯"
+	cont "ごめんなさい。"
+	cont "これ　うけとって！"
+	prompt
+
+_SilphCo2FSilphWorkerFReceivedTM36Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_SilphCo2FSilphWorkerFTM36ExplanationText::
+	text "わざマシン36は"
+	line "じばく！"
+
+	para "いりょくは　すごいけど"
+	line "つかった　ポケモンは"
+	cont "ひんしに　なるの！"
+	cont "きを　つけてね。"
+	done
+
+_SilphCo2FSilphWorkerFTM36NoRoomText::
+	text "にもつが"
+	line "いっぱいみたいね。"
+	done
+
+_SilphCo2FScientist1BattleText::
+	text "たすけて！　わたしは"
+	line "シルフの　しゃいんです。"
+	done
+
+_SilphCo2FScientist1EndBattleText::
+	text "なぜ　ロケットだんだと"
+	line "わかった？"
+	prompt
+
+_SilphCo2FScientist1AfterBattleText::
+	text "わたしは　シルフと"
+	line "ロケットだんの"
+	cont "りょうほうで"
+	cont "はたらいているのだ！"
+	done
+
+_SilphCo2FScientist2BattleText::
+	text "ここは"
+	line "たちいりきんしだ！"
+	cont "かえりなさい！"
+	done
+
+_SilphCo2FScientist2EndBattleText::
+	text "やるな"
+	line "きみ。"
+	prompt
+
+_SilphCo2FScientist2AfterBattleText::
+	text "ここの　めいろが"
+	line "とけるかな？"
+	done
+
+_SilphCo2FRocket1BattleText::
+	text "こどもは"
+	line "たちいりきんしだ！"
+	done
+
+_SilphCo2FRocket1EndBattleText::
+	text "つよい！"
+	prompt
+
+_SilphCo2FRocket1AfterBattleText::
+	text "ひしがたの　ゆかは"
+	line "ワープ　ブロックだ！"
+
+	para "ハイテクな"
+	line "てんそうそうちさ！"
+	done
+
+_SilphCo2FRocket2BattleText::
+	text "おい！"
+	line "ここで　なにしてる？"
+	done
+
+_SilphCo2FRocket2EndBattleText::
+	text "しくじった！"
+	prompt
+
+_SilphCo2FRocket2AfterBattleText::
+	text "シルフカンパニーは"
+	line "ロケットだんに"
+	cont "がっぺい　されるのさ！"
+	done
+
+@@ text/SilphCo3F.asm
+_SilphCo3FSilphWorkerMWhatShouldIDoText::
+	text "わたしは　シルフの"
+	line "しゃいんです。"
+	cont "どうしたら　いいんだ？"
+	done
+
+_SilphCo3FSilphWorkerMYouSavedUsText::
+	text "<PLAYER>！"
+	line "きみと　ポケモンが"
+	cont "たすけて　くれたんだね！"
+	done
+
+_SilphCo3FRocketBattleText::
+	text "じゃまを　するなよ"
+	line "ガキ！"
+	done
+
+_SilphCo3FRocketEndBattleText::
+	text "こうさん"
+	line "だ！"
+	prompt
+
+_SilphCo3FRocketAfterBattleText::
+	text "ヒント？"
+	line "カードキーが　あれば"
+	cont "とびらが　ひらくぜ！"
+	done
+
+_SilphCo3FScientistBattleText::
+	text "わたしは　シルフより"
+	line "ロケットだんを"
+	cont "おうえん　している！"
+	done
+
+_SilphCo3FScientistEndBattleText::
+	text "まいった"
+	line "よ！"
+	prompt
+
+_SilphCo3FScientistAfterBattleText::
+	text "ふん⋯"
+
+	para "てつだえば"
+	line "ポケモンの　けんきゅうを"
+	cont "させてくれると"
+	cont "ロケットだんが"
+	cont "いったのだ！"
+	done
+
+@@ text/SilphCo4F.asm
+_SilphCo4FSilphWorkerMImHidingText::
+	text "しーっ！"
+	line "かくれてるのが"
+	cont "わからないのか？"
+	done
+
+_SilphCo4FSilphWorkerMTeamRocketIsGoneText::
+	text "え？　ロケットだんが"
+	line "いなくなった？"
+	done
+
+_SilphCo4FRocket1BattleText::
+	text "シルフカンパニーは"
+	line "ロケットだんが"
+	cont "のっとった！"
+	done
+
+_SilphCo4FRocket1EndBattleText::
+	text "ぐわっ！"
+	prompt
+
+_SilphCo4FRocket1AfterBattleText::
+	text "ファハハハ！"
+	line "ボスは　ずっと"
+	cont "ここを　ねらってたのさ！"
+	done
+
+_SilphCo4FScientistBattleText::
+	text "わたしの　ポケモンは"
+	line "ちゅうじつな"
+	cont "へいし　なのだ！"
+	done
+
+_SilphCo4FScientistEndBattleText::
+	text "くそっ！"
+	line "なさけない　ポケモンめ！"
+	prompt
+
+_SilphCo4FScientistAfterBattleText::
+	text "とびらは"
+	line "でんしロックで"
+	cont "とじている！"
+	cont "カードキーで"
+	cont "ひらくのだ！"
+	done
+
+_SilphCo4FRocket2BattleText::
+	text "しんにゅうしゃ"
+	line "はっけん！"
+	done
+
+_SilphCo4FRocket2EndBattleText::
+	text "なにもの"
+	line "だ？"
+	prompt
+
+_SilphCo4FRocket2AfterBattleText::
+	text "11かいの　ボスに"
+	line "しらせなきゃ！"
+	done
+
+@@ text/SilphCo5F.asm
+_SilphCo5FSilphWorkerMThatsYouRightText::
+	text "ロケットだんが"
+	line "しんにゅうしゃの　ことで"
+	cont "おおさわぎ　してる。"
+	cont "それって　きみだろ？"
+	done
+
+_SilphCo5FSilphWorkerMYoureOurHeroText::
+	text "ロケットだんが"
+	line "にげて　いった！"
+	cont "きみは　えいゆうだ！"
+	cont "ありがとう！"
+	done
+
+_SilphCo5FRocket1BattleText::
+	text "ガキが　うろついてると"
+	line "きいたぜ。"
+	done
+
+_SilphCo5FRocket1EndBattleText::
+	text "ドカーン！"
+	prompt
+
+_SilphCo5FRocket1AfterBattleText::
+	text "ロケットだんに"
+	line "けんかを　うるなんて"
+	cont "かしこく　ないぜ！"
+	done
+
+_SilphCo5FScientistBattleText::
+	text "この　フロアでは"
+	line "モンスターボールの"
+	cont "ぎじゅつを"
+	cont "けんきゅう　している！"
+	done
+
+_SilphCo5FScientistEndBattleText::
+	text "くそっ！"
+	line "いまいましい！"
+	prompt
+
+_SilphCo5FScientistAfterBattleText::
+	text "どんな　ポケモンでも"
+	line "つかまえられる"
+	cont "さいきょうの　ボールを"
+	cont "かいはつ　していたのだ！"
+	done
+
+_SilphCo5FRockerBattleText::
+	text "なにー？"
+	line "こんな　ところに"
+	cont "こどもが？"
+	done
+
+_SilphCo5FRockerEndBattleText::
+	text "なんて"
+	line "こった！"
+	prompt
+
+_SilphCo5FRockerAfterBattleText::
+	text "まだ　5かいだぜ。"
+	line "ボスの　ところまでは"
+	cont "とおいぞ！"
+	done
+
+_SilphCo5FRocket2BattleText::
+	text "ロケットだんに"
+	line "すこしは　けいいを"
+	cont "はらえ！"
+	done
+
+_SilphCo5FRocket2EndBattleText::
+	text "ゴホッ⋯"
+	line "ゴホッ⋯"
+	prompt
+
+_SilphCo5FRocket2AfterBattleText::
+	text "そういえば。"
+
+	para "ドガースは"
+	line "マタドガスに"
+	cont "しんか　するんだ！"
+	done
+
+_SilphCo5FPokemonReport1Text::
+	text "ポケモンの"
+	line "レポートだ！"
+
+	para "ポケモンラボが"
+	line "はじめての　かそう"
+	cont "ポケモン　ポリゴンを"
+	cont "つくりだした。"
+	done
+
+_SilphCo5FPokemonReport2Text::
+	text "ポケモンの"
+	line "レポートだ！"
+
+	para "ポケモンの　わざは"
+	line "160しゅるい　いじょう"
+	cont "かくにん　されている。"
+	done
+
+_SilphCo5FPokemonReport3Text::
+	text "ポケモンの"
+	line "レポートだ！"
+
+	para "つうしんケーブルで"
+	line "こうかん　しないと"
+	cont "しんか　しない"
+	cont "ポケモンが　いると"
+	cont "いわれているが"
+
+	para "それは"
+	line "ほんとうでは　ない。"
+	done
+
+@@ text/SilphCo6F.asm
+_SilphCo6FSilphWorkerM1TookOverTheBuildingText::
+	text "ロケットだんが　きて"
+	line "ビルを"
+	cont "のっとったんだ！"
+	done
+
+_SilphCo6FSilphWorkerM1BackToWorkText::
+	text "さて　しごとに"
+	line "もどらなきゃ！"
+	done
+
+_SilphCo6FSilphWorkerMHelpMePleaseText::
+	text "ああ　どうしよう。"
+	line "たすけて　ください！"
+	done
+
+_SilphCo6FSilphWorkerMWeGotEngagedText::
+	text "ぼくたち"
+	line "こんやく　したんだ！"
+	cont "えへへ！"
+	done
+
+_SilphCo6FSilphWorkerF1SuchACowardText::
+	text "みてよ！"
+	line "ほんとに"
+	cont "いくじなし　なんだから！"
+	done
+
+_SilphCo6FSilphWorkerF1HaveToMarryHimText::
+	text "かわいそうだから"
+	line "けっこん　して"
+	cont "あげることに　したの！"
+	done
+
+_SilphCo6FSilphWorkerF2TeamRocketConquerWorldText::
+	text "ロケットだんは"
+	line "ポケモンで"
+	cont "せかいを"
+	cont "しはい　する　きなの！"
+	done
+
+_SilphCo6FSilphWorkerF2TeamRocketRanText::
+	text "あなたの　おかげで"
+	line "ロケットだんが"
+	cont "にげて　いったわ！"
+	done
+
+_SilphCo6FSilphWorkerM3TargetedSilphText::
+	text "うちの　ポケモン"
+	line "せいひんが"
+	cont "めあてで　シルフを"
+	cont "ねらったんだろう。"
+	done
+
+_SilphCo6FSilphWorkerM3WorkForSilphText::
+	text "おとなに　なったら"
+	line "シルフで"
+	cont "はたらかないか！"
+	done
+
+_SilphCo6FRocket1BattleText::
+	text "おれは　ロケット"
+	line "4きょうだいの"
+	cont "ひとりだ！"
+	done
+
+_SilphCo6Rocket1EndBattleText::
+	text "もえ"
+	line "つきた！"
+	prompt
+
+_SilphCo6Rocket1AfterBattleText::
+	text "かまうもんか！"
+	line "きょうだいが"
+	cont "かたきを　うつ！"
+	done
+
+_SilphCo6FScientistBattleText::
+	text "あの　しゃちょうめ！"
+
+	para "わたしを"
+	line "ティクシししゃに"
+	cont "とばすなんて！"
+	done
+
+_SilphCo6FScientistEndBattleText::
+	text "ちくしょう！"
+	prompt
+
+_SilphCo6FScientistAfterBattleText::
+	text "ティクシししゃ？"
+	line "ロシアの"
+	cont "さいはての　ちだよ！"
+	done
+
+_SilphCo6FRocket2BattleText::
+	text "ロケットだんを"
+	line "うらぎる　きか？"
+	done
+
+_SilphCo6FRocket2EndBattleText::
+	text "この"
+	line "うらぎりもの！"
+	prompt
+
+_SilphCo6FRocket2AfterBattleText::
+	text "せいぎの　みかたは"
+	line "あくを　うらぎる"
+	cont "ものなのさ！"
+	done

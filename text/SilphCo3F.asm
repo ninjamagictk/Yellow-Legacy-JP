@@ -1,46 +1,48 @@
 _SilphCo3FSilphWorkerMWhatShouldIDoText::
-	text "I work for SILPH."
-	line "What should I do?"
+	text "わたしは　シルフの"
+	line "しゃいんです。"
+	cont "どうしたら　いいんだ？"
 	done
 
 _SilphCo3FSilphWorkerMYouSavedUsText::
-	text "<PLAYER>! You and"
-	line "your #MON"
-	cont "saved us!"
+	text "<PLAYER>！"
+	line "きみと　ポケモンが"
+	cont "たすけて　くれたんだね！"
 	done
 
 _SilphCo3FRocketBattleText::
-	text "Quit messing with"
-	line "us, kid!"
+	text "じゃまを　するなよ"
+	line "ガキ！"
 	done
 
 _SilphCo3FRocketEndBattleText::
-	text "I give"
-	line "up!"
+	text "こうさん"
+	line "だ！"
 	prompt
 
 _SilphCo3FRocketAfterBattleText::
-	text "A hint? You can"
-	line "open doors with a"
-	cont "CARD KEY!"
+	text "ヒント？"
+	line "カードキーが　あれば"
+	cont "とびらが　ひらくぜ！"
 	done
 
 _SilphCo3FScientistBattleText::
-	text "I support TEAM"
-	line "ROCKET more than"
-	cont "I support SILPH!"
+	text "わたしは　シルフより"
+	line "ロケットだんを"
+	cont "おうえん　している！"
 	done
 
 _SilphCo3FScientistEndBattleText::
-	text "You"
-	line "really got me!"
+	text "まいった"
+	line "よ！"
 	prompt
 
 _SilphCo3FScientistAfterBattleText::
-	text "Humph..."
+	text "ふん⋯"
 
-	para "TEAM ROCKET said"
-	line "that if I helped"
-	cont "them, they'd let"
-	cont "me study #MON!"
+	para "てつだえば"
+	line "ポケモンの　けんきゅうを"
+	cont "させてくれると"
+	cont "ロケットだんが"
+	cont "いったのだ！"
 	done

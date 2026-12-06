@@ -1,97 +1,98 @@
 SilphCo2FSilphWorkerFPleaseTakeThisText::
-	text "Eeek!"
-	line "No! Stop! Help!"
+	text "きゃあ！"
+	line "やめて！　たすけて！"
 
-	para "Oh, you're not"
-	line "with TEAM ROCKET."
-	cont "I thought..."
-	cont "I'm sorry. Here,"
-	cont "please take this!"
+	para "あら　ロケットだんじゃ"
+	line "ないのね。"
+	cont "かんちがい　しちゃった⋯"
+	cont "ごめんなさい。"
+	cont "これ　うけとって！"
 	prompt
 
 _SilphCo2FSilphWorkerFReceivedTM36Text::
-	text "<PLAYER> got"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _SilphCo2FSilphWorkerFTM36ExplanationText::
-	text "TM36 is"
-	line "SELFDESTRUCT!"
+	text "わざマシン36は"
+	line "じばく！"
 
-	para "It's powerful, but"
-	line "the #MON that"
-	cont "uses it faints!"
-	cont "Be careful."
+	para "いりょくは　すごいけど"
+	line "つかった　ポケモンは"
+	cont "ひんしに　なるの！"
+	cont "きを　つけてね。"
 	done
 
 _SilphCo2FSilphWorkerFTM36NoRoomText::
-	text "You don't have any"
-	line "room for this."
+	text "にもつが"
+	line "いっぱいみたいね。"
 	done
 
 _SilphCo2FScientist1BattleText::
-	text "Help! I'm a SILPH"
-	line "employee."
+	text "たすけて！　わたしは"
+	line "シルフの　しゃいんです。"
 	done
 
 _SilphCo2FScientist1EndBattleText::
-	text "How"
-	line "did you know I"
-	cont "was a ROCKET?"
+	text "なぜ　ロケットだんだと"
+	line "わかった？"
 	prompt
 
 _SilphCo2FScientist1AfterBattleText::
-	text "I work for both"
-	line "SILPH and TEAM"
-	cont "ROCKET!"
+	text "わたしは　シルフと"
+	line "ロケットだんの"
+	cont "りょうほうで"
+	cont "はたらいているのだ！"
 	done
 
 _SilphCo2FScientist2BattleText::
-	text "It's off limits"
-	line "here! Go home!"
+	text "ここは"
+	line "たちいりきんしだ！"
+	cont "かえりなさい！"
 	done
 
 _SilphCo2FScientist2EndBattleText::
-	text "You're"
-	line "good."
+	text "やるな"
+	line "きみ。"
 	prompt
 
 _SilphCo2FScientist2AfterBattleText::
-	text "Can you solve the"
-	line "maze in here?"
+	text "ここの　めいろが"
+	line "とけるかな？"
 	done
 
 _SilphCo2FRocket1BattleText::
-	text "No kids are"
-	line "allowed in here!"
+	text "こどもは"
+	line "たちいりきんしだ！"
 	done
 
 _SilphCo2FRocket1EndBattleText::
-	text "Tough!"
+	text "つよい！"
 	prompt
 
 _SilphCo2FRocket1AfterBattleText::
-	text "Diamond-shaped"
-	line "tiles are"
-	cont "teleport blocks!"
+	text "ひしがたの　ゆかは"
+	line "ワープ　ブロックだ！"
 
-	para "They're hi-tech"
-	line "transporters!"
+	para "ハイテクな"
+	line "てんそうそうちさ！"
 	done
 
 _SilphCo2FRocket2BattleText::
-	text "Hey kid! What are"
-	line "you doing here?"
+	text "おい！"
+	line "ここで　なにしてる？"
 	done
 
 _SilphCo2FRocket2EndBattleText::
-	text "I goofed!"
+	text "しくじった！"
 	prompt
 
 _SilphCo2FRocket2AfterBattleText::
-	text "SILPH CO. will"
-	line "be merged with"
-	cont "TEAM ROCKET!"
+	text "シルフカンパニーは"
+	line "ロケットだんに"
+	cont "がっぺい　されるのさ！"
 	done

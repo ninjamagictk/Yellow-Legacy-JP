@@ -1,56 +1,60 @@
 _SilphCo4FSilphWorkerMImHidingText::
-	text "Sssh! Can't you"
-	line "see I'm hiding?"
+	text "しーっ！"
+	line "かくれてるのが"
+	cont "わからないのか？"
 	done
 
 _SilphCo4FSilphWorkerMTeamRocketIsGoneText::
-	text "Huh? TEAM ROCKET"
-	line "is gone?"
+	text "え？　ロケットだんが"
+	line "いなくなった？"
 	done
 
 _SilphCo4FRocket1BattleText::
-	text "TEAM ROCKET has"
-	line "taken command of"
-	cont "SILPH CO.!"
+	text "シルフカンパニーは"
+	line "ロケットだんが"
+	cont "のっとった！"
 	done
 
 _SilphCo4FRocket1EndBattleText::
-	text "Arrgh!"
+	text "ぐわっ！"
 	prompt
 
 _SilphCo4FRocket1AfterBattleText::
-	text "Fwahahaha!"
-	line "My BOSS has been"
-	cont "after this place!"
+	text "ファハハハ！"
+	line "ボスは　ずっと"
+	cont "ここを　ねらってたのさ！"
 	done
 
 _SilphCo4FScientistBattleText::
-	text "My #MON are my"
-	line "loyal soldiers!"
+	text "わたしの　ポケモンは"
+	line "ちゅうじつな"
+	cont "へいし　なのだ！"
 	done
 
 _SilphCo4FScientistEndBattleText::
-	text "Darn!"
-	line "You weak #MON!"
+	text "くそっ！"
+	line "なさけない　ポケモンめ！"
 	prompt
 
 _SilphCo4FScientistAfterBattleText::
-	text "The doors are"
-	line "electronically"
-	cont "locked! A CARD"
-	cont "KEY opens them!"
+	text "とびらは"
+	line "でんしロックで"
+	cont "とじている！"
+	cont "カードキーで"
+	cont "ひらくのだ！"
 	done
 
 _SilphCo4FRocket2BattleText::
-	text "Intruder spotted!"
+	text "しんにゅうしゃ"
+	line "はっけん！"
 	done
 
 _SilphCo4FRocket2EndBattleText::
-	text "Who"
-	line "are you?"
+	text "なにもの"
+	line "だ？"
 	prompt
 
 _SilphCo4FRocket2AfterBattleText::
-	text "I better tell the"
-	line "BOSS on 11F!"
+	text "11かいの　ボスに"
+	line "しらせなきゃ！"
 	done
