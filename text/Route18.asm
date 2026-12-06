@@ -1,58 +1,60 @@
 _Route18CooltrainerM1BattleText::
-	text "I always check"
-	line "every grassy area"
-	cont "for new #MON."
+	text "あたらしい　ポケモンを"
+	line "さがして　くさむらは"
+	cont "ぜんぶ　しらべるんだ。"
 	done
 
 _Route18CooltrainerM1EndBattleText::
-	text "Tch!"
+	text "ちっ！"
 	prompt
 
 _Route18CooltrainerM1AfterBattleText::
-	text "I wish I had a"
-	line "BIKE!"
+	text "じてんしゃが"
+	line "あればなあ！"
 	done
 
 _Route18CooltrainerM2BattleText::
-	text "Kurukkoo!"
-	line "How do you like"
-	cont "my bird call?"
+	text "クルックー！"
+	line "おれの　とりの"
+	cont "なきまね　どうだい？"
 	done
 
 _Route18CooltrainerM2EndBattleText::
-	text "I"
-	line "had to bug you!"
+	text "じゃま　して"
+	line "わるかったな！"
 	prompt
 
 _Route18CooltrainerM2AfterBattleText::
-	text "I also collect sea"
-	line "#MON on"
-	cont "weekends!"
+	text "しゅうまつには"
+	line "うみの　ポケモンも"
+	cont "あつめてるんだ！"
 	done
 
 _Route18CooltrainerM3BattleText::
-	text "This is my turf!"
-	line "Get out of here!"
+	text "ここは　おれの"
+	line "なわばりだ！"
+	cont "でていけ！"
 	done
 
 _Route18CooltrainerM3EndBattleText::
-	text "Darn!"
+	text "くそっ！"
 	prompt
 
 _Route18CooltrainerM3AfterBattleText::
-	text "This is my fave"
-	line "#MON hunting"
-	cont "area!"
+	text "ここは　おれの"
+	line "おきにいりの"
+	cont "ポケモン　さがしの"
+	cont "ばしょなんだ！"
 	done
 
 _Route18SignText::
-	text "ROUTE 18"
-	line "CELADON CITY -"
-	cont "FUCHSIA CITY"
+	text "18ばんどうろ"
+	line "タマムシシティ　ー"
+	cont "セキチクシティ"
 	done
 
 _Route18CyclingRoadSignText::
-	text "CYCLING ROAD"
-	line "No pedestrians"
-	cont "permitted!"
+	text "サイクリングロード"
+	line "ほこうしゃ"
+	cont "つうこうきんし！"
 	done

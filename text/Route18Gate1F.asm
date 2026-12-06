@@ -1,14 +1,15 @@
 _Route18Gate1FGuardYouNeedABicycleText::
-	text "You need a BICYCLE"
-	line "for CYCLING ROAD!"
+	text "サイクリングロードは"
+	line "じてんしゃが"
+	cont "ひつようです！"
 	done
 
 _Route18Gate1FGuardCyclingRoadUphillText::
-	text "CYCLING ROAD is"
-	line "all uphill from"
-	cont "here."
+	text "サイクリングロードは"
+	line "ここから　ずっと"
+	cont "のぼりざかだよ。"
 	done
 
 _Route18Gate1FGuardExcuseMeText::
-	text "Excuse me!"
+	text "すみません！"
 	done

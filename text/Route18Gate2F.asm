@@ -1,15 +1,15 @@
 _Route18Gate2FLeftBinocularsText::
-	text "Looked into the"
-	line "binoculars."
+	text "そうがんきょうを"
+	line "のぞいた。"
 
-	para "PALLET TOWN is in"
-	line "the west!"
+	para "にしに"
+	line "マサラタウンが　ある！"
 	done
 
 _Route18Gate2FRightBinocularsText::
-	text "Looked into the"
-	line "binoculars."
+	text "そうがんきょうを"
+	line "のぞいた。"
 
-	para "There are people"
-	line "swimming!"
+	para "およいでいる"
+	line "ひとが　いる！"
 	done
