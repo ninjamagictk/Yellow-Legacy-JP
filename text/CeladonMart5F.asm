@@ -1,28 +1,28 @@
 _CeladonMart5FGentlemanText::
-	text "#MON ability"
-	line "enhancers can be"
-	cont "bought only here."
+	text "ポケモンの"
+	line "のうりょくを　あげる"
+	cont "どうぐは"
+	cont "ここでしか　かえない。"
 
-	para "Use CALCIUM to"
-	line "increase SPECIAL"
-	cont "abilities."
+	para "リゾチウムで"
+	line "とくしゅが　あがる。"
 
-	para "Use CARBOS to"
-	line "increase SPEED."
+	para "インドメタシンで"
+	line "すばやさが　あがる。"
 	done
 
 _CeladonMart5FSailorText::
-	text "I'm here for"
-	line "#MON ability"
-	cont "enhancers."
+	text "ポケモンの"
+	line "のうりょくを　あげる"
+	cont "どうぐを　かいにきた。"
 
-	para "PROTEIN increases"
-	line "ATTACK power."
+	para "タウリンで"
+	line "こうげきが　あがる。"
 
-	para "IRON increases"
-	line "DEFENSE!"
+	para "ブロムヘキシンで"
+	line "ぼうぎょが　あがる！"
 	done
 
 _CeladonMart5FCurrentFloorSignText::
-	text "5F: POWER ZONE"
+	text "5かい　パワーゾーン"
 	done

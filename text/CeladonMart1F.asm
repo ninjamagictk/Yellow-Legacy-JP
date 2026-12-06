@@ -1,31 +1,33 @@
 _CeladonMart1FReceptionistText::
-	text "Hello! Welcome to"
-	line "CELADON DEPT."
-	cont "STORE."
+	text "いらっしゃいませ！"
+	line "タマムシデパートへ"
+	cont "ようこそ。"
 
-	para "The board on the"
-	line "right describes"
-	cont "the store layout."
+	para "みぎの　あんないばんに"
+	line "うりばの　ごあんないが"
+	cont "ございます。"
 	done
 
 _CeladonMart1FDirectorySignText::
-	text "1F: SERVICE"
-	line "    COUNTER"
+	text "1かい　サービス"
+	line "カウンター"
 
-	para "2F: TRAINER'S"
-	line "    MARKET"
+	para "2かい　トレーナーズ"
+	line "マーケット"
 
-	para "3F: TV GAME SHOP"
+	para "3かい　テレビゲーム"
+	line "ショップ"
 
-	para "4F: WISEMAN GIFTS"
+	para "4かい　ワイズマン"
+	line "ギフト"
 
-	para "5F: POWER ZONE"
+	para "5かい　パワーゾーン"
 
-	para "ROOFTOP SQUARE:"
-	line "VENDING MACHINES"
+	para "おくじょう　ひろば"
+	line "じどうはんばいき"
 	done
 
 _CeladonMart1FCurrentFloorSignText::
-	text "1F: SERVICE"
-	line "    COUNTER"
+	text "1かい　サービス"
+	line "カウンター"
 	done

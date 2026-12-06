@@ -1,0 +1,491 @@
+# タマムシマンション3かい・タマムシデパート
+@@ text/CeladonMansion3F.asm
+_CeladonMansion3FProgrammerText::
+	text "ぼく？"
+	line "プログラマーだよ！"
+	done
+
+_CeladonMansion3FProgrammerText2::
+	text "ぼく？"
+	line "プログラマーだよ！"
+
+	para "おどろいた！"
+	line "ずかんを　うめる"
+	cont "ひとが　いるなんて"
+	cont "おもわなかった。"
+	done
+
+_CeladonMansion3FGraphicArtistText::
+	text "わたしは"
+	line "グラフィッカー！"
+	cont "あなたを　かいたのよ！"
+	done
+
+_CeladonMansion3FGraphicArtistText2::
+	text "わたしは"
+	line "グラフィッカー！"
+
+	para "すごい　ずかんを"
+	line "かんせい　させたのね！"
+	cont "しょうめいに"
+	cont "しょうじょうを"
+	cont "プリント　する？"
+	done
+
+_CeladonMansion3FGraphicArtistText3::
+	text "しょうじょうを"
+	line "プリント　したく"
+	cont "なったら　いってね。"
+	done
+
+_CeladonMansion3FGraphicArtistText4::
+	text "できたわ！"
+	done
+
+_CeladonMansion3FGraphicArtistText5::
+	text "じゃあ　プリントは"
+	line "やめて　おくわね。"
+	done
+
+_CeladonMansion3FWriterText::
+	text "ぼくが　シナリオを"
+	line "かいたんだ！"
+	cont "エリカって　かわいいだろ？"
+
+	para "カスミも"
+	line "だいすきなんだ！"
+
+	para "それに　ナツメも"
+	line "すきだなあ！"
+	done
+
+_CeladonMansion3FWriterText2::
+	text "ぼくが　シナリオを"
+	line "かいたんだ！"
+
+	para "ポケモンを　ぜんぶ"
+	line "つかまえるなんて"
+	cont "すごいね！　ありがとう！"
+	done
+
+_CeladonMansion3FGameDesignerText::
+	text "そうなのかい？"
+
+	para "わたしは"
+	line "ゲームデザイナーだ！"
+
+	para "ずかんを　うめるのは"
+	line "たいへんだけど"
+	cont "あきらめないでね！"
+
+	para "かんせい　したら"
+	line "おしえて　くれよ！"
+	done
+
+_CeladonMansion3FGameDesignerCompletedDexText::
+	text "すごい！"
+	line "ずかんを"
+	cont "かんせい　させたね！"
+	cont "おめでとう！"
+	cont "⋯@"
+	text_end
+
+_CeladonMansion3FGameDesignerCompletedDexText2::
+	text "しょうじょうを"
+	line "かいはつ　スタッフに"
+	cont "みせて　あげてね。"
+	done
+
+_CeladonMansion3FGameProgramPCText::
+	text "ゲームの"
+	line "プログラムだ！"
+	cont "さわったら　バグが"
+	cont "でるかも　しれない！"
+	done
+
+_CeladonMansion3FPlayingGamePCText::
+	text "だれかが　しごとを"
+	line "サボって　ゲームを"
+	cont "あそんでいる！"
+	done
+
+_CeladonMansion3FGameScriptPCText::
+	text "シナリオだ！"
+	line "エンディングは"
+	cont "みない　ほうが　いい！"
+	done
+
+_CeladonMansion3FDevRoomSignText::
+	text "ゲームフリーク"
+	line "かいはつしつ"
+	done
+
+@@ text/CeladonMart1F.asm
+_CeladonMart1FReceptionistText::
+	text "いらっしゃいませ！"
+	line "タマムシデパートへ"
+	cont "ようこそ。"
+
+	para "みぎの　あんないばんに"
+	line "うりばの　ごあんないが"
+	cont "ございます。"
+	done
+
+_CeladonMart1FDirectorySignText::
+	text "1かい　サービス"
+	line "カウンター"
+
+	para "2かい　トレーナーズ"
+	line "マーケット"
+
+	para "3かい　テレビゲーム"
+	line "ショップ"
+
+	para "4かい　ワイズマン"
+	line "ギフト"
+
+	para "5かい　パワーゾーン"
+
+	para "おくじょう　ひろば"
+	line "じどうはんばいき"
+	done
+
+_CeladonMart1FCurrentFloorSignText::
+	text "1かい　サービス"
+	line "カウンター"
+	done
+
+@@ text/CeladonMart2F.asm
+_CeladonMart2FMiddleAgedManText::
+	text "シルバースプレーは"
+	line "よわい　ポケモンを"
+	cont "よせつけない⋯"
+
+	para "ふむ　むしよけスプレーの"
+	line "つよい　やつか！"
+	done
+
+_CeladonMart2FGirlText::
+	text "ながい　たびには"
+	line "げんきのかけらを"
+	cont "かって　おくと　いいわ。"
+	done
+
+_CeladonMart2FCurrentFloorSignText::
+	text "トレーナーの　ための"
+	line "こうきゅうひん！"
+
+	para "2かい　トレーナーズ"
+	line "マーケット"
+	done
+
+@@ text/CeladonMart3F.asm
+_CeladonMart3FGameBoyKid1Text::
+	text "つかまえた　ポケモンには"
+	line "アイディーナンバーと"
+	cont "さいしょに　つかまえた"
+	cont "おやの　なまえが"
+	cont "とうろく　されるんだ！"
+	done
+
+_CeladonMart3FGameBoyKid2Text::
+	text "やった！"
+
+	para "ともだちが"
+	line "ガルーラを　ぼくの"
+	cont "ゴローンと"
+	cont "こうかん　してくれる！"
+	done
+
+_CeladonMart3FGameBoyKid3Text::
+	text "こい　ゴローン！"
+
+	para "ゴローン　だいすき！"
+	line "あつめてるんだ！"
+	done
+
+_CeladonMart3FLittleBoyText::
+	text "こうかんで　もらった"
+	line "ポケモンは"
+	cont "アイディーナンバーで"
+	cont "みわけられるよ！"
+	done
+
+_CeladonMart3FSNESText::
+	text "スーパーファミコンだ！"
+	done
+
+_CeladonMart3FRPGText::
+	text "ロールプレイングゲーム！"
+	line "あそぶ　ひまは　ない！"
+	done
+
+_CeladonMart3FSportsGameText::
+	text "スポーツゲーム！"
+	line "パパが　よろこびそう！"
+	done
+
+_CeladonMart3FPuzzleGameText::
+	text "パズルゲーム！"
+	line "はまりそうだ！"
+	done
+
+_CeladonMart3FFightingGameText::
+	text "かくとうゲーム！"
+	line "むずかしそう！"
+	done
+
+_CeladonMart3FCurrentFloorSignText::
+	text "3かい　テレビゲーム"
+	line "ショップ"
+	done
+
+_CeladonMart3FPokemonPosterText::
+	text "あかと　みどり！"
+	line "どっちも　ポケモン！"
+	done
+
+_CeladonMart3FClerkTM18PreReceiveText::
+	text "やあ！　やっと"
+	line "ポケモンを"
+	cont "クリア　したよ！"
+
+	para "きみは　まだ？"
+	line "これが"
+	cont "やくに　たつかも！"
+	prompt
+
+_CeladonMart3FClerkReceivedTM18Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_CeladonMart3FClerkTM18ExplanationText::
+	text "わざマシン18は"
+	line "カウンター！"
+	cont "ぼくが　もたれてる"
+	cont "カウンターじゃ"
+	cont "ないからね！"
+	done
+
+_CeladonMart3FClerkTM18NoRoomText::
+	text "にもつが"
+	line "いっぱいだね！"
+	done
+
+@@ text/CeladonMart4F.asm
+_CeladonMart4FSuperNerdText::
+	text "ハナダシティの"
+	line "ものまねむすめに"
+	cont "プレゼントを　かうんだ。"
+
+	para "やっぱり"
+	line "ピッピにんぎょうだね。"
+	cont "はやってるから！"
+	done
+
+_CeladonMart4FYoungsterText::
+	text "いいこと　きいたよ。"
+
+	para "ピッピにんぎょうで"
+	line "やせいの　ポケモンの"
+	cont "きを　ひけば"
+	cont "にげられるんだって！"
+	done
+
+_CeladonMart4FCurrentFloorSignText::
+	text "プレゼントで"
+	line "きもちを　つたえよう！"
+
+	para "4かい　ワイズマン"
+	line "ギフト"
+
+	para "しんかの　とくばい！"
+	line "しんかの　いし"
+	cont "はつばい　ちゅう！"
+	done
+
+@@ text/CeladonMart5F.asm
+_CeladonMart5FGentlemanText::
+	text "ポケモンの"
+	line "のうりょくを　あげる"
+	cont "どうぐは"
+	cont "ここでしか　かえない。"
+
+	para "リゾチウムで"
+	line "とくしゅが　あがる。"
+
+	para "インドメタシンで"
+	line "すばやさが　あがる。"
+	done
+
+_CeladonMart5FSailorText::
+	text "ポケモンの"
+	line "のうりょくを　あげる"
+	cont "どうぐを　かいにきた。"
+
+	para "タウリンで"
+	line "こうげきが　あがる。"
+
+	para "ブロムヘキシンで"
+	line "ぼうぎょが　あがる！"
+	done
+
+_CeladonMart5FCurrentFloorSignText::
+	text "5かい　パワーゾーン"
+	done
+
+@@ text/CeladonMartRoof.asm
+_CeladonMartRoofLittleGirlGiveHerWhichDrinkText::
+	text "どの　のみものを"
+	line "あげる？"
+	done
+
+_CeladonMartRoofLittleGirlYayFreshWaterText::
+	text "わーい！"
+
+	para "おいしいみず！"
+
+	para "ありがとう！"
+
+	para "おれいに"
+	line "これ　あげる！@"
+	text_end
+
+_CeladonMartRoofLittleGirlReceivedTM13Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_CeladonMartRoofLittleGirlTM13ExplanationText::
+	text_start
+
+	para "@"
+	text_ram wStringBuffer
+	text "は"
+	line "れいとうビーム！"
+
+	para "あいてを　こおらせる"
+	line "ことが　あるの！@"
+	text_end
+
+_CeladonMartRoofLittleGirlYaySodaPopText::
+	text "わーい！"
+
+	para "サイコソーダ！"
+
+	para "ありがとう！"
+
+	para "おれいに"
+	line "これ　あげる！@"
+	text_end
+
+_CeladonMartRoofLittleGirlReceivedTM48Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_CeladonMartRoofLittleGirlTM48ExplanationText::
+	text_start
+
+	para "@"
+	text_ram wStringBuffer
+	text "は"
+	line "いわなだれ！@"
+	text_end
+
+_CeladonMartRoofLittleGirlYayLemonadeText::
+	text "わーい！"
+
+	para "ミックスオレ！"
+
+	para "ありがとう！"
+
+	para "おれいに"
+	line "これ　あげる！@"
+	text_end
+
+_CeladonMartRoofLittleGirlReceivedTM49Text::
+	text "<PLAYER>は"
+	line "わざマシン49を"
+	cont "もらった！@"
+	text_end
+
+_CeladonMartRoofLittleGirlTM49ExplanationText::
+	text_start
+
+	para "わざマシン49は"
+	line "トライアタック！@"
+	text_end
+
+_CeladonMartRoofLittleGirlNoRoomText::
+	text "にもつが"
+	line "いっぱいみたい！@"
+	text_end
+
+_CeladonMartRoofLittleGirlImNotThirstyText::
+	text "やっぱり　いらない！"
+	line "のど　かわいて"
+	cont "なかった！@"
+	text_end
+
+_CeladonMartRoofSuperNerdText::
+	text "しんじられない"
+	line "だろうけど　いもうとは"
+	cont "トレーナーなんだ。"
+
+	para "でも　こどもっぽくて"
+	line "こまっちゃうよ！"
+	done
+
+_CeladonMartRoofLittleGirlImThirstyText::
+	text "のど　かわいた！"
+	line "なにか　のみたい！"
+	done
+
+_CeladonMartRoofLittleGirlGiveHerADrinkText::
+	text "のど　かわいた！"
+	line "なにか　のみたい！"
+
+	para "のみものを　あげる？"
+	done
+
+_CeladonMartRoofCurrentFloorSignText::
+	text "おくじょう　ひろば"
+	line "じどうはんばいき"
+	done
+
+_VendingMachineText1::
+	text "じどうはんばいきだ！"
+	line "メニューは　これだ！"
+	prompt
+
+_VendingMachineText4::
+	text "おかねが"
+	line "たりない！"
+	done
+
+_VendingMachineText5::
+	text_ram wStringBuffer
+	text "が"
+	line "でてきた！"
+	done
+
+_VendingMachineText6::
+	text "もう　にもつが"
+	line "はいらない！"
+	done
+
+_VendingMachineText7::
+	text "のどは"
+	line "かわいていない！"
+	done

@@ -1,30 +1,30 @@
 _CeladonMart4FSuperNerdText::
-	text "I'm getting a"
-	line "gift for COPYCAT"
-	cont "in CERULEAN CITY."
+	text "ハナダシティの"
+	line "ものまねむすめに"
+	cont "プレゼントを　かうんだ。"
 
-	para "It's got to be a"
-	line "# DOLL. They"
-	cont "are trendy!"
+	para "やっぱり"
+	line "ピッピにんぎょうだね。"
+	cont "はやってるから！"
 	done
 
 _CeladonMart4FYoungsterText::
-	text "I heard something"
-	line "useful."
+	text "いいこと　きいたよ。"
 
-	para "You can run from"
-	line "wild #MON by"
-	cont "distracting them"
-	cont "with a # DOLL!"
+	para "ピッピにんぎょうで"
+	line "やせいの　ポケモンの"
+	cont "きを　ひけば"
+	cont "にげられるんだって！"
 	done
 
 _CeladonMart4FCurrentFloorSignText::
-	text "Express yourself"
-	line "with gifts!"
+	text "プレゼントで"
+	line "きもちを　つたえよう！"
 
-	para "4F: WISEMAN GIFTS"
+	para "4かい　ワイズマン"
+	line "ギフト"
 
-	para "Evolution Special!"
-	line "Element STONEs on"
-	cont "sale now!"
+	para "しんかの　とくばい！"
+	line "しんかの　いし"
+	cont "はつばい　ちゅう！"
 	done

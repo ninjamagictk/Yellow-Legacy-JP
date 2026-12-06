@@ -1,93 +1,95 @@
 _CeladonMart3FGameBoyKid1Text::
-	text "Captured #MON"
-	line "are registered"
-	cont "with an ID No."
-	cont "and OT, the name"
-	cont "of the Original"
-	cont "Trainer that"
-	cont "caught it!"
+	text "つかまえた　ポケモンには"
+	line "アイディーナンバーと"
+	cont "さいしょに　つかまえた"
+	cont "おやの　なまえが"
+	cont "とうろく　されるんだ！"
 	done
 
 _CeladonMart3FGameBoyKid2Text::
-	text "All right!"
+	text "やった！"
 
-	para "My buddy's going"
-	line "to trade me his"
-	cont "KANGASKHAN for my"
-	cont "GRAVELER!"
+	para "ともだちが"
+	line "ガルーラを　ぼくの"
+	cont "ゴローンと"
+	cont "こうかん　してくれる！"
 	done
 
 _CeladonMart3FGameBoyKid3Text::
-	text "Come on GRAVELER!"
+	text "こい　ゴローン！"
 
-	para "I love GRAVELER!"
-	line "I collect them!"
+	para "ゴローン　だいすき！"
+	line "あつめてるんだ！"
 	done
 
 _CeladonMart3FLittleBoyText::
-	text "You can identify"
-	line "#MON you got"
-	cont "in trades by"
-	cont "their ID Numbers!"
+	text "こうかんで　もらった"
+	line "ポケモンは"
+	cont "アイディーナンバーで"
+	cont "みわけられるよ！"
 	done
 
 _CeladonMart3FSNESText::
-	text "It's an SNES!"
+	text "スーパーファミコンだ！"
 	done
 
 _CeladonMart3FRPGText::
-	text "An RPG! There's"
-	line "no time for that!"
+	text "ロールプレイングゲーム！"
+	line "あそぶ　ひまは　ない！"
 	done
 
 _CeladonMart3FSportsGameText::
-	text "A sports game!"
-	line "Dad'll like that!"
+	text "スポーツゲーム！"
+	line "パパが　よろこびそう！"
 	done
 
 _CeladonMart3FPuzzleGameText::
-	text "A puzzle game!"
-	line "Looks addictive!"
+	text "パズルゲーム！"
+	line "はまりそうだ！"
 	done
 
 _CeladonMart3FFightingGameText::
-	text "A fighting game!"
-	line "Looks tough!"
+	text "かくとうゲーム！"
+	line "むずかしそう！"
 	done
 
 _CeladonMart3FCurrentFloorSignText::
-	text "3F: TV GAME SHOP"
+	text "3かい　テレビゲーム"
+	line "ショップ"
 	done
 
 _CeladonMart3FPokemonPosterText::
-	text "Red and Blue!"
-	line "Both are #MON!"
+	text "あかと　みどり！"
+	line "どっちも　ポケモン！"
 	done
 
 _CeladonMart3FClerkTM18PreReceiveText::
-	text "Oh, hi! I finally"
-	line "finished #MON!"
+	text "やあ！　やっと"
+	line "ポケモンを"
+	cont "クリア　したよ！"
 
-	para "Not done yet?"
-	line "This might be"
-	cont "useful!"
+	para "きみは　まだ？"
+	line "これが"
+	cont "やくに　たつかも！"
 	prompt
 
 _CeladonMart3FClerkReceivedTM18Text::
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _CeladonMart3FClerkTM18ExplanationText::
-	text "TM18 is COUNTER!"
-	line "Not like the one"
-	cont "I'm leaning on,"
-	cont "mind you!"
+	text "わざマシン18は"
+	line "カウンター！"
+	cont "ぼくが　もたれてる"
+	cont "カウンターじゃ"
+	cont "ないからね！"
 	done
 
 _CeladonMart3FClerkTM18NoRoomText::
-	text "Your pack is full"
-	line "of items!"
+	text "にもつが"
+	line "いっぱいだね！"
 	done

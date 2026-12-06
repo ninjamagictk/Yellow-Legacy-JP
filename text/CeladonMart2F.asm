@@ -1,22 +1,22 @@
 _CeladonMart2FMiddleAgedManText::
-	text "SUPER REPEL keeps"
-	line "weak #MON at"
-	cont "bay..."
+	text "シルバースプレーは"
+	line "よわい　ポケモンを"
+	cont "よせつけない⋯"
 
-	para "Hmm, it's a more"
-	line "powerful REPEL!"
+	para "ふむ　むしよけスプレーの"
+	line "つよい　やつか！"
 	done
 
 _CeladonMart2FGirlText::
-	text "For long outings,"
-	line "you should buy"
-	cont "REVIVE."
+	text "ながい　たびには"
+	line "げんきのかけらを"
+	cont "かって　おくと　いいわ。"
 	done
 
 _CeladonMart2FCurrentFloorSignText::
-	text "Top Grade Items"
-	line "for Trainers!"
+	text "トレーナーの　ための"
+	line "こうきゅうひん！"
 
-	para "2F: TRAINER'S"
-	line "    MARKET"
+	para "2かい　トレーナーズ"
+	line "マーケット"
 	done

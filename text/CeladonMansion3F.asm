@@ -1,118 +1,119 @@
 _CeladonMansion3FProgrammerText::
-	text "Me? I'm the"
-	line "programmer!"
+	text "ぼく？"
+	line "プログラマーだよ！"
 	done
 
 _CeladonMansion3FProgrammerText2::
-	text "Me? I'm the"
-	line "programmer!"
+	text "ぼく？"
+	line "プログラマーだよ！"
 
-	para "What a surprise!"
-	line "I never expected"
-	cont "anyone to fill a"
-	cont "#DEX."
+	para "おどろいた！"
+	line "ずかんを　うめる"
+	cont "ひとが　いるなんて"
+	cont "おもわなかった。"
 	done
 
 _CeladonMansion3FGraphicArtistText::
-	text "I'm the graphic"
-	line "artist!"
-	cont "I drew you!"
+	text "わたしは"
+	line "グラフィッカー！"
+	cont "あなたを　かいたのよ！"
 	done
 
 _CeladonMansion3FGraphicArtistText2::
-	text "I'm the graphic"
-	line "artist!"
+	text "わたしは"
+	line "グラフィッカー！"
 
-	para "Wow, you finished"
-	line "your #DEX!"
-	cont "Want me to PRINT"
-	cont "out a DIPLOMA"
-	cont "as proof?"
+	para "すごい　ずかんを"
+	line "かんせい　させたのね！"
+	cont "しょうめいに"
+	cont "しょうじょうを"
+	cont "プリント　する？"
 	done
 
 _CeladonMansion3FGraphicArtistText3::
-	text "Just tell me if"
-	line "you want to PRINT"
-	cont "out a DIPLOMA."
+	text "しょうじょうを"
+	line "プリント　したく"
+	cont "なったら　いってね。"
 	done
 
 _CeladonMansion3FGraphicArtistText4::
-	text "All done!"
+	text "できたわ！"
 	done
 
 _CeladonMansion3FGraphicArtistText5::
-	text "OK, let's not"
-	line "PRINT."
+	text "じゃあ　プリントは"
+	line "やめて　おくわね。"
 	done
 
 _CeladonMansion3FWriterText::
-	text "I wrote the story!"
-	line "Isn't ERIKA cute?"
+	text "ぼくが　シナリオを"
+	line "かいたんだ！"
+	cont "エリカって　かわいいだろ？"
 
-	para "I like MISTY a"
-	line "lot too!"
+	para "カスミも"
+	line "だいすきなんだ！"
 
-	para "Oh, and SABRINA,"
-	line "I like her!"
+	para "それに　ナツメも"
+	line "すきだなあ！"
 	done
 
 _CeladonMansion3FWriterText2::
-	text "I wrote the story!"
+	text "ぼくが　シナリオを"
+	line "かいたんだ！"
 
-	para "It's great you"
-	line "caught all the"
-	cont "#MON! Thanks!"
+	para "ポケモンを　ぜんぶ"
+	line "つかまえるなんて"
+	cont "すごいね！　ありがとう！"
 	done
 
 _CeladonMansion3FGameDesignerText::
-	text "Is that right?"
+	text "そうなのかい？"
 
-	para "I'm the game"
-	line "designer!"
+	para "わたしは"
+	line "ゲームデザイナーだ！"
 
-	para "Filling up your"
-	line "#DEX is tough,"
-	cont "but don't quit!"
+	para "ずかんを　うめるのは"
+	line "たいへんだけど"
+	cont "あきらめないでね！"
 
-	para "When you finish,"
-	line "come tell me!"
+	para "かんせい　したら"
+	line "おしえて　くれよ！"
 	done
 
 _CeladonMansion3FGameDesignerCompletedDexText::
-	text "Wow! Excellent!"
-	line "You completed"
-	cont "your #DEX!"
-	cont "Congratulations!"
-	cont "...@"
+	text "すごい！"
+	line "ずかんを"
+	cont "かんせい　させたね！"
+	cont "おめでとう！"
+	cont "⋯@"
 	text_end
 
 _CeladonMansion3FGameDesignerCompletedDexText2::
-	text "Go show off your"
-	line "DIPLOMA to"
-	cont "the development"
-	cont "crew."
+	text "しょうじょうを"
+	line "かいはつ　スタッフに"
+	cont "みせて　あげてね。"
 	done
 
 _CeladonMansion3FGameProgramPCText::
-	text "It's the game"
-	line "program! Messing"
-	cont "with it could bug"
-	cont "out the game!"
+	text "ゲームの"
+	line "プログラムだ！"
+	cont "さわったら　バグが"
+	cont "でるかも　しれない！"
 	done
 
 _CeladonMansion3FPlayingGamePCText::
-	text "Someone's playing"
-	line "a game instead of"
-	cont "working!"
+	text "だれかが　しごとを"
+	line "サボって　ゲームを"
+	cont "あそんでいる！"
 	done
 
 _CeladonMansion3FGameScriptPCText::
-	text "It's the script!"
-	line "Better not look"
-	cont "at the ending!"
+	text "シナリオだ！"
+	line "エンディングは"
+	cont "みない　ほうが　いい！"
 	done
 
 _CeladonMansion3FDevRoomSignText::
-	text "GAME FREAK"
-	line "Development Room"
+	text "ゲームフリーク"
+	line "かいはつしつ"
 	done
