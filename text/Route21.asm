@@ -1,137 +1,139 @@
 _Route21Fisher1BattleText::
-	text "You want to know"
-	line "if the fish are"
-	cont "biting?"
+	text "つれてるか"
+	line "しりたいのか？"
 	done
 
 _Route21Fisher1EndBattleText::
-	text "Dang!"
+	text "くそっ！"
 	prompt
 
 _Route21Fisher1AfterBattleText::
-	text "I can't catch"
-	line "anything good!"
+	text "ろくな　ものが"
+	line "つれないんだ！"
 	done
 
 _Route21Fisher2BattleText::
-	text "I got a big haul!"
-	line "Wanna go for it?"
+	text "たいりょうだぜ！"
+	line "しょうぶ　するか？"
 	done
 
 _Route21Fisher2EndBattleText::
-	text "Darn"
-	line "MAGIKARP!"
+	text "また"
+	line "コイキングか！"
 	prompt
 
 _Route21Fisher2AfterBattleText::
-	text "I seem to only"
-	line "catch MAGIKARP!"
+	text "コイキングしか"
+	line "つれないみたいだ！"
 	done
 
 _Route21Swimmer1BattleText::
-	text "The sea cleanses"
-	line "my body and soul!"
+	text "うみは　からだも"
+	line "こころも　きよめる！"
 	done
 
 _Route21Swimmer1EndBattleText::
-	text "Ayah!"
+	text "あいやー！"
 	prompt
 
 _Route21Swimmer1AfterBattleText::
-	text "I like the"
-	line "mountains too!"
+	text "やまも"
+	line "すきだけどね！"
 	done
 
 _Route21Swimmer2BattleText::
-	text "What's wrong with"
-	line "me swimming?"
+	text "おれが　およいでちゃ"
+	line "わるいのか？"
 	done
 
 _Route21Swimmer2EndBattleText::
-	text "Cheap"
-	line "shot!"
+	text "ひきょう"
+	line "だぞ！"
 	prompt
 
 _Route21Swimmer2AfterBattleText::
-	text "I look like what?"
-	line "A studded inner"
-	cont "tube? Get lost!"
+	text "なんに　みえるって？"
+	line "トゲトゲの　うきわ？"
+	cont "うるさい！"
 	done
 
 _Route21Swimmer3BattleText::
-	text "I caught all my"
-	line "#MON at sea!"
+	text "ぼくの　ポケモンは"
+	line "みんな　うみで"
+	cont "つかまえたんだ！"
 	done
 
 _Route21Swimmer3EndBattleText::
-	text "Diver!!"
-	line "Down!!"
+	text "ダイバー！"
+	line "ダウン！"
 	prompt
 
 _Route21Swimmer3AfterBattleText::
-	text "Where'd you catch"
-	line "your #MON?"
+	text "きみは　どこで"
+	line "ポケモンを"
+	cont "つかまえたの？"
 	done
 
 _Route21Swimmer4BattleText::
-	text "Right now, I'm in"
-	line "a triathlon meet!"
+	text "いまは"
+	line "トライアスロンの"
+	cont "たいかい　ちゅうなんだ！"
 	done
 
 _Route21Swimmer4EndBattleText::
-	text "Pant..."
-	line "pant...pant..."
+	text "ハア⋯"
+	line "ハア⋯　ハア⋯"
 	prompt
 
 _Route21Swimmer4AfterBattleText::
-	text "I'm beat!"
-	line "But, I still have"
-	cont "the bike race and"
-	cont "marathon left!"
+	text "へとへとだ！"
+	line "でも　まだ"
+	cont "じてんしゃと"
+	cont "マラソンが　のこってる！"
 	done
 
 _Route21Swimmer5BattleText::
-	text "Ahh! Feel the sun"
-	line "and the wind!"
+	text "ああ！　たいようと"
+	line "かぜを　かんじる！"
 	done
 
 _Route21Swimmer5EndBattleText::
-	text "Yow!"
-	line "I lost!"
+	text "うわっ！"
+	line "まけた！"
 	prompt
 
 _Route21Swimmer5AfterBattleText::
-	text "I'm sunburnt to a"
-	line "crisp!"
+	text "ひやけで"
+	line "まっくろこげだ！"
 	done
 
 _Route21Fisher3BattleText::
-	text "Hey, don't scare"
-	line "away the fish!"
+	text "おい　さかなが"
+	line "にげるだろ！"
 	done
 
 _Route21Fisher3EndBattleText::
-	text "Sorry!"
-	line "I didn't mean it!"
+	text "わるかった！"
+	line "わざとじゃ　ないんだ！"
 	prompt
 
 _Route21Fisher3AfterBattleText::
-	text "I was just angry"
-	line "that I couldn't"
-	cont "catch anything."
+	text "なにも　つれなくて"
+	line "イライラ　してた"
+	cont "だけなんだ。"
 	done
 
 _Route21Fisher4BattleText::
-	text "Keep me company"
-	line "'til I get a hit!"
+	text "あたりが　くるまで"
+	line "つきあって　くれ！"
 	done
 
 _Route21Fisher4EndBattleText::
-	text "That"
-	line "burned some time."
+	text "いい"
+	line "ひまつぶしに　なった。"
 	prompt
 
 _Route21Fisher4AfterBattleText::
-	text "Oh wait! I got a"
-	line "bite! Yeah!"
+	text "おっ　まて！"
+	line "かかった！　やった！"
 	done

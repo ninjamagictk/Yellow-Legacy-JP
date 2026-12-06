@@ -1,155 +1,159 @@
 _Route20Swimmer1BattleText::
-	text "The water is"
-	line "shallow here."
+	text "ここは"
+	line "あさせ　なのよ。"
 	done
 
 _Route20Swimmer1EndBattleText::
-	text "Splash!"
+	text "バシャッ！"
 	prompt
 
 _Route20Swimmer1AfterBattleText::
-	text "I wish I could"
-	line "ride my #MON."
+	text "わたしも　ポケモンに"
+	line "のれたら　いいのに。"
 	done
 
 _Route20Swimmer2BattleText::
-	text "SEAFOAM is a"
-	line "quiet getaway!"
+	text "ふたごじまは"
+	line "しずかな　かくれがよ！"
 	done
 
 _Route20Swimmer2EndBattleText::
-	text "Quit it!"
+	text "やめてよ！"
 	prompt
 
 _Route20Swimmer2AfterBattleText::
-	text "There's a huge"
-	line "cavern underneath"
-	cont "this island."
+	text "この　しまの　したには"
+	line "おおきな　どうくつが"
+	cont "あるのよ。"
 	done
 
 _Route20Swimmer3BattleText::
-	text "I love floating"
-	line "with the fishes!"
+	text "さかなと　いっしょに"
+	line "ぷかぷか"
+	cont "うかぶのが　すき！"
 	done
 
 _Route20Swimmer3EndBattleText::
-	text "Yowch!"
+	text "いたっ！"
 	prompt
 
 _Route20Swimmer3AfterBattleText::
-	text "Want to float"
-	line "with me?"
+	text "いっしょに"
+	line "うかばない？"
 	done
 
 _Route20Swimmer4BattleText::
-	text "Are you on"
-	line "vacation too?"
+	text "あなたも"
+	line "バカンス？"
 	done
 
 _Route20Swimmer4EndBattleText::
-	text "No"
-	line "mercy at all!"
+	text "ようしゃ"
+	line "ないのね！"
 	prompt
 
 _Route20Swimmer4AfterBattleText::
-	text "SEAFOAM used to"
-	line "be one island!"
+	text "ふたごじまは"
+	line "むかし　ひとつの"
+	cont "しま　だったのよ！"
 	done
 
 _Route20Swimmer5BattleText::
-	text "Check out my buff"
-	line "physique!"
+	text "おれの　きたえた"
+	line "からだを　みろ！"
 	done
 
 _Route20Swimmer5EndBattleText::
-	text "Wimpy!"
+	text "よわっちい！"
 	prompt
 
 _Route20Swimmer5AfterBattleText::
-	text "I should've been"
-	line "buffing up my"
-	cont "#MON, not me!"
+	text "おれじゃなくて"
+	line "ポケモンを"
+	cont "きたえるべき　だった！"
 	done
 
 _Route20Swimmer6BattleText::
-	text "Why are you"
-	line "riding a #MON?"
-	cont "Can't you swim?"
+	text "なんで　ポケモンに"
+	line "のってるんだ？"
+	cont "およげないのか？"
 	done
 
 _Route20Swimmer6EndBattleText::
-	text "Ouch!"
-	line "Torpedoed!"
+	text "いてっ！"
+	line "ぎょらいを　くらった！"
 	prompt
 
 _Route20Swimmer6AfterBattleText::
-	text "Riding a #MON"
-	line "sure looks fun!"
+	text "ポケモンに　のるのも"
+	line "たのしそうだな！"
 	done
 
 _Route20CooltrainerMBattleText::
-	text "I rode my bird"
-	line "#MON here!"
+	text "とりポケモンに"
+	line "のって　きたんだ！"
 	done
 
 _Route20CooltrainerMEndBattleText::
-	text "Oh"
-	line "no!"
+	text "そんな"
+	line "ばかな！"
 	prompt
 
 _Route20CooltrainerMAfterBattleText::
-	text "My birds can't"
-	line "FLY me back!"
+	text "これじゃ"
+	line "そらをとぶで"
+	cont "かえれない！"
 	done
 
 _Route20Swimmer7BattleText::
-	text "My boy friend gave"
-	line "me big pearls!"
+	text "かれしに　おおきな"
+	line "しんじゅを　もらったの！"
 	done
 
 _Route20Swimmer7EndBattleText::
-	text "Don't"
-	line "touch my pearls!"
+	text "しんじゅに"
+	line "さわらないで！"
 	prompt
 
 _Route20Swimmer7AfterBattleText::
-	text "Will my pearls"
-	line "grow bigger"
-	cont "inside CLOYSTER?"
+	text "パルシェンの　なかに"
+	line "いれたら　しんじゅは"
+	cont "おおきく　なるかしら？"
 	done
 
 _Route20Swimmer8BattleText::
-	text "I swam here from"
-	line "CINNABAR ISLAND!"
+	text "グレンじまから"
+	line "およいで　きたんだ！"
 	done
 
 _Route20Swimmer8EndBattleText::
-	text "I'm"
-	line "so disappointed!"
+	text "がっかり"
+	line "だよ！"
 	prompt
 
 _Route20Swimmer8AfterBattleText::
-	text "#MON have"
-	line "taken over an"
-	cont "abandoned mansion"
-	cont "on CINNABAR!"
+	text "グレンじまの"
+	line "すてられた　やしきは"
+	cont "ポケモンに"
+	cont "のっとられたんだ！"
 	done
 
 _Route20Swimmer9BattleText::
-	text "CINNABAR, in the"
-	line "west, has a LAB"
-	cont "for #MON."
+	text "にしの　グレンじまには"
+	line "ポケモンの"
+	cont "けんきゅうじょが"
+	cont "あるのよ。"
 	done
 
 _Route20Swimmer9EndBattleText::
-	text "Wait!"
+	text "まって！"
 	prompt
 
 _Route20Swimmer9AfterBattleText::
-	text "CINNABAR is a "
-	line "volcanic island!"
+	text "グレンじまは"
+	line "かざんの　しまなの！"
 	done
 
 _Route20SeafoamIslandsSignText::
-	text "SEAFOAM ISLANDS"
+	text "ふたごじま"
 	done

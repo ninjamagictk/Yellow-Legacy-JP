@@ -1,0 +1,510 @@
+# 19〜21ばんすいどう・ふたごじま
+@@ text/Route19.asm
+_Route19CooltrainerM1BattleText::
+	text "およぐ　まえに"
+	line "じゅんび　うんどうだ！"
+	done
+
+_Route19CooltrainerM1EndBattleText::
+	text "からだが"
+	line "あたたまった！"
+	prompt
+
+_Route19CooltrainerM1AfterBattleText::
+	text "ありがとう！"
+	line "これで　およげるぞ！"
+	done
+
+_Route19CooltrainerM2BattleText::
+	text "まて！　いきなり"
+	line "はいると　しんぞうに"
+	cont "わるいぞ！"
+	done
+
+_Route19CooltrainerM2EndBattleText::
+	text "うう！"
+	line "つめたい！"
+	prompt
+
+_Route19CooltrainerM2AfterBattleText::
+	text "メノクラゲに"
+	line "きを　つけろ！"
+	done
+
+_Route19Swimmer1BattleText::
+	text "およぐの　だいすき！"
+	line "きみは　どう？"
+	done
+
+_Route19Swimmer1EndBattleText::
+	text "はらうち"
+	line "しちゃった！"
+	prompt
+
+_Route19Swimmer1AfterBattleText::
+	text "およぎなら"
+	line "ポケモンにも　まけない！"
+	done
+
+_Route19Swimmer2BattleText::
+	text "すいへいせんの"
+	line "むこうには"
+	cont "なにが　あるんだろう？"
+	done
+
+_Route19Swimmer2EndBattleText::
+	text "ガボッ！"
+	prompt
+
+_Route19Swimmer2AfterBattleText::
+	text "しまが"
+	line "ふたつ　みえる！"
+	done
+
+_Route19Swimmer3BattleText::
+	text "もぐって　ポケモンを"
+	line "さがしたけど"
+	cont "だめだった！"
+	done
+
+_Route19Swimmer3EndBattleText::
+	text "たすけて！"
+	prompt
+
+_Route19Swimmer3AfterBattleText::
+	text "うみの　ポケモンは"
+	line "つらないと"
+	cont "だめなんだ！"
+	done
+
+_Route19Swimmer4BattleText::
+	text "わすれる　ために"
+	line "うみを　みてるの！"
+	done
+
+_Route19Swimmer4EndBattleText::
+	text "うう！"
+	line "トラウマに　なりそう！"
+	prompt
+
+_Route19Swimmer4AfterBattleText::
+	text "わすれる　ために"
+	line "うみを　みてるのよ！"
+	done
+
+_Route19Swimmer5BattleText::
+	text "あなたの　のってる"
+	line "ポケモン　すてき！"
+	cont "かったら　ちょうだい？"
+	done
+
+_Route19Swimmer5EndBattleText::
+	text "あら！"
+	line "まけちゃった！"
+	prompt
+
+_Route19Swimmer5AfterBattleText::
+	text "ふたごじままでは"
+	line "まだまだ　とおいわよ。"
+	done
+
+_Route19Swimmer6BattleText::
+	text "すいえいは　さいこう！"
+	line "ひやけは　さいあく！"
+	done
+
+_Route19Swimmer6EndBattleText::
+	text "ショック！"
+	prompt
+
+_Route19Swimmer6AfterBattleText::
+	text "かれしが"
+	line "ふたごじままで"
+	cont "およぎたいって"
+	cont "いってたの。"
+	done
+
+_Route19Swimmer7BattleText::
+	text "この　あたりの　うみは"
+	line "きけんだぞ！"
+	done
+
+_Route19Swimmer7EndBattleText::
+	text "うわっ！"
+	line "あぶない！"
+	prompt
+
+_Route19Swimmer7AfterBattleText::
+	text "あしが　つった！"
+	line "ガボ　ガボ⋯"
+	done
+
+_Route19Swimmer8BattleText::
+	text "ここまで　およいで"
+	line "きたけど　つかれた。"
+	done
+
+_Route19Swimmer8EndBattleText::
+	text "もう"
+	line "くたくただ⋯"
+	prompt
+
+_Route19Swimmer8AfterBattleText::
+	text "ラプラスは"
+	line "おおきいから"
+	cont "のっても　ぬれ"
+	cont "ないんだろうな。"
+	done
+
+_Route19SignText::
+	text "19ばんすいどう"
+	line "セキチクシティ　ー"
+	cont "ふたごじま"
+	done
+
+@@ text/Route20.asm
+_Route20Swimmer1BattleText::
+	text "ここは"
+	line "あさせ　なのよ。"
+	done
+
+_Route20Swimmer1EndBattleText::
+	text "バシャッ！"
+	prompt
+
+_Route20Swimmer1AfterBattleText::
+	text "わたしも　ポケモンに"
+	line "のれたら　いいのに。"
+	done
+
+_Route20Swimmer2BattleText::
+	text "ふたごじまは"
+	line "しずかな　かくれがよ！"
+	done
+
+_Route20Swimmer2EndBattleText::
+	text "やめてよ！"
+	prompt
+
+_Route20Swimmer2AfterBattleText::
+	text "この　しまの　したには"
+	line "おおきな　どうくつが"
+	cont "あるのよ。"
+	done
+
+_Route20Swimmer3BattleText::
+	text "さかなと　いっしょに"
+	line "ぷかぷか"
+	cont "うかぶのが　すき！"
+	done
+
+_Route20Swimmer3EndBattleText::
+	text "いたっ！"
+	prompt
+
+_Route20Swimmer3AfterBattleText::
+	text "いっしょに"
+	line "うかばない？"
+	done
+
+_Route20Swimmer4BattleText::
+	text "あなたも"
+	line "バカンス？"
+	done
+
+_Route20Swimmer4EndBattleText::
+	text "ようしゃ"
+	line "ないのね！"
+	prompt
+
+_Route20Swimmer4AfterBattleText::
+	text "ふたごじまは"
+	line "むかし　ひとつの"
+	cont "しま　だったのよ！"
+	done
+
+_Route20Swimmer5BattleText::
+	text "おれの　きたえた"
+	line "からだを　みろ！"
+	done
+
+_Route20Swimmer5EndBattleText::
+	text "よわっちい！"
+	prompt
+
+_Route20Swimmer5AfterBattleText::
+	text "おれじゃなくて"
+	line "ポケモンを"
+	cont "きたえるべき　だった！"
+	done
+
+_Route20Swimmer6BattleText::
+	text "なんで　ポケモンに"
+	line "のってるんだ？"
+	cont "およげないのか？"
+	done
+
+_Route20Swimmer6EndBattleText::
+	text "いてっ！"
+	line "ぎょらいを　くらった！"
+	prompt
+
+_Route20Swimmer6AfterBattleText::
+	text "ポケモンに　のるのも"
+	line "たのしそうだな！"
+	done
+
+_Route20CooltrainerMBattleText::
+	text "とりポケモンに"
+	line "のって　きたんだ！"
+	done
+
+_Route20CooltrainerMEndBattleText::
+	text "そんな"
+	line "ばかな！"
+	prompt
+
+_Route20CooltrainerMAfterBattleText::
+	text "これじゃ"
+	line "そらをとぶで"
+	cont "かえれない！"
+	done
+
+_Route20Swimmer7BattleText::
+	text "かれしに　おおきな"
+	line "しんじゅを　もらったの！"
+	done
+
+_Route20Swimmer7EndBattleText::
+	text "しんじゅに"
+	line "さわらないで！"
+	prompt
+
+_Route20Swimmer7AfterBattleText::
+	text "パルシェンの　なかに"
+	line "いれたら　しんじゅは"
+	cont "おおきく　なるかしら？"
+	done
+
+_Route20Swimmer8BattleText::
+	text "グレンじまから"
+	line "およいで　きたんだ！"
+	done
+
+_Route20Swimmer8EndBattleText::
+	text "がっかり"
+	line "だよ！"
+	prompt
+
+_Route20Swimmer8AfterBattleText::
+	text "グレンじまの"
+	line "すてられた　やしきは"
+	cont "ポケモンに"
+	cont "のっとられたんだ！"
+	done
+
+_Route20Swimmer9BattleText::
+	text "にしの　グレンじまには"
+	line "ポケモンの"
+	cont "けんきゅうじょが"
+	cont "あるのよ。"
+	done
+
+_Route20Swimmer9EndBattleText::
+	text "まって！"
+	prompt
+
+_Route20Swimmer9AfterBattleText::
+	text "グレンじまは"
+	line "かざんの　しまなの！"
+	done
+
+_Route20SeafoamIslandsSignText::
+	text "ふたごじま"
+	done
+
+@@ text/SeafoamIslandsB4F.asm
+_SeafoamIslandsB4FArticunoBattleText::
+	text "ギャオー！@"
+	text_end
+
+_SeafoamIslandsB4FBouldersSignText::
+	text "いわで　みずの"
+	line "ながれが"
+	cont "かわる　かも！"
+	done
+
+_SeafoamIslandsB4FDangerSignText::
+	text "きけん"
+	line "ながれが　はやい！"
+	done
+
+_SeafoamIslandsWeebraBattleText1::
+	text "ここまで　くるとは"
+	line "なかなか"
+	cont "つよいんだろ？"
+
+	para "なら　こっちも"
+	line "てかげんは"
+	cont "いらないな。"
+	done
+
+_SeafoamIslandsWeebraEndBattleText1::
+	text "いい　うごきだ！"
+
+	para "おれの"
+	line "「やじゅうの　しんずい"
+	cont "スタイル」が"
+	cont "でるところ　だったぜ！"
+	done
+
+_SeafoamIslandsWeebraAfterBattleText1::
+	text "ほんとは　チームは"
+	line "れいとう　より"
+	cont "なまの　ほうが"
+	cont "すきなんだけど"
+
+	para "まあ　すきに"
+	line "やりなよ！"
+	done
+
+@@ text/Route21.asm
+_Route21Fisher1BattleText::
+	text "つれてるか"
+	line "しりたいのか？"
+	done
+
+_Route21Fisher1EndBattleText::
+	text "くそっ！"
+	prompt
+
+_Route21Fisher1AfterBattleText::
+	text "ろくな　ものが"
+	line "つれないんだ！"
+	done
+
+_Route21Fisher2BattleText::
+	text "たいりょうだぜ！"
+	line "しょうぶ　するか？"
+	done
+
+_Route21Fisher2EndBattleText::
+	text "また"
+	line "コイキングか！"
+	prompt
+
+_Route21Fisher2AfterBattleText::
+	text "コイキングしか"
+	line "つれないみたいだ！"
+	done
+
+_Route21Swimmer1BattleText::
+	text "うみは　からだも"
+	line "こころも　きよめる！"
+	done
+
+_Route21Swimmer1EndBattleText::
+	text "あいやー！"
+	prompt
+
+_Route21Swimmer1AfterBattleText::
+	text "やまも"
+	line "すきだけどね！"
+	done
+
+_Route21Swimmer2BattleText::
+	text "おれが　およいでちゃ"
+	line "わるいのか？"
+	done
+
+_Route21Swimmer2EndBattleText::
+	text "ひきょう"
+	line "だぞ！"
+	prompt
+
+_Route21Swimmer2AfterBattleText::
+	text "なんに　みえるって？"
+	line "トゲトゲの　うきわ？"
+	cont "うるさい！"
+	done
+
+_Route21Swimmer3BattleText::
+	text "ぼくの　ポケモンは"
+	line "みんな　うみで"
+	cont "つかまえたんだ！"
+	done
+
+_Route21Swimmer3EndBattleText::
+	text "ダイバー！"
+	line "ダウン！"
+	prompt
+
+_Route21Swimmer3AfterBattleText::
+	text "きみは　どこで"
+	line "ポケモンを"
+	cont "つかまえたの？"
+	done
+
+_Route21Swimmer4BattleText::
+	text "いまは"
+	line "トライアスロンの"
+	cont "たいかい　ちゅうなんだ！"
+	done
+
+_Route21Swimmer4EndBattleText::
+	text "ハア⋯"
+	line "ハア⋯　ハア⋯"
+	prompt
+
+_Route21Swimmer4AfterBattleText::
+	text "へとへとだ！"
+	line "でも　まだ"
+	cont "じてんしゃと"
+	cont "マラソンが　のこってる！"
+	done
+
+_Route21Swimmer5BattleText::
+	text "ああ！　たいようと"
+	line "かぜを　かんじる！"
+	done
+
+_Route21Swimmer5EndBattleText::
+	text "うわっ！"
+	line "まけた！"
+	prompt
+
+_Route21Swimmer5AfterBattleText::
+	text "ひやけで"
+	line "まっくろこげだ！"
+	done
+
+_Route21Fisher3BattleText::
+	text "おい　さかなが"
+	line "にげるだろ！"
+	done
+
+_Route21Fisher3EndBattleText::
+	text "わるかった！"
+	line "わざとじゃ　ないんだ！"
+	prompt
+
+_Route21Fisher3AfterBattleText::
+	text "なにも　つれなくて"
+	line "イライラ　してた"
+	cont "だけなんだ。"
+	done
+
+_Route21Fisher4BattleText::
+	text "あたりが　くるまで"
+	line "つきあって　くれ！"
+	done
+
+_Route21Fisher4EndBattleText::
+	text "いい"
+	line "ひまつぶしに　なった。"
+	prompt
+
+_Route21Fisher4AfterBattleText::
+	text "おっ　まて！"
+	line "かかった！　やった！"
+	done

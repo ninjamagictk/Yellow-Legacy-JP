@@ -1,157 +1,161 @@
 _Route19CooltrainerM1BattleText::
-	text "Have to warm up"
-	line "before my swim!"
+	text "およぐ　まえに"
+	line "じゅんび　うんどうだ！"
 	done
 
 _Route19CooltrainerM1EndBattleText::
-	text "All"
-	line "warmed up!"
+	text "からだが"
+	line "あたたまった！"
 	prompt
 
 _Route19CooltrainerM1AfterBattleText::
-	text "Thanks, kid! I'm"
-	line "ready for a swim!"
+	text "ありがとう！"
+	line "これで　およげるぞ！"
 	done
 
 _Route19CooltrainerM2BattleText::
-	text "Wait! You'll have"
-	line "a heart attack!"
+	text "まて！　いきなり"
+	line "はいると　しんぞうに"
+	cont "わるいぞ！"
 	done
 
 _Route19CooltrainerM2EndBattleText::
-	text "Ooh!"
-	line "That's chilly!"
+	text "うう！"
+	line "つめたい！"
 	prompt
 
 _Route19CooltrainerM2AfterBattleText::
-	text "Watch out for"
-	line "TENTACOOL!"
+	text "メノクラゲに"
+	line "きを　つけろ！"
 	done
 
 _Route19Swimmer1BattleText::
-	text "I love swimming!"
-	line "What about you?"
+	text "およぐの　だいすき！"
+	line "きみは　どう？"
 	done
 
 _Route19Swimmer1EndBattleText::
-	text "Belly"
-	line "flop!"
+	text "はらうち"
+	line "しちゃった！"
 	prompt
 
 _Route19Swimmer1AfterBattleText::
-	text "I can beat #MON"
-	line "at swimming!"
+	text "およぎなら"
+	line "ポケモンにも　まけない！"
 	done
 
 _Route19Swimmer2BattleText::
-	text "What's beyond the"
-	line "horizon?"
+	text "すいへいせんの"
+	line "むこうには"
+	cont "なにが　あるんだろう？"
 	done
 
 _Route19Swimmer2EndBattleText::
-	text "Glub!"
+	text "ガボッ！"
 	prompt
 
 _Route19Swimmer2AfterBattleText::
-	text "I see a couple of"
-	line "islands!"
+	text "しまが"
+	line "ふたつ　みえる！"
 	done
 
 _Route19Swimmer3BattleText::
-	text "I tried diving"
-	line "for #MON, but"
-	cont "it was a no go!"
+	text "もぐって　ポケモンを"
+	line "さがしたけど"
+	cont "だめだった！"
 	done
 
 _Route19Swimmer3EndBattleText::
-	text "Help!"
+	text "たすけて！"
 	prompt
 
 _Route19Swimmer3AfterBattleText::
-	text "You have to fish"
-	line "for sea #MON!"
+	text "うみの　ポケモンは"
+	line "つらないと"
+	cont "だめなんだ！"
 	done
 
 _Route19Swimmer4BattleText::
-	text "I look at the"
-	line "sea to forget!"
+	text "わすれる　ために"
+	line "うみを　みてるの！"
 	done
 
 _Route19Swimmer4EndBattleText::
-	text "Ooh!"
-	line "Traumatic!"
+	text "うう！"
+	line "トラウマに　なりそう！"
 	prompt
 
 _Route19Swimmer4AfterBattleText::
-	text "I'm looking at the"
-	line "sea to forget!"
+	text "わすれる　ために"
+	line "うみを　みてるのよ！"
 	done
 
 _Route19Swimmer5BattleText::
-	text "Oh, I just love"
-	line "your ride! Can I"
-	cont "have it if I win?"
+	text "あなたの　のってる"
+	line "ポケモン　すてき！"
+	cont "かったら　ちょうだい？"
 	done
 
 _Route19Swimmer5EndBattleText::
-	text "Oh!"
-	line "I lost!"
+	text "あら！"
+	line "まけちゃった！"
 	prompt
 
 _Route19Swimmer5AfterBattleText::
-	text "It's still a long"
-	line "way to go to"
-	cont "SEAFOAM ISLANDS."
+	text "ふたごじままでは"
+	line "まだまだ　とおいわよ。"
 	done
 
 _Route19Swimmer6BattleText::
-	text "Swimming's great!"
-	line "Sunburns aren't!"
+	text "すいえいは　さいこう！"
+	line "ひやけは　さいあく！"
 	done
 
 _Route19Swimmer6EndBattleText::
-	text "Shocker!"
+	text "ショック！"
 	prompt
 
 _Route19Swimmer6AfterBattleText::
-	text "My boy friend"
-	line "wanted to swim to"
-	cont "SEAFOAM ISLANDS."
+	text "かれしが"
+	line "ふたごじままで"
+	cont "およぎたいって"
+	cont "いってたの。"
 	done
 
 _Route19Swimmer7BattleText::
-	text "These waters are"
-	line "treacherous!"
+	text "この　あたりの　うみは"
+	line "きけんだぞ！"
 	done
 
 _Route19Swimmer7EndBattleText::
-	text "Ooh!"
-	line "Dangerous!"
+	text "うわっ！"
+	line "あぶない！"
 	prompt
 
 _Route19Swimmer7AfterBattleText::
-	text "I got a cramp!"
-	line "Glub, glub..."
+	text "あしが　つった！"
+	line "ガボ　ガボ⋯"
 	done
 
 _Route19Swimmer8BattleText::
-	text "I swam here, but"
-	line "I'm tired."
+	text "ここまで　およいで"
+	line "きたけど　つかれた。"
 	done
 
 _Route19Swimmer8EndBattleText::
-	text "I'm"
-	line "exhausted..."
+	text "もう"
+	line "くたくただ⋯"
 	prompt
 
 _Route19Swimmer8AfterBattleText::
-	text "LAPRAS is so big,"
-	line "it must keep you"
-	cont "dry on water."
+	text "ラプラスは"
+	line "おおきいから"
+	cont "のっても　ぬれ"
+	cont "ないんだろうな。"
 	done
 
 _Route19SignText::
-	text "SEA ROUTE 19"
-	line "FUCHSIA CITY -"
-	cont "SEAFOAM ISLANDS"
+	text "19ばんすいどう"
+	line "セキチクシティ　ー"
+	cont "ふたごじま"
 	done

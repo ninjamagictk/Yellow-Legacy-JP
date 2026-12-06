@@ -1,42 +1,43 @@
 _SeafoamIslandsB4FArticunoBattleText::
-	text "Gyaoo!@"
+	text "ギャオー！@"
 	text_end
 
 _SeafoamIslandsB4FBouldersSignText::
-	text "Boulders might"
-	line "change the flow"
-	cont "of water!"
+	text "いわで　みずの"
+	line "ながれが"
+	cont "かわる　かも！"
 	done
 
 _SeafoamIslandsB4FDangerSignText::
-	text "DANGER"
-	line "Fast current!"
+	text "きけん"
+	line "ながれが　はやい！"
 	done
 
 _SeafoamIslandsWeebraBattleText1::
-	text "You gotta be"
-	line "pretty strong"
-	cont "to get this far," 
-	cont "huh?"
-	
-	para "Then I guess"
-	line "we don't gotta"
-	cont "pull any punches."
+	text "ここまで　くるとは"
+	line "なかなか"
+	cont "つよいんだろ？"
+
+	para "なら　こっちも"
+	line "てかげんは"
+	cont "いらないな。"
 	done
 	
 _SeafoamIslandsWeebraEndBattleText1::
-	text "Nice moves!"
+	text "いい　うごきだ！"
 
-	para "I almost got off"
-	line "my 'Essence of"
-	cont "Beast Style' too!"
+	para "おれの"
+	line "「やじゅうの　しんずい"
+	cont "スタイル」が"
+	cont "でるところ　だったぜ！"
 	done
 
 _SeafoamIslandsWeebraAfterBattleText1::
-	text "Honestly I prefer"
-	line "my team fresh"
-	cont "never frozen,"
+	text "ほんとは　チームは"
+	line "れいとう　より"
+	cont "なまの　ほうが"
+	cont "すきなんだけど"
 
-	para "but you do you,"
-	line "bro!"
+	para "まあ　すきに"
+	line "やりなよ！"
 	done
