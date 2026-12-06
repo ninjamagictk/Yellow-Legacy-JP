@@ -1,41 +1,39 @@
 _MoveDeleterGreetingText::
-	text "Want me to make a"
-	line "#MON forget a"
-	cont "move?"
+	text "ポケモンに"
+	line "わざを　わすれさせて"
+	cont "ほしいかね？"
 	done
 
 _MoveDeleterSaidYesText::
-	text "Which #MON"
-	line "should forget a"
-	cont "move?"
+	text "どの　ポケモンに"
+	line "わすれさせるかね？"
 	prompt
 
 _MoveDeleterWhichMoveText::
-	text "Which move should"
-	line "it forget, then?"
+	text "では　どの　わざを"
+	line "わすれさせる？"
 	done
 
 _MoveDeleterConfirmText::
-	text "Make it forget"
-	line "@"
+	text "@"
 	text_ram wStringBuffer
-	text "?"
+	text "を"
+	line "わすれさせるかね？"
 	prompt
 
 _MoveDeleterForgotText::
 	text "@"
 	text_ram wStringBuffer
-	text " was"
-	line "forgotten!"
+	text "を"
+	line "きれいに　わすれた！"
 	prompt
 
 _MoveDeleterByeText::
-	text "Come visit me"
-	line "again!"
+	text "また　おいで！"
 	done
 
 _MoveDeleterOneMoveText::
-	text "That #MON"
-	line "has one move."
-	cont "Pick another?"
+	text "その　ポケモンは"
+	line "わざが　ひとつしか"
+	cont "ない。　ほかに　する？"
 	done

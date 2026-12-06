@@ -1,107 +1,113 @@
 _SummerBeachHouseSurfinDudeText1::
-	text "Whoa!"
+	text "おおっ！"
 
-	para "Your PIKACHU knows"
-	line "how to SURF! So,"
-	cont "I'm not alone..."
+	para "きみの　ピカチュウ"
+	line "なみのり　できるのか！"
+	cont "おれ　だけじゃ"
+	cont "なかったんだ⋯"
 
-	para "Great! You earned"
-	line "the right to SURF"
-	cont "with the DUDE!"
+	para "サイコー！"
+	line "きみには　おれと"
+	cont "なみに　のる"
+	cont "しかくが　ある！"
 
-	para "Give it a go?"
+	para "やってみる？"
 	done
 
 _SummerBeachHouseSurfinDudeText2::
-	text "Come SURF anytime,"
-	line "my friend!"
+	text "いつでも"
+	line "なみのりに　きなよ"
+	cont "ともよ！"
 	done
 
 _SummerBeachHouseSurfinDudeText3::
-	text "Wanna go SURF?"
+	text "なみのり　する？"
 	done
 
 _SummerBeachHouseSurfinDudeText4::
-	text "Dogs and burgers"
-	line "on special today!"
+	text "きょうは　ホットドッグと"
+	line "バーガーが　おすすめ！"
 	done
 
 _SummerBeachHousePikachuText::
-	text "PIKACHU: Pikaa"
+	text "ピカチュウ『ピカー』"
 	done
 
 _SummerBeachHousePoster1Text1::
-	text "SURFIN' DUDE's"
-	line "scribbles..."
+	text "なみのりおやじの"
+	line "らくがき⋯"
 
-	para "When I shoot the"
-	line "tube, the tunes"
-	cont "hit the groove!"
+	para "チューブを　ぬける"
+	line "とき　こころに"
+	cont "リズムが　ひびく！"
 	done
 
 _SummerBeachHousePoster1Text2::
-	text "30 years of waves!"
-	line "SURFIN' DUDE"
+	text "なみのり　30ねん！"
+	line "なみのりおやじ"
 	done
 
 _SummerBeachHousePoster2Text1::
-	text "SURFING TIP 1!"
+	text "なみのり　コツ　その1！"
 
-	para "After flips, line"
-	line "the board up with"
-	cont "a wave for a cool"
-	cont "effect!"
+	para "ジャンプの　あと"
+	line "なみに　ボードを"
+	cont "そろえると"
+	cont "かっこいいぞ！"
 	done
 
 _SummerBeachHousePoster2Text2::
-	text "SUMMER BEACH HOUSE"
-	line "#MON welcome!"
+	text "うみのいえ"
+	line "ポケモン　かんげい！"
 	done
 
 _SummerBeachHousePoster3Text1::
-	text "SURFING TIP 2!"
+	text "なみのり　コツ　その2！"
 
-	para "Pulling flips in"
-	line "a jump is totally"
-	cont "rad!"
+	para "ジャンプ　ちゅうに"
+	line "かいてん　すれば"
+	cont "サイコーに　イケてる！"
 	done
 
 _SummerBeachHousePoster3Text2::
-	text "The sea unites"
-	line "all in surfdom!"
+	text "うみは　なみのりを"
+	line "あいする　みんなを"
+	cont "ひとつに　する！"
 	done
 
 _SummerBeachHousePrinterText1::
-	text "It's some sort of"
-	line "a machine...@"
+	text "なにかの"
+	line "きかいだ⋯@"
 	text_end
 
 _SummerBeachHousePrinterText2::
-	text "SUMMER BEACH HOUSE"
-	line "PRINTER, it says.@"
+	text "うみのいえ"
+	line "プリンターと"
+	cont "かいてある。@"
 	text_end
 
 _SummerBeachHousePrinterText3::
-	text "The Hi-Score is"
-	line "shown."
+	text "ハイスコアが"
+	line "でている。"
 
-	para "PRINT it out?"
+	para "いんさつ　する？"
 	done
 
 _SummerBeachHousePrinterText4::
-	text "SUMMER BEACH HOUSE"
-	line "PRINTER, it says."
+	text "うみのいえ"
+	line "プリンターと"
+	cont "かいてある。"
 
-	para "The Hi-Score is"
-	line "shown."
+	para "ハイスコアが"
+	line "でている。"
 
-	para "PRINT it out?"
+	para "いんさつ　する？"
 	done
 
 _SummerBeachHousePrinterText5::
-	text "PRINT completed.@"
+	text "いんさつ　かんりょう。@"
 	text_end
 
 _SummerBeachHousePrinterText6::
-	text "PRINT error!@"
+	text "いんさつ　エラー！@"
 	text_end

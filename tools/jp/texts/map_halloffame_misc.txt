@@ -1,0 +1,253 @@
+# でんどういり・うみのいえ・わざおもいだし・わざわすれ
+@@ text/HallOfFame.asm
+_HallOfFameOakText::
+	text "オーキド『おほん！"
+	line "おめでとう"
+	cont "<PLAYER>！"
+
+	para "ここは　ポケモン"
+	line "でんどういりの"
+	cont "へやじゃ！"
+
+	para "ポケモンリーグの"
+	line "チャンピオンは"
+	cont "ここで　その"
+	cont "いさおを　たたえられる！"
+
+	para "チャンピオンの"
+	line "ポケモンも"
+	cont "でんどういりとして"
+	cont "きろく　されるのじゃ！"
+
+	para "<PLAYER>！　きみは"
+	line "あたらしい"
+	cont "チャンピオンに"
+	cont "なるため　よく"
+	cont "がんばった！"
+
+	para "おめでとう"
+	line "<PLAYER>！　きみと"
+	cont "ポケモンは"
+	cont "でんどういり　じゃ！』"
+	done
+
+_HallOfFameRematchOakText::
+	text "オーキド『おほん！"
+	line "おめでとう"
+	cont "<PLAYER>！"
+
+	para "でんどういりの"
+	line "へやに　おかえり！"
+
+	para "チャンピオンの"
+	line "しょうりを"
+	cont "また　いわおう！"
+
+	para "たえまない"
+	line "どりょくは"
+	cont "じつに　りっぱじゃ！"
+
+	para "きみの　ポケモンも"
+	line "この　へやで"
+	cont "かがやいて　おる！"
+
+	para "<PLAYER>　チャンピオンに"
+	line "なっても　きみの"
+	cont "かつやくは"
+	cont "みんなの　はげみじゃ！』"
+	done
+
+@@ text/SummerBeachHouse.asm
+_SummerBeachHouseSurfinDudeText1::
+	text "おおっ！"
+
+	para "きみの　ピカチュウ"
+	line "なみのり　できるのか！"
+	cont "おれ　だけじゃ"
+	cont "なかったんだ⋯"
+
+	para "サイコー！"
+	line "きみには　おれと"
+	cont "なみに　のる"
+	cont "しかくが　ある！"
+
+	para "やってみる？"
+	done
+
+_SummerBeachHouseSurfinDudeText2::
+	text "いつでも"
+	line "なみのりに　きなよ"
+	cont "ともよ！"
+	done
+
+_SummerBeachHouseSurfinDudeText3::
+	text "なみのり　する？"
+	done
+
+_SummerBeachHouseSurfinDudeText4::
+	text "きょうは　ホットドッグと"
+	line "バーガーが　おすすめ！"
+	done
+
+_SummerBeachHousePikachuText::
+	text "ピカチュウ『ピカー』"
+	done
+
+_SummerBeachHousePoster1Text1::
+	text "なみのりおやじの"
+	line "らくがき⋯"
+
+	para "チューブを　ぬける"
+	line "とき　こころに"
+	cont "リズムが　ひびく！"
+	done
+
+_SummerBeachHousePoster1Text2::
+	text "なみのり　30ねん！"
+	line "なみのりおやじ"
+	done
+
+_SummerBeachHousePoster2Text1::
+	text "なみのり　コツ　その1！"
+
+	para "ジャンプの　あと"
+	line "なみに　ボードを"
+	cont "そろえると"
+	cont "かっこいいぞ！"
+	done
+
+_SummerBeachHousePoster2Text2::
+	text "うみのいえ"
+	line "ポケモン　かんげい！"
+	done
+
+_SummerBeachHousePoster3Text1::
+	text "なみのり　コツ　その2！"
+
+	para "ジャンプ　ちゅうに"
+	line "かいてん　すれば"
+	cont "サイコーに　イケてる！"
+	done
+
+_SummerBeachHousePoster3Text2::
+	text "うみは　なみのりを"
+	line "あいする　みんなを"
+	cont "ひとつに　する！"
+	done
+
+_SummerBeachHousePrinterText1::
+	text "なにかの"
+	line "きかいだ⋯@"
+	text_end
+
+_SummerBeachHousePrinterText2::
+	text "うみのいえ"
+	line "プリンターと"
+	cont "かいてある。@"
+	text_end
+
+_SummerBeachHousePrinterText3::
+	text "ハイスコアが"
+	line "でている。"
+
+	para "いんさつ　する？"
+	done
+
+_SummerBeachHousePrinterText4::
+	text "うみのいえ"
+	line "プリンターと"
+	cont "かいてある。"
+
+	para "ハイスコアが"
+	line "でている。"
+
+	para "いんさつ　する？"
+	done
+
+_SummerBeachHousePrinterText5::
+	text "いんさつ　かんりょう。@"
+	text_end
+
+_SummerBeachHousePrinterText6::
+	text "いんさつ　エラー！@"
+	text_end
+
+@@ text/move_relearner.asm
+_MoveRelearnerGreetingText::
+	text "ポケモンが"
+	line "わすれた　わざを"
+	cont "おもいださせて　やろう。"
+
+	para "1かい　1000円。"
+	line "どうかね？"
+	done
+
+_MoveRelearnerSaidYesText::
+	text "どの　ポケモンに"
+	line "おしえるかね？"
+	prompt
+
+_MoveRelearnerNotEnoughMoneyText::
+	text "ふーむ⋯"
+
+	para "おかねが"
+	line "たりないようじゃ！"
+	done
+
+_MoveRelearnerWhichMoveText::
+	text "どの　わざを"
+	line "おもいださせる？"
+	done
+
+_MoveRelearnerByeText::
+	text "わざを　おもいだしたい"
+	line "ポケモンが　いたら"
+	cont "また　おいで！"
+	done
+
+_MoveRelearnerNoMovesText::
+	text "この　ポケモンは"
+	line "わすれた　わざが"
+	cont "ないようじゃ。"
+	done
+
+@@ text/move_deleter.asm
+_MoveDeleterGreetingText::
+	text "ポケモンに"
+	line "わざを　わすれさせて"
+	cont "ほしいかね？"
+	done
+
+_MoveDeleterSaidYesText::
+	text "どの　ポケモンに"
+	line "わすれさせるかね？"
+	prompt
+
+_MoveDeleterWhichMoveText::
+	text "では　どの　わざを"
+	line "わすれさせる？"
+	done
+
+_MoveDeleterConfirmText::
+	text "@"
+	text_ram wStringBuffer
+	text "を"
+	line "わすれさせるかね？"
+	prompt
+
+_MoveDeleterForgotText::
+	text "@"
+	text_ram wStringBuffer
+	text "を"
+	line "きれいに　わすれた！"
+	prompt
+
+_MoveDeleterByeText::
+	text "また　おいで！"
+	done
+
+_MoveDeleterOneMoveText::
+	text "その　ポケモンは"
+	line "わざが　ひとつしか"
+	cont "ない。　ほかに　する？"
+	done

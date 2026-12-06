@@ -1,38 +1,37 @@
 _MoveRelearnerGreetingText::
-	text "I teach #MON"
-	line "to remember moves"
-	cont "they forgot."
+	text "ポケモンが"
+	line "わすれた　わざを"
+	cont "おもいださせて　やろう。"
 
-	para "¥1000 per lesson."
-	line "How about it?"
+	para "1かい　1000円。"
+	line "どうかね？"
 	done
 
 _MoveRelearnerSaidYesText::
-	text "Which #MON"
-	line "should I tutor?"
+	text "どの　ポケモンに"
+	line "おしえるかね？"
 	prompt
 
 _MoveRelearnerNotEnoughMoneyText::
-	text "Hmmm..."
+	text "ふーむ⋯"
 
-	para "You don't have"
-	line "enough money!"
+	para "おかねが"
+	line "たりないようじゃ！"
 	done
 
 _MoveRelearnerWhichMoveText::
-	text "Which move should"
-	line "it learn?"
+	text "どの　わざを"
+	line "おもいださせる？"
 	done
 
 _MoveRelearnerByeText::
-	text "If any of your"
-	line "#MON need to"
-	cont "remember a move,"
-	cont "come visit me!"
+	text "わざを　おもいだしたい"
+	line "ポケモンが　いたら"
+	cont "また　おいで！"
 	done
 
 _MoveRelearnerNoMovesText::
-	text "This #MON"
-	line "hasn't forgotten"
-	cont "any moves."
+	text "この　ポケモンは"
+	line "わすれた　わざが"
+	cont "ないようじゃ。"
 	done
