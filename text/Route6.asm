@@ -21,8 +21,8 @@ _Route6CooltrainerF1BattleText::
 	done
 
 _Route6CooltrainerF1EndBattleText::
-	text "きょうかしょには"
-	line "こんなこと⋯"
+	text "きょうかしょ"
+	line "には　こんなこと⋯"
 	prompt
 
 _Route6CooltrainerF1AfterBattleText::
@@ -54,8 +54,8 @@ _Route6CooltrainerM2BattleText::
 	done
 
 _Route6CooltrainerM2EndBattleText::
-	text "さきに　しかけたのは"
-	line "そっちだぞ！"
+	text "さきに"
+	line "しかけたのは　そっちだぞ！"
 	prompt
 
 _Route6CooltrainerM2AfterBattleText::

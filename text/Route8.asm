@@ -51,7 +51,8 @@ _Route8CooltrainerF1BattleText::
 	done
 
 _Route8CooltrainerF21EndBattleText::
-	text "なんで？　なんでよ？"
+	text "なんで？"
+	line "なんでよ？"
 	prompt
 
 _Route8CooltrainerF1AfterBattleText::

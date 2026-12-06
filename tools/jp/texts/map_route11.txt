@@ -254,8 +254,8 @@ _Route11Youngster2BattleText::
 	done
 
 _Route11Youngster2EndBattleText::
-	text "ぼくの　ポケモンじゃ"
-	line "むりだった！"
+	text "ぼくの"
+	line "ポケモンじゃ　むりだった！"
 	prompt
 
 _Route11Youngster2AfterBattleText5::

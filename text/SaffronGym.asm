@@ -246,8 +246,8 @@ _SaffronGymYoungster3BattleText::
 	done
 
 _SaffronGymYoungster3EndBattleText::
-	text "しゅうちゅうりょくが"
-	line "きれた！"
+	text "しゅうちゅう"
+	line "りょくが　きれた！"
 	prompt
 
 _SaffronGymYoungster3AfterBattleText::

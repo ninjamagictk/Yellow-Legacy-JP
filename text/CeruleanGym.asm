@@ -108,7 +108,8 @@ _CeruleanGymBattleText1::
 	done
 
 _CeruleanGymEndBattleText1::
-	text "あっとうされた！"
+	text "あっとう"
+	line "された！"
 	prompt
 
 _CeruleanGymAfterBattleText1::

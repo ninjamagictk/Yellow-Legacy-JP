@@ -31,8 +31,8 @@ _SilphCo10FScientistBattleText::
 	done
 
 _SilphCo10FScientistEndBattleText::
-	text "コンティニューが"
-	line "もう　ない！"
+	text "もう"
+	line "コンティニューが　ない！"
 	prompt
 
 _SilphCo10FScientistAfterBattleText::

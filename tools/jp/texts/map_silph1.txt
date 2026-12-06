@@ -50,8 +50,9 @@ _SilphCo2FScientist1BattleText::
 	done
 
 _SilphCo2FScientist1EndBattleText::
-	text "なぜ　ロケットだんだと"
-	line "わかった？"
+	text "なぜ"
+	line "ロケットだんだと"
+	cont "わかった？"
 	prompt
 
 _SilphCo2FScientist1AfterBattleText::

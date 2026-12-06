@@ -23,8 +23,8 @@ _Route9AJBattleText::
 	done
 
 _Route9AJEndBattleText::
-	text "ぼくの　サンドが"
-	line "まけた？"
+	text "ぼくの"
+	line "サンドが　まけた？"
 	prompt
 
 _Route9AJAfterBattleText::

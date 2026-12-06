@@ -29,9 +29,10 @@ _VictoryRoad3FCooltrainerF1BattleText::
 	done
 
 _VictoryRoad3FCooltrainerF1EndBattleText::
-	text "まけたって　ことは"
-	line "まだ　まなぶ　ことが"
-	cont "あるって　ことよ！"
+	text "まけたって"
+	line "ことは　まだ　まなぶ"
+	cont "ことが　あるって"
+	cont "ことよ！"
 	prompt
 
 _VictoryRoad3FCooltrainerF1AfterBattleText::

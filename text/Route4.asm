@@ -11,8 +11,9 @@ _Route4CooltrainerF2BattleText::
 	done
 
 _Route4CooltrainerF2EndBattleText::
-	text "ああ！　わたしの"
-	line "かわいい　キノコちゃん！"
+	text "ああ！"
+	line "わたしの　かわいい"
+	cont "キノコちゃん！"
 	prompt
 
 _Route4CooltrainerF2AfterBattleText::

@@ -37,8 +37,8 @@ _SSAnneB1FRoomsSailor2BattleText::
 	done
 
 _SSAnneB1FRoomsSailor2EndBattleText::
-	text "きみの　きはくに"
-	line "しずめられた！"
+	text "きみの"
+	line "きはくに　しずめられた！"
 	prompt
 
 _SSAnneB1FRoomsSailor2AfterBattleText::

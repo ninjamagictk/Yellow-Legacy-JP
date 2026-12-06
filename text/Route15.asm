@@ -92,8 +92,8 @@ _Route15Beauty2BattleText::
 	done
 
 _Route15Beauty2EndBattleText::
-	text "こんな　はずじゃ"
-	line "なかったのに！"
+	text "こんな"
+	line "はずじゃ　なかったのに！"
 	prompt
 
 _Route15Beauty2AfterBattleText::

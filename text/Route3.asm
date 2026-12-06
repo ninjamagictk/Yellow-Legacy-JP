@@ -87,7 +87,8 @@ _Route3CooltrainerF2BattleText::
 	done
 
 _Route3CooltrainerF2EndBattleText::
-	text "やさしくしてよ！"
+	text "やさしく"
+	line "してよ！"
 	prompt
 
 _Route3CooltrainerF2AfterBattleText::

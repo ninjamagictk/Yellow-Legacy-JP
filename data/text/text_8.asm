@@ -1,138 +1,144 @@
 _CableClubNPCPleaseWaitText::
-	text "Please wait.@"
+	text "しょうしょう"
+	line "おまち　ください。@"
 	text_end
 
 _CableClubNPCLinkClosedBecauseOfInactivityText::
 	vc_patch Change_link_closed_inactivity_message
 IF DEF(_YELLOW_VC)
-	text "Please come again!"
+	text "また　どうぞ！"
 	done
 	text_start
-	text "sed because of"
-	cont "inactivity."
+	text "しなかったので"
+	cont "つうしんを　きりました。"
 ELSE
-	text "The link has been"
-	line "closed because of"
-	cont "inactivity."
+	text "しばらく　そうさが"
+	line "なかったので"
+	cont "つうしんを　きりました。"
 ENDC
 	vc_patch_end
 
-	para "Please contact"
-	line "your friend and"
-	cont "come again!"
+	para "ともだちと"
+	line "れんらくを　とって"
+	cont "また　きてください！"
 	done
 
 _CableClubNPCPleaseComeAgainText::
-	text "Please come again!"
+	text "また　どうぞ！"
 	done
 
 _CableClubNPCMakingPreparationsText::
-	text "We're making"
-	line "preparations."
-	cont "Please wait."
+	text "ただいま"
+	line "じゅんび　ちゅうです。"
+	cont "おまち　ください。"
 	done
 
 _FlashLightsAreaText::
-	text "A blinding FLASH"
-	line "lights the area!"
+	text "まばゆい　フラッシュが"
+	line "あたりを　てらした！"
 	prompt
 
 _WarpToLastPokemonCenterText::
-	text "Warp to the last"
-	line "#MON CENTER."
+	text "さいごに　よった"
+	line "ポケモンセンターへ"
+	cont "ワープします。"
 	done
 
 _CannotUseTeleportNowText::
 	text_ram wcd6d
-	text " can't"
-	line "use TELEPORT now."
+	text "は"
+	line "いま　テレポートを"
+	cont "つかえない！"
 	prompt
 
 _CannotFlyHereText::
 	text_ram wcd6d
-	text " can't"
-	line "FLY here."
+	text "は"
+	line "ここでは"
+	cont "そらを　とべない！"
 	prompt
 
 _NotHealthyEnoughText::
-	text "Not healthy"
-	line "enough."
+	text "たいりょくが"
+	line "たりない！"
 	prompt
 
 _NewBadgeRequiredText::
-	text "No! A new BADGE"
-	line "is required."
+	text "だめだ！　あたらしい"
+	line "バッジが　ひつようだ。"
 	prompt
 
 _CannotUseItemsHereText::
-	text "You can't use items"
-	line "here."
+	text "ここでは　どうぐを"
+	line "つかえない。"
 	prompt
 
 _CannotGetOffHereText::
-	text "You can't get off"
-	line "here."
+	text "ここでは"
+	line "おりられない。"
 	prompt
 
 _UsedStrengthText::
 	text_ram wcd6d
-	text " used"
-	line "STRENGTH.@"
+	text "は"
+	line "かいりきを　つかった！@"
 	text_end
 
 _CanMoveBouldersText::
 	text_ram wcd6d
-	text " can"
-	line "move boulders."
+	text "は"
+	line "いわを　うごかせる"
+	cont "ように　なった！"
 	done
 
 _CurrentTooFastText::
-	text "The current is"
-	line "much too fast!"
+	text "ながれが"
+	line "はやすぎる！"
 	prompt
 
 _CyclingIsFunText::
-	text "Cycling is fun!"
-	line "Forget SURFing!"
+	text "じてんしゃは"
+	line "たのしい！"
+	cont "なみのりは　あとで！"
 	prompt
 
 _GotMonText::
-	text "<PLAYER> got"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wcd6d
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _SentToBoxText::
-	text "There's no more"
-	line "room for #MON!"
-	cont "@"
+	text "てもちが　いっぱい！"
+	line "@"
 	text_ram wBoxMonNicks
-	text " was"
-	cont "sent to #MON"
-	cont "BOX @"
+	text "は"
+	cont "パソコンの"
+	cont "ボックス@"
 	text_ram wStringBuffer
-	text " on PC!"
+	text "に"
+	cont "おくられた！"
 	done
 
 _BoxIsFullText::
-	text "There's no more"
-	line "room for #MON!"
+	text "てもちが　いっぱい！"
 
-	para "The #MON BOX"
-	line "is full and can't"
-	cont "accept any more!"
+	para "ボックスも"
+	line "いっぱいで"
+	cont "もう　はいらない！"
 
-	para "Change the BOX at"
-	line "a #MON CENTER!"
+	para "ポケモンセンターで"
+	line "ボックスを　かえよう！"
 	done
 
 _BoxIsFullReminderText::
-	text "The #MON BOX"
-	line "is now full."
-	cont "It won't hold"
-	cont "more #MON."
+	text "ボックスが"
+	line "いっぱいに　なった。"
+	cont "もう　ポケモンを"
+	cont "あずけられない。"
 
-	para "Change the BOX at"
-	line "a #MON CENTER!"
+	para "ポケモンセンターで"
+	line "ボックスを　かえよう！"
 	prompt

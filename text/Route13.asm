@@ -4,8 +4,9 @@ _Route13CooltrainerM1BattleText::
 	done
 
 _Route13CooltrainerM1EndBattleText::
-	text "とりの　コンビネーションが"
-	line "まけた？"
+	text "とりの"
+	line "コンビネーションが"
+	cont "まけた？"
 	prompt
 
 _Route13CooltrainerM1AfterBattleText::

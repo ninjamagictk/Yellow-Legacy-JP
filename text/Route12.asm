@@ -73,7 +73,8 @@ _Route12SuperNerdBattleText::
 	done
 
 _Route12SuperNerdEndBattleText::
-	text "プラグが　ぬけた！"
+	text "プラグが"
+	line "ぬけた！"
 	prompt
 
 _Route12SuperNerdAfterBattleText::

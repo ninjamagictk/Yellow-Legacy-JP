@@ -51,7 +51,8 @@ _Route17Biker4BattleText::
 	done
 
 _Route17Biker4EndBattleText::
-	text "ぶっちぎられた！"
+	text "ぶっちぎ"
+	line "られた！"
 	prompt
 
 _Route17Biker4AfterBattleText::

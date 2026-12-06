@@ -1,35 +1,35 @@
 _CardKeySuccessText1::
-	text "Bingo!@"
+	text "ピンポーン！@"
 	text_end
 
 _CardKeySuccessText2::
 	text_start
-	line "The CARD KEY"
-	cont "opened the door!"
+	line "カードキーで"
+	cont "とびらが　ひらいた！"
 	done
 
 _CardKeyFailText::
-	text "Darn! It needs a"
-	line "CARD KEY!"
+	text "だめだ！"
+	line "カードキーが　いる！"
 	done
 
 _TrainerNameText::
 	text_ram wcd6d
-	text ": @"
+	text "『@"
 	text_end
 
 _NoNibbleText::
-	text "Not even a nibble!"
+	text "なにも　つれない！"
 	prompt
 
 _NothingHereText::
-	text "Looks like there's"
-	line "nothing here."
+	text "ここには　なにも"
+	line "いない　みたいだ。"
 	prompt
 
 _ItsABiteText::
-	text "Oh!"
-	line "It's a bite!"
+	text "おっ！"
+	line "ひいてる！"
 	prompt
 
 _ExclamationText::
@@ -37,118 +37,118 @@ _ExclamationText::
 	done
 
 _GroundRoseText::
-	text "Ground rose up"
-	line "somewhere!"
+	text "どこかで　じめんが"
+	line "もりあがった！"
 	done
 
 _BoulderText::
-	text "This requires"
-	line "STRENGTH to move!"
+	text "かいりきが　ないと"
+	line "うごかせない！"
 	done
 
 _MartSignText::
-	text "All your item"
-	line "needs fulfilled!"
-	cont "#MON MART"
+	text "ほしい　どうぐが"
+	line "なんでも　そろう！"
+	cont "フレンドリィショップ"
 	done
 
 _PokeCenterSignText::
-	text "Heal Your #MON!"
-	line "#MON CENTER"
+	text "ポケモンを　げんきに！"
+	line "ポケモンセンター"
 	done
 
 _FoundItemText::
-	text "<PLAYER> found"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "みつけた！@"
 	text_end
 
 _NoMoreRoomForItemText::
-	text "No more room for"
-	line "items!"
+	text "これいじょう　どうぐを"
+	line "もてない！"
 	done
 
 _OaksAideHiText::
-	text "Hi! Remember me?"
-	line "I'm PROF.OAK's"
-	cont "AIDE!"
+	text "やあ！　おぼえてる？"
+	line "オーキドはかせの"
+	cont "じょしゅだよ！"
 
-	para "If you caught @"
+	para "ポケモンを　@"
 	text_decimal hOaksAideRequirement, 1, 3
-	text_start
-	line "kinds of #MON,"
-	cont "I'm supposed to"
-	cont "give you an"
+	text "しゅるい"
+	line "つかまえていたら"
 	cont "@"
 	text_ram wOaksAideRewardItemName
-	text "!"
+	text "を"
+	cont "わたす　ことに"
+	cont "なってるんだ！"
 
-	para "So, <PLAYER>! Have"
-	line "you caught at"
-	cont "least @"
+	para "<PLAYER>！"
+	line "ポケモンを　@"
 	text_decimal hOaksAideRequirement, 1, 3
-	text " kinds of"
-	cont "#MON?"
+	text "しゅるい"
+	cont "いじょう"
+	cont "つかまえたかい？"
 	done
 
 _OaksAideUhOhText::
-	text "Let's see..."
-	line "Uh-oh! You have"
-	cont "caught only @"
+	text "どれどれ⋯"
+	line "あれ！　まだ　@"
 	text_decimal hOaksAideNumMonsOwned, 1, 3
-	text_start
-	cont "kinds of #MON!"
+	text "しゅるい"
+	cont "しか　つかまえてないね！"
 
-	para "You need @"
-	text_decimal hOaksAideRequirement, 1, 3
-	text " kinds"
-	line "if you want the"
-	cont "@"
+	para "@"
 	text_ram wOaksAideRewardItemName
-	text "."
+	text "が"
+	line "ほしければ　@"
+	text_decimal hOaksAideRequirement, 1, 3
+	text "しゅるい"
+	cont "ひつようだよ。"
 	done
 
 _OaksAideComeBackText::
-	text "Oh. I see."
+	text "そうか。"
 
-	para "When you get @"
+	para "@"
 	text_decimal hOaksAideRequirement, 1, 3
-	text_start
-	line "kinds, come back"
-	cont "for @"
+	text "しゅるい　あつめたら"
+	line "@"
 	text_ram wOaksAideRewardItemName
-	text "."
+	text "を"
+	cont "とりに　おいで。"
 	done
 
 _OaksAideHereYouGoText::
-	text "Great! You have"
-	line "caught @"
+	text "すごい！"
+	line "ポケモンを　@"
 	text_decimal hOaksAideNumMonsOwned, 1, 3
-	text " kinds "
-	cont "of #MON!"
-	cont "Congratulations!"
+	text "しゅるい"
+	cont "つかまえたね！"
+	cont "おめでとう！"
 
-	para "Here you go!"
+	para "さあ　どうぞ！"
 	prompt
 
 _OaksAideGotItemText::
-	text "<PLAYER> got the"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wOaksAideRewardItemName
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _OaksAideNoRoomText::
-	text "Oh! I see you"
-	line "don't have any"
-	cont "room for the"
-	cont "@"
+	text "おや！"
+	line "@"
 	text_ram wOaksAideRewardItemName
-	text "."
+	text "を"
+	cont "もつ　ばしょが"
+	cont "ないようだね。"
 	done
 
 _NurseChanseyText::
-	text "CHANSEY: Chaaan"
-	line "sey!"
+	text "ラッキー『ラッキー！』"
 	done
