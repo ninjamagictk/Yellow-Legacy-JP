@@ -1,115 +1,123 @@
 _LancesRoomLanceBeforeBattleText::
-	text "Ah! I heard about"
-	line "you, <PLAYER>!"
+	text "おお！"
+	line "きみの　うわさは"
+	cont "きいているよ"
+	cont "<PLAYER>！"
 
-	para "I lead the ELITE"
-	line "FOUR! You can"
-	cont "call me LANCE the"
-	cont "dragon trainer!"
+	para "わたしは　してんのうの"
+	line "リーダー！"
+	cont "ドラゴンつかいの"
+	cont "ワタルだ！"
 
-	para "You know that"
-	line "dragons are"
-	cont "mythical #MON!"
+	para "しっているだろう？"
+	line "ドラゴンは"
+	cont "しんわの　ポケモンだ！"
 
-	para "They're hard to"
-	line "catch and raise,"
-	cont "but their powers"
-	cont "are superior!"
+	para "つかまえるのも"
+	line "そだてるのも"
+	cont "むずかしいが"
+	cont "その　ちからは"
+	cont "ずばぬけている！"
 
-	para "They're virtually"
-	line "indestructible!"
+	para "ほぼ"
+	line "むてき　と　いっていい！"
 
-	para "Well, are you"
-	line "ready to lose?"
+	para "さあ　まける"
+	line "かくごは　いいか？"
 
-	para "Your LEAGUE"
-	line "challenge ends"
-	cont "with me, <PLAYER>!"
+	para "きみの　ちょうせんは"
+	line "ここで　おわりだ"
+	cont "<PLAYER>！"
 	done
 
 _LancesRoomLanceEndBattleText::
-	text "That's it!"
+	text "ここまでか！"
 
-	para "I hate to admit"
-	line "it, but you are a"
-	cont "#MON master!"
+	para "くやしいが"
+	line "きみは"
+	cont "ポケモンマスターだ！"
 	prompt
 
 _LancesRoomLanceAfterBattleText::
-	text "I still can't"
-	line "believe my"
-	cont "dragons lost to"
-	cont "you, <PLAYER>!"
+	text "わたしの"
+	line "ドラゴンたちが"
+	cont "まけるとは"
+	cont "まだ　しんじられないよ"
+	cont "<PLAYER>！"
 
-	para "You are now the"
-	line "#MON LEAGUE"
-	cont "champion!"
+	para "これで　きみが"
+	line "ポケモンリーグの"
+	cont "チャンピオンだ！"
 
-	para "...Or, you would"
-	line "have been, but"
-	cont "you have one more"
-	cont "challenge ahead."
+	para "⋯と　いいたい"
+	line "ところだが"
+	cont "まだ　ひとつ"
+	cont "ちょうせんが　のこって"
+	cont "いる。"
 
-	para "You have to face"
-	line "another trainer!"
-	cont "His name is..."
+	para "もうひとりの"
+	line "トレーナーと"
+	cont "たたかうんだ！"
+	cont "その　なは⋯"
 
-	para "<RIVAL>!"
-	line "He beat the ELITE"
-	cont "FOUR before you!"
+	para "<RIVAL>！"
+	line "きみより　さきに"
+	cont "してんのうを"
+	cont "やぶった　トレーナー！"
 
-	para "He is the real"
-	line "#MON LEAGUE"
-	cont "champion!@"
+	para "ほんとうの"
+	line "ポケモンリーグ"
+	cont "チャンピオンだ！@"
 	text_end
 
 _LancesRoomLanceRematchBeforeBattleText::
-	text "Back so soon,"
-	line "<PLAYER>?"
+	text "もう　きたのか"
+	line "<PLAYER>？"
 
-	para "As CHAMPION,"
-	line "you seek more"
-	cont "battles?"
+	para "チャンピオンに"
+	line "なっても　まだ"
+	cont "しょうぶを"
+	cont "もとめるのか？"
 
-	para "My dragons await"
-	line "your challenge."
+	para "わたしの　ドラゴンが"
+	line "まちかねているぞ。"
 
-	para "Their might is"
-	line "unyielding, a"
-	cont "true force of"
-	cont "nature!"
+	para "その　ちからは"
+	line "ゆるぎない"
+	cont "しぜんの"
+	cont "ちからそのものだ！"
 
-	para "Ready for"
-	line "round two?"
+	para "さあ"
+	line "だい2ラウンドだ！"
 
-	para "We won't go"
-	line "easy!"
+	para "てかげんは"
+	line "しないぞ！"
 	done
 
 _LancesRoomLanceRematchEndBattleText::
-	text "Incredible!"
+	text "すばらしい！"
 
-	para "Your strength"
-	line "keeps growing."
+	para "きみの　つよさは"
+	line "まだ　のびている。"
 
-	para "Truly, you are a"
-	line "#MON master"
-	cont "now."
+	para "まさしく"
+	line "ポケモンマスターだ。"
 	prompt
 
 _LancesRoomLanceRematchAfterBattleText::
-	text "As the reigning"
-	line "CHAMPION, your"
-	cont "legacy grows"
-	cont "even stronger!"
+	text "げんえきの"
+	line "チャンピオンとして"
+	cont "きみの　でんせつは"
+	cont "さらに　ふくらんで"
+	cont "いくだろう！"
 
-	para "But remember,"
-	line "the path of a"
-	cont "CHAMPION never"
-	cont "ends."
+	para "だが　わすれるな。"
+	line "チャンピオンの"
+	cont "みちに"
+	cont "おわりは　ない。"
 
-	para "Keep honing"
-	line "your skills!"
+	para "うでを"
+	line "みがきつづけろ！"
 
-	para "Until next time!"
+	para "また　あおう！"
 	done

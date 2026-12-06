@@ -1,0 +1,378 @@
+# してんのう（カンナ・シバ・キクコ・ワタル）
+@@ text/LoreleisRoom.asm
+_LoreleisRoomLoreleiBeforeBattleText::
+	text "ポケモンリーグへ"
+	line "ようこそ！"
+
+	para "わたしは　してんのうの"
+	line "カンナ！"
+
+	para "こおりの　ポケモンで"
+	line "わたしに　かなう"
+	cont "ものは　いないわ！"
+
+	para "こおらせる　わざは"
+	line "きょうりょくよ！"
+
+	para "こちこちに"
+	line "こおった　ポケモンは"
+	cont "わたしの　おもうまま！"
+
+	para "うふふ！"
+	line "じゅんびは　いい？"
+	done
+
+_LoreleisRoomLoreleiEndBattleText::
+	text "なんて"
+	line "こと！"
+	prompt
+
+_LoreleisRoomLoreleiAfterBattleText::
+	text "おもったより"
+	line "やるわね！"
+	cont "さきへ　すすみなさい！"
+
+	para "ポケモンリーグの"
+	line "ちからは　まだ"
+	cont "ほんの　はじまりよ！"
+	done
+
+_LoreleisRoomLoreleiRematchBeforeBattleText::
+	text "また　きたの？"
+	line "たいしたものね！"
+
+	para "ポケモンリーグへ"
+	line "おかえりなさい！"
+
+	para "まえの　しょうりは"
+	line "もう　かんけい　ないわ！"
+
+	para "どれだけ　せいちょう"
+	line "したか　みせてもらう！"
+
+	para "こごえる　しょうぶを"
+	line "かくご　しなさい！"
+
+	para "じゅんびは　いい？"
+	done
+
+_LoreleisRoomLoreleiRematchEndBattleText::
+	text "また"
+	line "まけたの！？"
+	prompt
+
+_LoreleisRoomLoreleiRematchAfterBattleText::
+	text "チャンピオンの"
+	line "なに　ふさわしいわ！"
+
+	para "おみごと！"
+
+	para "でも　おぼえておいて。"
+	line "ちょうせんに"
+	cont "おわりは　ないのよ！"
+
+	para "じぶんの　げんかいを"
+	line "こえつづけなさい！"
+	done
+
+_LoreleisRoomLoreleiDontRunAwayText::
+	text "だれかの　こえ"
+	line "『にげちゃ　だめよ！』"
+	done
+
+@@ text/BrunosRoom.asm
+_BrunoBeforeBattleText::
+	text "おれは　してんのうの"
+	line "シバ！"
+
+	para "きびしい"
+	line "きたえかたで"
+	cont "ひとも　ポケモンも"
+	cont "つよく　なれる！"
+
+	para "おれは　ポケモンと"
+	line "ともに　からだを"
+	cont "きたえて　きた！"
+
+	para "<PLAYER>！"
+
+	para "おれたちの"
+	line "ちからで"
+	cont "たたきのめして　やる！"
+
+	para "ウー！　ハーッ！"
+	done
+
+_BrunoEndBattleText::
+	text "なぜだ！"
+	line "なぜ　まけたのだ！"
+	prompt
+
+_BrunoAfterBattleText::
+	text "おれの　やくめは"
+	line "おわった！"
+	cont "つぎの　あいての"
+	cont "ところへ　いけ！"
+	done
+
+_BrunoRematchBeforeBattleText::
+	text "おまえの　つよさは"
+	line "もはや　でんせつだ。"
+	cont "だが　おれもだ！"
+
+	para "おたがい　ポケモンと"
+	line "ともに"
+	cont "つよく　なった。"
+
+	para "もういちど"
+	line "げんかいを　ためそう！"
+
+	para "かくご　しろ！"
+	line "はげしい"
+	cont "しょうぶに　なるぞ！"
+
+	para "ウー！　ハーッ！"
+	done
+
+_BrunoRematchEndBattleText::
+	text "すさまじい！"
+	line "おれの　よそうを"
+	cont "はるかに"
+	cont "こえている！"
+	prompt
+
+_BrunoRematchAfterBattleText::
+	text "まさに"
+	line "チャンピオンの　なかの"
+	cont "チャンピオンだ。"
+
+	para "これからも"
+	line "うでを　みがけ。"
+
+	para "たびに　おわりは"
+	line "ないのだ！"
+	done
+
+_BrunosRoomBrunoDontRunAwayText::
+	text "だれかの　こえ"
+	line "『にげるな！』"
+	done
+
+@@ text/AgathasRoom.asm
+_AgathaBeforeBattleText::
+	text "あたしは　してんのうの"
+	line "キクコ！"
+
+	para "オーキドの　やつ"
+	line "あんたに　ずいぶん"
+	cont "きを　かけてる"
+	cont "みたいだね！"
+
+	para "あの　じいさんも"
+	line "むかしは　つよくて"
+	cont "いい　おとこ　だった！"
+	cont "なんじゅうねんも"
+	cont "まえの　はなしさ！"
+
+	para "いまじゃ　ずかん"
+	line "づくりに　むちゅうだ！"
+	cont "まちがってるよ！"
+	cont "ポケモンは"
+	cont "たたかわせる　ものさ！"
+
+	para "<PLAYER>！"
+	line "ほんものの"
+	cont "トレーナーの"
+	cont "たたかいを"
+	cont "みせて　あげるよ！"
+	done
+
+_AgathaEndBattleText::
+	text "ひゃっひゃっ！"
+	line "あんた　たいした"
+	cont "もんだね！"
+	prompt
+
+_AgathaAfterBattleText::
+	text "あんたの　かちだ！"
+	line "あの　じいさんが"
+	cont "みこんだ　わけが"
+	cont "わかったよ！"
+
+	para "もう　いうことは"
+	line "ないね！"
+	cont "さっさと　おいき！"
+	done
+
+_AgathaRematchBeforeBattleText::
+	text "また　きたのかい？"
+
+	para "さいきん"
+	line "オーキドに　あったかい？"
+	cont "あいかわらず"
+	cont "あんたに　ごしゅうしん"
+	cont "なんだろうね！"
+
+	para "あいつは"
+	line "まるく　なったが"
+	cont "あたしは　ちがう。"
+	cont "しょうぶが　だいすきさ！"
+
+	para "どれだけ　せいちょう"
+	line "したか　みせてごらん！"
+
+	para "いいかい　<PLAYER>？"
+	done
+
+_AgathaRematchEndBattleText::
+	text "おや　まあ！"
+	line "さらに"
+	cont "つよく　なったね！"
+	prompt
+
+_AgathaRematchAfterBattleText::
+	text "さすがだね"
+	line "チャンピオン！"
+	cont "たくましく　なった！"
+
+	para "オーキドも"
+	line "あたしも"
+	cont "あんたを　みとめるよ！"
+
+	para "さあ　おいき！"
+
+	para "せかいに"
+	line "あんたの　ちからを"
+	cont "みせて　おやり"
+	cont "<PLAYER>！"
+	done
+
+_AgathasRoomAgathaDontRunAwayText::
+	text "だれかの　こえ"
+	line "『にげるんじゃないよ！』"
+	done
+
+@@ text/LancesRoom.asm
+_LancesRoomLanceBeforeBattleText::
+	text "おお！"
+	line "きみの　うわさは"
+	cont "きいているよ"
+	cont "<PLAYER>！"
+
+	para "わたしは　してんのうの"
+	line "リーダー！"
+	cont "ドラゴンつかいの"
+	cont "ワタルだ！"
+
+	para "しっているだろう？"
+	line "ドラゴンは"
+	cont "しんわの　ポケモンだ！"
+
+	para "つかまえるのも"
+	line "そだてるのも"
+	cont "むずかしいが"
+	cont "その　ちからは"
+	cont "ずばぬけている！"
+
+	para "ほぼ"
+	line "むてき　と　いっていい！"
+
+	para "さあ　まける"
+	line "かくごは　いいか？"
+
+	para "きみの　ちょうせんは"
+	line "ここで　おわりだ"
+	cont "<PLAYER>！"
+	done
+
+_LancesRoomLanceEndBattleText::
+	text "ここまでか！"
+
+	para "くやしいが"
+	line "きみは"
+	cont "ポケモンマスターだ！"
+	prompt
+
+_LancesRoomLanceAfterBattleText::
+	text "わたしの"
+	line "ドラゴンたちが"
+	cont "まけるとは"
+	cont "まだ　しんじられないよ"
+	cont "<PLAYER>！"
+
+	para "これで　きみが"
+	line "ポケモンリーグの"
+	cont "チャンピオンだ！"
+
+	para "⋯と　いいたい"
+	line "ところだが"
+	cont "まだ　ひとつ"
+	cont "ちょうせんが　のこって"
+	cont "いる。"
+
+	para "もうひとりの"
+	line "トレーナーと"
+	cont "たたかうんだ！"
+	cont "その　なは⋯"
+
+	para "<RIVAL>！"
+	line "きみより　さきに"
+	cont "してんのうを"
+	cont "やぶった　トレーナー！"
+
+	para "ほんとうの"
+	line "ポケモンリーグ"
+	cont "チャンピオンだ！@"
+	text_end
+
+_LancesRoomLanceRematchBeforeBattleText::
+	text "もう　きたのか"
+	line "<PLAYER>？"
+
+	para "チャンピオンに"
+	line "なっても　まだ"
+	cont "しょうぶを"
+	cont "もとめるのか？"
+
+	para "わたしの　ドラゴンが"
+	line "まちかねているぞ。"
+
+	para "その　ちからは"
+	line "ゆるぎない"
+	cont "しぜんの"
+	cont "ちからそのものだ！"
+
+	para "さあ"
+	line "だい2ラウンドだ！"
+
+	para "てかげんは"
+	line "しないぞ！"
+	done
+
+_LancesRoomLanceRematchEndBattleText::
+	text "すばらしい！"
+
+	para "きみの　つよさは"
+	line "まだ　のびている。"
+
+	para "まさしく"
+	line "ポケモンマスターだ。"
+	prompt
+
+_LancesRoomLanceRematchAfterBattleText::
+	text "げんえきの"
+	line "チャンピオンとして"
+	cont "きみの　でんせつは"
+	cont "さらに　ふくらんで"
+	cont "いくだろう！"
+
+	para "だが　わすれるな。"
+	line "チャンピオンの"
+	cont "みちに"
+	cont "おわりは　ない。"
+
+	para "うでを"
+	line "みがきつづけろ！"
+
+	para "また　あおう！"
+	done

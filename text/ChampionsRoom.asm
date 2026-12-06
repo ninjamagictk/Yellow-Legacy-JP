@@ -1,277 +1,281 @@
 _ChampionsRoomRivalIntroText::
-	text "<RIVAL>: Hey!"
+	text "<RIVAL>『よう！"
 
-	para "I was looking"
-	line "forward to seeing"
-	cont "you, <PLAYER>!"
+	para "まってたぜ"
+	line "<PLAYER>！"
 
-	para "My rival should"
-	line "be strong to keep"
-	cont "me sharp!"
+	para "おれを　きたえるには"
+	line "ライバルが　つよく"
+	cont "なくちゃ　こまるからな！"
 
-	para "While working on"
-	line "#DEX, I looked"
-	cont "all over for"
-	cont "powerful #MON!"
+	para "ずかんを　つくりながら"
+	line "おれは　つよい"
+	cont "ポケモンを　さがして"
+	cont "あちこち　まわった！"
 
-	para "Not only that, I"
-	line "assembled teams"
-	cont "that would beat"
-	cont "any #MON type!"
+	para "それだけ　じゃない。"
+	line "どんな　タイプにも"
+	cont "かてる　チームを"
+	cont "くみあげたんだ！"
 
-	para "And now!"
+	para "そして　いま！"
 
-	para "I'm the #MON"
-	line "LEAGUE champion!"
+	para "おれが"
+	line "ポケモンリーグの"
+	cont "チャンピオンだ！"
 
-	para "<PLAYER>! Do you"
-	line "know what that"
-	cont "means?"
+	para "<PLAYER>！"
+	line "それが　どういう"
+	cont "ことか　わかるか？"
 
-	para "I'll tell you!"
+	para "おしえて　やるよ！"
 
-	para "I am the most"
-	line "powerful trainer"
-	cont "in the world!"
+	para "おれが　せかいで"
+	line "いちばん　つよい"
+	cont "トレーナー　って"
+	cont "ことさ！』"
 	done
 
 _RivalDefeatedText::
-	text "NO!"
-	line "That can't be!"
-	cont "You beat my best!"
+	text "うそだ！"
+	line "そんな　ばかな！"
+	cont "おれの　さいきょうの"
+	cont "チームが⋯"
 
-	para "After all that"
-	line "work to become"
-	cont "LEAGUE champ?"
+	para "チャンピオンに"
+	line "なる　ために"
+	cont "あれだけ　やったのに？"
 
-	para "My reign is over"
-	line "already?"
-	cont "It's not fair!"
+	para "おれの　てんかは"
+	line "もう　おわりかよ？"
+	cont "そんなの　ないぜ！"
 	prompt
 
 _RivalVictoryText::
-	text "Hahaha!"
-	line "I won, I won!"
+	text "<RIVAL>『ハハハ！"
+	line "かった！　かったぞ！"
 
-	para "I'm too good for"
-	line "you, <PLAYER>!"
+	para "おまえじゃ"
+	line "おれの　あいてには"
+	cont "ならないな"
+	cont "<PLAYER>！"
 
-	para "You did well to"
-	line "even reach me,"
-	cont "<RIVAL>, the"
-	cont "#MON genius!"
+	para "ポケモンの　てんさい"
+	line "<RIVAL>さまの"
+	cont "ところまで"
+	cont "これたのは　ほめてやる！"
 
-	para "Nice try, loser!"
-	line "Hahaha!"
+	para "ざんねん　だったな！"
+	line "ハハハ！』"
 	prompt
 
 _ChampionsRoomRivalAfterBattleText::
-	text "Why?"
-	line "Why did I lose?"
+	text "<RIVAL>『なんでだ？"
+	line "なんで　まけたんだ？"
 
-	para "I never made any"
-	line "mistakes raising"
-	cont "my #MON..."
+	para "ポケモンの"
+	line "そだてかたは"
+	cont "かんぺきだった"
+	cont "はずなのに⋯"
 
-	para "Darn it! You're"
-	line "the new #MON"
-	cont "LEAGUE champion!"
+	para "くそっ！"
+	line "おまえが　あたらしい"
+	cont "ポケモンリーグ"
+	cont "チャンピオンだ！"
 
-	para "Although I don't"
-	line "like to admit it."
+	para "みとめたく"
+	line "ないけどな！』"
 	done
 
 _ChampionsRoomRivalRematchIntroText::
-	text "Back again?"
-	line "I've been waiting,"
-	cont "<PLAYER>!"
+	text "<RIVAL>『また　きたか？"
+	line "まってたぜ"
+	cont "<PLAYER>！"
 
-	para "This time, my"
-	line "team's stronger"
-	cont "and ready to"
-	cont "take you down!"
+	para "こんどの　おれの"
+	line "チームは　もっと"
+	cont "つよいぜ！"
+	cont "おまえを　たおす！"
 
-	para "Ready to hand"
-    line "over that title?"
+	para "その　しょうごう"
+	line "わたして　もらうぜ！"
 
-    para "Let's do this!"
-    line "No holding back!"
+	para "いくぞ！"
+	line "てかげん　なしだ！』"
 	done
 
 _RivalRematchDefeatedText::
-	text "Even"
-	line "with my"
-	cont "strongest team,"
+	text "おれの"
+	line "さいきょうの"
+	cont "チームでも⋯"
 
-	para "your skills as"
-	line "CHAMPION..."
+	para "おまえの"
+	line "チャンピオンとしての"
+	cont "うでは⋯"
 
-	para "They're real."
+	para "ほんものだな。"
 	prompt
 
 _RivalRematchVictoryText::
-	text "With my new"
-	line "strategies,"
+	text "<RIVAL>『おれの"
+	line "あたらしい　さくせんの"
+	cont "まえじゃ"
 
-	para "you stood no"
-	line "chance, <PLAYER>!"
+	para "おまえに"
+	line "かちめは　なかったな"
+	cont "<PLAYER>！"
 
-	para "The title of"
-	line "champion is"
-	cont "rightfully mine!"
+	para "チャンピオンの"
+	line "しょうごうは"
+	cont "おれの　ものだ！』"
 	prompt
 
 _ChampionsRoomRivalRematchAfterBattleText::
-	text "Fine, you win."
-	line "You're the best," 
-	cont "<PLAYER>."
+	text "<RIVAL>『わかったよ"
+	line "おまえの　かちだ。"
+	cont "おまえが　いちばんだ"
+	cont "<PLAYER>。"
 
-	para "But I won't give"
-	line "up just yet!"
+	para "でも　まだ"
+	line "あきらめないぜ！"
 
-	para "Next time, I'll"
-	line "be CHAMPION."
+	para "つぎは　おれが"
+	line "チャンピオンだ。』"
 	done
 
 _ChampionsRoomOakText::
-	text "OAK: <PLAYER>!"
+	text "オーキド『<PLAYER>！』"
 	done
 
 _ChampionsRoomOakCongratulatesPlayerText::
-	text "OAK: So, you won!"
-	line "Congratulations!"
-	cont "You're the new"
-	cont "#MON LEAGUE"
-	cont "champion!"
+	text "オーキド『かったか！"
+	line "おめでとう！"
+	cont "きみが　あたらしい"
+	cont "ポケモンリーグ"
+	cont "チャンピオンじゃ！"
 
-	para "You've grown up so"
-	line "much since you"
-	cont "first left with"
-	cont "@"
+	para "@"
 	text_ram wcd6d
-	text "!"
+	text "と"
+	line "たびだった　ころから"
+	cont "ほんとうに"
+	cont "せいちょう　したのう！"
 
-	para "<PLAYER>, you have"
-	line "come of age!"
+	para "<PLAYER>！"
+	line "りっぱに　なったな！』"
 	done
 
 _ChampionsRoomOakDisappointedWithRivalText::
-	text "OAK: <RIVAL>! I'm"
-	line "disappointed!"
+	text "オーキド『<RIVAL>！"
+	line "がっかり　したぞ！"
 
-	para "I came when I"
-	line "heard you beat"
-	cont "the ELITE FOUR!"
+	para "おまえが　してんのうに"
+	line "かったと　きいて"
+	cont "かけつけたが"
 
-	para "But, when I got"
-	line "here, you had"
-	cont "already lost!"
+	para "きてみれば"
+	line "もう　まけて"
+	cont "しまって　いた！"
 
-	para "<RIVAL>! Do you"
-	line "understand why"
-	cont "you lost?"
+	para "<RIVAL>！"
+	line "なぜ　まけたのか"
+	cont "わかるか？"
 
-	para "You have forgotten"
-	line "to treat your"
-	cont "#MON with"
-	cont "trust and love!"
+	para "おまえは　ポケモンへの"
+	line "しんらいと　あいじょうを"
+	cont "わすれて　しまった！"
 
-	para "Without them, you"
-	line "will never become"
-	cont "a champ again!"
+	para "それが　なくては"
+	line "にどと　チャンピオンに"
+	cont "なれんぞ！』"
 	done
 
 _ChampionsRoomOakComeWithMeText::
-	text "OAK: <PLAYER>!"
+	text "オーキド『<PLAYER>！"
 
-	para "You understand"
-	line "that your victory"
-	cont "was not just your"
-	cont "own doing!"
+	para "きみは　この"
+	line "しょうりが　じぶん"
+	cont "ひとりの　ちからでは"
+	cont "ないと　わかっておる！"
 
-	para "The bond you share"
-	line "with your #MON"
-	cont "is marvelous!"
+	para "きみと　ポケモンの"
+	line "きずなは"
+	cont "すばらしい！"
 
-	para "<PLAYER>!"
-	line "Come with me!"
+	para "<PLAYER>！"
+	line "いっしょに　きなさい！』"
 	done
 
 _ChampionsRoomRematchOakCongratulatesPlayerText::
-	text "OAK: So, you won"
-	line "again!"
+	text "オーキド『また"
+	line "かったか！"
 
-	para "Congratulations!"
-	line "Still the CHAMP"
-	cont "I see!"
+	para "おめでとう！"
+	line "やはり　きみが"
+	cont "チャンピオンじゃな！"
 
-	para "You've returned,"
-	line "proving your"
-	cont "strength once"
-	cont "again!"
+	para "ここに　もどって"
+	line "ふたたび　つよさを"
+	cont "しめしたのう！"
 
-	para "Your bond with"
-	line "your #MON is"
-	cont "truly inspiring!"
+	para "きみと　ポケモンの"
+	line "きずなには"
+	cont "かんどう　させられる！"
 
-	para "<PLAYER>, you're"
-	line "a true CHAMPION!"
+	para "<PLAYER>　きみこそ"
+	line "しんの　チャンピオンじゃ！』"
 	done
 
 _ChampionsRoomRematchOakDisappointedWithRivalText::
-	text "OAK: Ah, "
-	line "<RIVAL>..."
+	text "オーキド『ああ"
+	line "<RIVAL>⋯"
 
-	para "I had hoped for"
-	line "a better outcome."
-	
-	para "but I see you"
-	line "have fallen"
-	cont "short once more!"
+	para "もっと　いい"
+	line "けっかを"
+	cont "きたい　しておったが"
 
-	para "Remember,"
-	line "<RIVAL>,"
+	para "また　とどかなかった"
+	line "ようじゃな！"
 
-	para "it's not just"
-	line "about strength"
-	cont "in battle,"
+	para "いいか"
+	line "<RIVAL>。"
 
-	para "but also about"
-	line "the bond you"
-	cont "share with your"
-	cont "#MON."
+	para "たいせつなのは"
+	line "しょうぶの"
+	cont "つよさだけでは　ない。"
 
-	para "Reflect on this,"
-	line "and grow stronger!"
+	para "ポケモンとの"
+	line "きずなも"
+	cont "たいせつなのじゃ。"
+
+	para "よく　かんがえて"
+	line "つよく　なりなさい！』"
 	done
 
 _ChampionsRoomRematchOakComeWithMeText::
-	text "OAK: <PLAYER>!"
+	text "オーキド『<PLAYER>！"
 
-	para "Your triumph is"
-	line "not yours alone!"
+	para "その　しょうりは"
+	line "きみ　ひとりの"
+	cont "ものでは　ない！"
 
-	para "Your bond with"
-	line "your #MON is"
-	cont "a lesson for us"
-	cont "all!"
+	para "きみと　ポケモンの"
+	line "きずなは"
+	cont "みんなの　おてほんじゃ！"
 
-	para "<PLAYER>, let's"
-	line "celebrate your"
-	cont "achievement!"
+	para "<PLAYER>"
+	line "きみの　かつやくを"
+	cont "いわおうじゃないか！』"
 	done
 
 _ChampionsRoomJolteonText::
-	text "JOLTEON:"
-	line "JOLTEON!"
+	text "サンダース『ダース！』"
 	done
 
 _ChampionsRoomFlareonText::
-	text "FLAREON:"
-	line "FLAREON!"
+	text "ブースター『ブース！』"
 	done
 
 _ChampionsRoomVaporeonText::
-	text "VAPOREON:"
-	line "VAPOREON!"
+	text "シャワーズ『ワーズ！』"
 	done

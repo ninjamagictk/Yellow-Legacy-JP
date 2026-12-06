@@ -1,82 +1,79 @@
 _LoreleisRoomLoreleiBeforeBattleText::
-	text "Welcome to"
-	line "#MON LEAGUE!"
+	text "ポケモンリーグへ"
+	line "ようこそ！"
 
-	para "I am LORELEI of"
-	line "the ELITE FOUR!"
+	para "わたしは　してんのうの"
+	line "カンナ！"
 
-	para "No one can best"
-	line "me when it comes"
-	cont "to icy #MON!"
+	para "こおりの　ポケモンで"
+	line "わたしに　かなう"
+	cont "ものは　いないわ！"
 
-	para "Freezing moves"
-	line "are powerful!"
+	para "こおらせる　わざは"
+	line "きょうりょくよ！"
 
-	para "Your #MON will"
-	line "be at my mercy"
-	cont "when they are"
-	cont "frozen solid!"
+	para "こちこちに"
+	line "こおった　ポケモンは"
+	cont "わたしの　おもうまま！"
 
-	para "Hahaha!"
-	line "Are you ready?"
+	para "うふふ！"
+	line "じゅんびは　いい？"
 	done
 
 _LoreleisRoomLoreleiEndBattleText::
-	text "How"
-	line "dare you!"
+	text "なんて"
+	line "こと！"
 	prompt
 
 _LoreleisRoomLoreleiAfterBattleText::
-	text "You're better"
-	line "than I thought!"
-	cont "Go on ahead!"
+	text "おもったより"
+	line "やるわね！"
+	cont "さきへ　すすみなさい！"
 
-	para "You only got a"
-	line "taste of #MON"
-	cont "LEAGUE power!"
+	para "ポケモンリーグの"
+	line "ちからは　まだ"
+	cont "ほんの　はじまりよ！"
 	done
 
 _LoreleisRoomLoreleiRematchBeforeBattleText::
-	text "Back again?"
-    line "Impressive!"
-	
-	para "Welcome back to"
-	line "the #MON"
-	cont "LEAGUE!"
+	text "また　きたの？"
+	line "たいしたものね！"
 
-    para "Your past win"
-    line "means nothing"
-    cont "now!"
+	para "ポケモンリーグへ"
+	line "おかえりなさい！"
 
-    para "Let's see if"
-    line "you've grown!"
-    
-    para "Prepare for a"
-    line "chilling battle!"
+	para "まえの　しょうりは"
+	line "もう　かんけい　ないわ！"
 
-    para "Are you ready?"
-    done
+	para "どれだけ　せいちょう"
+	line "したか　みせてもらう！"
+
+	para "こごえる　しょうぶを"
+	line "かくご　しなさい！"
+
+	para "じゅんびは　いい？"
+	done
 
 _LoreleisRoomLoreleiRematchEndBattleText::
-	text "Defeated"
-	line "again?!"
+	text "また"
+	line "まけたの！？"
 	prompt
 
 _LoreleisRoomLoreleiRematchAfterBattleText::
-	text "Truly a worthy "
-    line "CHAMPION!"
-	
-    para "Well done!"
+	text "チャンピオンの"
+	line "なに　ふさわしいわ！"
 
-    para "But remember,"
-    line "the challenge"
-    cont "never ends!"
+	para "おみごと！"
 
-    para "Keep pushing"
-    line "your limits!"
+	para "でも　おぼえておいて。"
+	line "ちょうせんに"
+	cont "おわりは　ないのよ！"
+
+	para "じぶんの　げんかいを"
+	line "こえつづけなさい！"
 	done
 
 _LoreleisRoomLoreleiDontRunAwayText::
-	text "Someone's voice:"
-	line "Don't run away!"
+	text "だれかの　こえ"
+	line "『にげちゃ　だめよ！』"
 	done

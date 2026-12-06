@@ -1,84 +1,92 @@
 _AgathaBeforeBattleText::
-	text "I am AGATHA of"
-	line "the ELITE FOUR!"
+	text "あたしは　してんのうの"
+	line "キクコ！"
 
-	para "OAK's taken a lot"
-	line "of interest in"
-	cont "you, child!"
+	para "オーキドの　やつ"
+	line "あんたに　ずいぶん"
+	cont "きを　かけてる"
+	cont "みたいだね！"
 
-	para "That old duff was"
-	line "once tough and"
-	cont "handsome! That"
-	cont "was decades ago!"
+	para "あの　じいさんも"
+	line "むかしは　つよくて"
+	cont "いい　おとこ　だった！"
+	cont "なんじゅうねんも"
+	cont "まえの　はなしさ！"
 
-	para "Now he just wants"
-	line "to fiddle with"
-	cont "his #DEX! He's"
-	cont "wrong! #MON"
-	cont "are for fighting!"
+	para "いまじゃ　ずかん"
+	line "づくりに　むちゅうだ！"
+	cont "まちがってるよ！"
+	cont "ポケモンは"
+	cont "たたかわせる　ものさ！"
 
-	para "<PLAYER>! I'll show"
-	line "you how a real"
-	cont "trainer fights!"
+	para "<PLAYER>！"
+	line "ほんものの"
+	cont "トレーナーの"
+	cont "たたかいを"
+	cont "みせて　あげるよ！"
 	done
 
 _AgathaEndBattleText::
-	text "Woo-hoo!"
-	line "You're something"
-	cont "special, child!"
+	text "ひゃっひゃっ！"
+	line "あんた　たいした"
+	cont "もんだね！"
 	prompt
 
 _AgathaAfterBattleText::
-	text "You win! I see"
-	line "what the old duff"
-	cont "sees in you now!"
+	text "あんたの　かちだ！"
+	line "あの　じいさんが"
+	cont "みこんだ　わけが"
+	cont "わかったよ！"
 
-	para "I have nothing"
-	line "else to say! Run"
-	cont "along now, child!"
+	para "もう　いうことは"
+	line "ないね！"
+	cont "さっさと　おいき！"
 	done
 
 _AgathaRematchBeforeBattleText::
-	text "Back again, eh?"
+	text "また　きたのかい？"
 
-	para "Seen OAK lately?"
-	line "Still fond of"
-	cont "you, I bet!"
+	para "さいきん"
+	line "オーキドに　あったかい？"
+	cont "あいかわらず"
+	cont "あんたに　ごしゅうしん"
+	cont "なんだろうね！"
 
-	para "He's softened,"
-	line "unlike me. I"
-	cont "relish battles!"
+	para "あいつは"
+	line "まるく　なったが"
+	cont "あたしは　ちがう。"
+	cont "しょうぶが　だいすきさ！"
 
-	para "Let's see your"
-	line "growth, young"
-	cont "one!"
+	para "どれだけ　せいちょう"
+	line "したか　みせてごらん！"
 
-	para "Ready, <PLAYER>?"
+	para "いいかい　<PLAYER>？"
 	done
 
 _AgathaRematchEndBattleText::
-	text "Oh, my!"
-	line "You've grown"
-	cont "even stronger!"
+	text "おや　まあ！"
+	line "さらに"
+	cont "つよく　なったね！"
 	prompt
 
 _AgathaRematchAfterBattleText::
-	text "Well earned,"
-	line "CHAMPION! You've"
-	cont "grown mighty!"
+	text "さすがだね"
+	line "チャンピオン！"
+	cont "たくましく　なった！"
 
-	para "You've earned"
-	line "OAK's--and my"
-	cont "respect!"
+	para "オーキドも"
+	line "あたしも"
+	cont "あんたを　みとめるよ！"
 
-	para "Now, go!"
+	para "さあ　おいき！"
 
-	para "Show the world"
-	line "your power,"
-	cont "<PLAYER>!"
+	para "せかいに"
+	line "あんたの　ちからを"
+	cont "みせて　おやり"
+	cont "<PLAYER>！"
 	done
 
 _AgathasRoomAgathaDontRunAwayText::
-	text "Someone's voice:"
-	line "Don't run away!"
+	text "だれかの　こえ"
+	line "『にげるんじゃないよ！』"
 	done

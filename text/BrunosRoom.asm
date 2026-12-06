@@ -1,75 +1,76 @@
 _BrunoBeforeBattleText::
-	text "I am BRUNO of"
-	line "the ELITE FOUR!"
+	text "おれは　してんのうの"
+	line "シバ！"
 
-	para "Through rigorous"
-	line "training, people"
-	cont "and #MON can"
-	cont "become stronger!"
+	para "きびしい"
+	line "きたえかたで"
+	cont "ひとも　ポケモンも"
+	cont "つよく　なれる！"
 
-	para "I've weight"
-	line "trained with"
-	cont "my #MON!"
+	para "おれは　ポケモンと"
+	line "ともに　からだを"
+	cont "きたえて　きた！"
 
-	para "<PLAYER>!"
+	para "<PLAYER>！"
 
-	para "We will grind you"
-	line "down with our"
-	cont "superior power!"
+	para "おれたちの"
+	line "ちからで"
+	cont "たたきのめして　やる！"
 
-	para "Hoo hah!"
+	para "ウー！　ハーッ！"
 	done
 
 _BrunoEndBattleText::
-	text "Why?"
-	line "How could I lose?"
+	text "なぜだ！"
+	line "なぜ　まけたのだ！"
 	prompt
 
 _BrunoAfterBattleText::
-	text "My job is done!"
-	line "Go face your next"
-	cont "challenge!"
+	text "おれの　やくめは"
+	line "おわった！"
+	cont "つぎの　あいての"
+	cont "ところへ　いけ！"
 	done
 
 _BrunoRematchBeforeBattleText::
-	text "Your strength is"
-	line "legendary now."
-	cont "But so is mine!"
+	text "おまえの　つよさは"
+	line "もはや　でんせつだ。"
+	cont "だが　おれもだ！"
 
-	para "We've both grown"
-	line "stronger with"
-	cont "our #MON."
+	para "おたがい　ポケモンと"
+	line "ともに"
+	cont "つよく　なった。"
 
-	para "Let's test our"
-	line "limits again!"
+	para "もういちど"
+	line "げんかいを　ためそう！"
 
-	para "Prepare yourself!"
-	line "For an intense"
-	cont "battle!"
+	para "かくご　しろ！"
+	line "はげしい"
+	cont "しょうぶに　なるぞ！"
 
-	para "Hoo hah!"
+	para "ウー！　ハーッ！"
 	done
 
 _BrunoRematchEndBattleText::
-	text "Incredible!"
-	line "You've surpassed"
-	cont "even my wildest"
-	cont "expectations!"
+	text "すさまじい！"
+	line "おれの　よそうを"
+	cont "はるかに"
+	cont "こえている！"
 	prompt
 
 _BrunoRematchAfterBattleText::
-	text "Truly, you are"
-	line "a CHAMPION among"
-	cont "CHAMPIONS."
+	text "まさに"
+	line "チャンピオンの　なかの"
+	cont "チャンピオンだ。"
 
-	para "Continue to hone"
-	line "your skills."
+	para "これからも"
+	line "うでを　みがけ。"
 
-	para "The journey never"
-	line "ends!"
+	para "たびに　おわりは"
+	line "ないのだ！"
 	done
 
 _BrunosRoomBrunoDontRunAwayText::
-	text "Someone's voice:"
-	line "Don't run away!"
+	text "だれかの　こえ"
+	line "『にげるな！』"
 	done
