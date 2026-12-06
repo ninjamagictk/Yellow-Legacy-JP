@@ -1,0 +1,187 @@
+# ハナダシティ　バッジの家・メラニーの家・ハナダのどうくつ
+@@ text/CeruleanBadgeHouse.asm
+_CeruleanBadgeHouseMiddleAgedManText::
+	text "ポケモンバッジは"
+	line "うでの　いい"
+	cont "トレーナーしか"
+	cont "もっていない。"
+
+	para "きみは　すくなくとも"
+	line "ひとつは　もっているね。"
+
+	para "バッジには"
+	line "すごい　ひみつが"
+	cont "あるんだよ！"
+	prompt
+
+_CeruleanBadgeHouseMiddleAgedManWhichBadgeText::
+	text "さて⋯"
+
+	para "8つの　バッジの　うち"
+	line "どれを　せつめい"
+	cont "しようか？"
+	done
+
+_CeruleanBadgeHouseMiddleAgedManVisitAnyTimeText::
+	text "いつでも"
+	line "あそびに　おいで。"
+	done
+
+_CeruleanBadgeHouseBoulderBadgeText::
+	text "すべての　ポケモンの"
+	line "こうげきが"
+	cont "すこし　あがる。"
+
+	para "それに　フラッシュが"
+	line "いつでも"
+	cont "つかえるように　なる。"
+	prompt
+
+_CeruleanBadgeHouseCascadeBadgeText::
+	text "レベル30までの"
+	line "ポケモンが"
+	cont "いうことを　きく。"
+
+	para "それより　うえだと"
+	line "いうことを　きかない！"
+
+	para "それに　いあいぎりが"
+	line "せんとう　いがいでも"
+	cont "つかえるように　なる。"
+	prompt
+
+_CeruleanBadgeHouseThunderBadgeText::
+	text "すべての　ポケモンの"
+	line "すばやさが"
+	cont "すこし　あがる。"
+
+	para "それに　そらをとぶが"
+	line "せんとう　いがいでも"
+	cont "つかえるように　なる。"
+	prompt
+
+_CeruleanBadgeHouseRainbowBadgeText::
+	text "レベル50までの"
+	line "ポケモンが"
+	cont "いうことを　きく。"
+
+	para "それより　うえだと"
+	line "いうことを　きかない！"
+
+	para "それに　かいりきが"
+	line "せんとう　いがいでも"
+	cont "つかえるように　なる。"
+	prompt
+
+@@ text/CeruleanBadgeHouse_2.asm
+_CeruleanBadgeHouseSoulBadgeText::
+	text "すべての　ポケモンの"
+	line "ぼうぎょが"
+	cont "すこし　あがる。"
+
+	para "それに　なみのりが"
+	line "せんとう　いがいでも"
+	cont "つかえるように　なる。"
+	prompt
+
+_CeruleanBadgeHouseMarshBadgeText::
+	text "レベル70までの"
+	line "ポケモンが"
+	cont "いうことを　きく。"
+
+	para "それより　うえだと"
+	line "いうことを　きかない！"
+	prompt
+
+_CeruleanBadgeHouseVolcanoBadgeText::
+	text "ポケモンの"
+	line "とくしゅの　のうりょくが"
+	cont "すこし　あがる。"
+	prompt
+
+_CeruleanBadgeHouseEarthBadgeText::
+	text "すべての　ポケモンが"
+	line "いうことを　きく！"
+	prompt
+
+@@ text/CeruleanMelaniesHouse.asm
+MelanieText1::
+	text "わたしは　けがを　した"
+	line "ポケモンの"
+	cont "せわを　しているの。"
+
+	para "この　フシギダネも"
+	line "わたしが　かんびょうして"
+	cont "げんきに　なったの。"
+
+	para "これからは　いい"
+	line "トレーナーに"
+	cont "そだてて　ほしいの。@"
+	text_end
+
+MelanieText2::
+	text "そうだわ！"
+	line "あなたが　この"
+	cont "フシギダネを"
+	cont "そだてて　くれない？"
+	done
+
+MelanieText3::
+	text "フシギダネを"
+	line "よろしくね！@"
+	text_end
+
+MelanieText4::
+	text "フシギダネは"
+	line "げんきに　してる？@"
+	text_end
+
+MelanieText5::
+	text "そう⋯"
+	line "ざんねんだわ⋯@"
+	text_end
+
+MelanieBulbasaurText::
+	text "フシギダネ『ダネダネ！"
+	line "ダネフッシャー！』@"
+	text_end
+
+MelanieOddishText::
+	text "ナゾノクサ『ナゾー！』@"
+	text_end
+
+MelanieSandshrewText::
+	text "サンド『キュキュッ！』@"
+	text_end
+
+@@ text/CeruleanCaveB1F.asm
+_MewtwoBattleText::
+	text "ミュウ！@"
+	text_end
+
+_CeruleanCaveSmithBattleText1::
+	text "よう　げんきか？"
+
+	para "きみの　やるきを"
+	line "みせて　もらおうか！"
+	done
+
+_CeruleanCaveSmithEndBattleText1::
+	text "すごい！"
+
+	para "やるき　まんまん"
+	line "じゃないか！"
+
+	para "そういうの"
+	line "だいすきだよ。"
+	prompt
+
+_CeruleanCaveSmithAfterBattleText1::
+	text "すごい　やるきだ！"
+
+	para "これなら　この"
+	line "どうくつでも"
+	cont "やっていけるだろう！"
+
+	para "がんばれよ　オタク！"
+	done

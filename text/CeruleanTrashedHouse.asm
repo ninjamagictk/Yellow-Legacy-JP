@@ -1,36 +1,36 @@
 _CeruleanTrashedHouseFishingGuruTheyStoleATMText::
-	text "Those miserable"
-	line "ROCKETs!"
+	text "あの　にくき"
+	line "ロケットだんめ！"
 
-	para "Look what they"
-	line "did here!"
+	para "ここを　みてくれ！"
+	line "ひどい　ありさまじゃ！"
 
-	para "They stole a TM"
-	line "for teaching"
-	cont "#MON how to"
-	cont "DIG holes!"
+	para "あなをほるを"
+	line "おしえる"
+	cont "わざマシンを"
+	cont "ぬすんで　いきおった！"
 
-	para "That cost me a"
-	line "bundle, it did!"
+	para "たかかったのに"
+	line "まったく！"
 	done
 
 _CeruleanTrashedHouseFishingGuruWhatsLostIsLostText::
-	text "I figure what's"
-	line "lost is lost!"
+	text "なくした　ものは"
+	line "しかたない！"
 
-	para "I decided to teach"
-	line "DIGLETT how to"
-	cont "DIG without a TM!"
+	para "わざマシン　なしで"
+	line "ディグダに　あなをほるを"
+	cont "おしえることに　したよ！"
 	done
 
 _CeruleanTrashedHouseGirlText::
-	text "TEAM ROCKET must"
-	line "be trying to DIG"
-	cont "their way into no"
-	cont "good!"
+	text "ロケットだんは"
+	line "あなを　ほって"
+	cont "わるさを　しようと"
+	cont "してるのね！"
 	done
 
 _CeruleanTrashedHouseWallHoleText::
-	text "TEAM ROCKET left"
-	line "a way out!"
+	text "ロケットだんが"
+	line "にげみちを　のこしていった！"
 	done

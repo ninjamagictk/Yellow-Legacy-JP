@@ -1,68 +1,72 @@
 _CeruleanBadgeHouseMiddleAgedManText::
-	text "#MON BADGEs"
-	line "are owned only by"
-	cont "skilled trainers."
+	text "ポケモンバッジは"
+	line "うでの　いい"
+	cont "トレーナーしか"
+	cont "もっていない。"
 
-	para "I see you have"
-	line "at least one."
+	para "きみは　すくなくとも"
+	line "ひとつは　もっているね。"
 
-	para "Those BADGEs have"
-	line "amazing secrets!"
+	para "バッジには"
+	line "すごい　ひみつが"
+	cont "あるんだよ！"
 	prompt
 
 _CeruleanBadgeHouseMiddleAgedManWhichBadgeText::
-	text "Now then..."
+	text "さて⋯"
 
-	para "Which of the 8"
-	line "BADGEs should I"
-	cont "describe?"
+	para "8つの　バッジの　うち"
+	line "どれを　せつめい"
+	cont "しようか？"
 	done
 
 _CeruleanBadgeHouseMiddleAgedManVisitAnyTimeText::
-	text "Come visit me any-"
-	line "time you wish."
+	text "いつでも"
+	line "あそびに　おいで。"
 	done
 
 _CeruleanBadgeHouseBoulderBadgeText::
-	text "The ATTACK of all"
-	line "#MON increases"
-	cont "a little bit."
+	text "すべての　ポケモンの"
+	line "こうげきが"
+	cont "すこし　あがる。"
 
-	para "It also lets you"
-	line "use FLASH any-"
-	cont "time you desire."
+	para "それに　フラッシュが"
+	line "いつでも"
+	cont "つかえるように　なる。"
 	prompt
 
 _CeruleanBadgeHouseCascadeBadgeText::
-	text "#MON up to L30"
-	line "will obey you."
+	text "レベル30までの"
+	line "ポケモンが"
+	cont "いうことを　きく。"
 
-	para "Any higher, they"
-	line "become unruly!"
+	para "それより　うえだと"
+	line "いうことを　きかない！"
 
-	para "It also lets you"
-	line "use CUT outside"
-	cont "of battle."
+	para "それに　いあいぎりが"
+	line "せんとう　いがいでも"
+	cont "つかえるように　なる。"
 	prompt
 
 _CeruleanBadgeHouseThunderBadgeText::
-	text "The SPEED of all"
-	line "#MON increases"
-	cont "a little bit."
+	text "すべての　ポケモンの"
+	line "すばやさが"
+	cont "すこし　あがる。"
 
-	para "It also lets you"
-	line "use FLY outside"
-	cont "of battle."
+	para "それに　そらをとぶが"
+	line "せんとう　いがいでも"
+	cont "つかえるように　なる。"
 	prompt
 
 _CeruleanBadgeHouseRainbowBadgeText::
-	text "#MON up to L50"
-	line "will obey you."
+	text "レベル50までの"
+	line "ポケモンが"
+	cont "いうことを　きく。"
 
-	para "Any higher, they"
-	line "become unruly!"
+	para "それより　うえだと"
+	line "いうことを　きかない！"
 
-	para "It also lets you"
-	line "use STRENGTH out-"
-	cont "side of battle."
+	para "それに　かいりきが"
+	line "せんとう　いがいでも"
+	cont "つかえるように　なる。"
 	prompt

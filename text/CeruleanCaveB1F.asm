@@ -1,30 +1,30 @@
 _MewtwoBattleText::
-	text "Mew!@"
+	text "ミュウ！@"
 	text_end
 
 _CeruleanCaveSmithBattleText1::
-	text "Hey, what's up?"
+	text "よう　げんきか？"
 
-	para "Show me how much"
-	line "zest you've got!"
+	para "きみの　やるきを"
+	line "みせて　もらおうか！"
 	done
 	
 _CeruleanCaveSmithEndBattleText1::
-	text "Wow!"
-	
-	para "You've got zest!"
+	text "すごい！"
 
-	para "I love to see"
-	line "that."
+	para "やるき　まんまん"
+	line "じゃないか！"
+
+	para "そういうの"
+	line "だいすきだよ。"
 	prompt
 	
 _CeruleanCaveSmithAfterBattleText1::
-	text "What zest!"
-	
-	para "You should be"
-	line "able to handle"
-	cont "yourself in this"
-	cont "cave!"
+	text "すごい　やるきだ！"
 
-	para "Good luck, nerd!"
+	para "これなら　この"
+	line "どうくつでも"
+	cont "やっていけるだろう！"
+
+	para "がんばれよ　オタク！"
 	done

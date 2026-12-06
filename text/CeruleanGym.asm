@@ -1,180 +1,175 @@
 _CeruleanGymMistyPreBattleText::
-	text "Hi, you're a new"
-	line "face!"
+	text "あら　みない"
+	line "かおね！"
 
-	para "What's your policy"
-	line "on #MON? What"
-	cont "is your approach?"
+	para "あなたの　ポケモンの"
+	line "ポリシーは　なに？"
+	cont "どう　たたかうの？"
 
-	para "My policy is an"
-	line "all-out offensive"
-	cont "with water-type"
-	cont "#MON!"
+	para "わたしの　ポリシーは"
+	line "みずタイプの　ポケモンで"
+	cont "ぜんりょく　こうげき！"
 
-	para "MISTY, the world-"
-	line "famous beauty, is"
-	cont "your host!"
+	para "せかいで　ゆうめいな"
+	line "びしょうじょ　カスミが"
+	cont "おあいてするわ！"
 
-	para "Are you ready,"
-	line "sweetie?"
+	para "じゅんびは　いい？"
 	done
 
 _CeruleanGymRematchPreBattle1Text::
-	text "You've grown so"
-    line "much since our"
-    cont "last battle."
+	text "まえの　しょうぶから"
+	line "ずいぶん"
+	cont "せいちょう　したわね。"
 
-    para "Ready for a"
-    line "rematch at my"
-    cont "full strength?"
+	para "わたしの　ほんきと"
+	line "もういちど"
+	cont "しょうぶ　しない？"
 
-    para "I won't hold"
-    line "back this time!"
+	para "こんどは"
+	line "てかげん　しないわよ！"
 
-    para "Ready to dive"
-    line "in, CHAMPION?"
+	para "とびこむ　かくごは　いい？"
+	line "チャンピオン！"
 	done
 
 _CeruleanGymPreRematchBattle2Text::
-	text "Let's make a"
-    line "splash!"
+	text "みずしぶき"
+	line "あげて　いくわよ！"
 	done
 
 _CeruleanGymRematchPostBattleText::
-	text "You've bested"
-    line "me again!"
+	text "また　まけちゃった！"
 
-    para "Your strength"
-    line "is inspiring!"
+	para "あなたの　つよさには"
+	line "しげきを　うけるわ！"
 
-    para "I'll train harder"
-    line "for our next"
-    cont "battle!"
+	para "つぎの　しょうぶまでに"
+	line "もっと　きたえておくわ！"
 	done
 
 _CeruleanGymMistyTM11ExplanationText::
-	text "TM11 teaches"
-	line "BUBBLEBEAM!"
+	text "わざマシン11は"
+	line "バブルこうせん！"
 
-	para "Use it on an"
-	line "aquatic #MON!"
+	para "みずの　ポケモンに"
+	line "つかってね！"
 	done
 
 _CeruleanGymMistyCascadeBadgeInfoText::
-	text "The CASCADEBADGE"
-	line "makes all #MON"
-	cont "up to L30 obey!"
+	text "ブルーバッジが　あれば"
+	line "レベル30までの"
+	cont "ポケモンが"
+	cont "いうことを　きくわ！"
 
-	para "That includes"
-	line "even outsiders!"
+	para "こうかんで　もらった"
+	line "ポケモンも　よ！"
 
-	para "There's more, you"
-	line "can now use CUT"
-	cont "anytime!"
+	para "それに　いあいぎりが"
+	line "いつでも"
+	cont "つかえるように　なるの！"
 
-	para "You can CUT down"
-	line "small bushes to"
-	cont "open new paths!"
+	para "ほそい　きを　きって"
+	line "あたらしい　みちを"
+	cont "ひらけるわ！"
 
-	para "You can also have"
-	line "my favorite TM!"
+	para "わたしの　おきにいりの"
+	line "わざマシンも　あげる！"
 	done
 
 _CeruleanGymMistyReceivedTM11Text::
-	text "<PLAYER> received"
-	line "TM11 BBLBEAM!@"
+	text "<PLAYER>は"
+	line "わざマシン11を"
+	cont "もらった！@"
 	text_end
 
 _CeruleanGymMistyTM11NoRoomText::
-	text "You better make"
-	line "room for this!"
+	text "にもつを"
+	line "かたづけて　きなさいよ！"
 	done
 
 _CeruleanGymMistyReceivedCascadeBadgeText::
-	text "I can't"
-	line "believe I lost!"
+	text "うそ！"
+	line "まけるなんて！"
 
-	para "All right!"
+	para "いいわ！"
 
-	para "You can have the"
-	line "CASCADEBADGE to"
-	cont "show you beat me!"
+	para "わたしに　かった"
+	line "しるしに"
+	cont "ブルーバッジを　あげる！"
 	prompt
 
 _CeruleanGymBattleText1::
-	text "I'm more than good"
-	line "enough for you!"
+	text "あんたの　あいてなら"
+	line "わたしで　じゅうぶん！"
 
-	para "MISTY can wait!"
+	para "カスミさんは"
+	line "あとまわしよ！"
 	done
 
 _CeruleanGymEndBattleText1::
-	text "You"
-	line "overwhelmed me!"
+	text "あっとうされた！"
 	prompt
 
 _CeruleanGymAfterBattleText1::
-	text "You have to face"
-	line "other trainers to"
-	cont "find out how good"
-	cont "you really are."
+	text "じぶんの　ほんとうの"
+	line "つよさを　しるには"
+	cont "いろんな　トレーナーと"
+	cont "たたかわないとね。"
 	done
 
 _CeruleanGymBattleText2::
-	text "Splash!"
+	text "ザッパーン！"
 
-	para "I'm first up!"
-	line "Let's do it!"
+	para "まずは　ぼくが"
+	line "あいてだ！　いくぞ！"
 	done
 
 _CeruleanGymEndBattleText2::
-	text "That"
-	line "can't be!"
+	text "そんな"
+	line "ばかな！"
 	prompt
 
 _CeruleanGymAfterBattleText2::
-	text "MISTY is going to"
-	line "keep improving!"
+	text "カスミさんは"
+	line "どんどん　つよくなる！"
 
-	para "She won't lose to"
-	line "someone like you!"
+	para "きみ　なんかに"
+	line "まけないぞ！"
 	done
 
 _CeruleanGymGymGuideChampInMakingText::
-	text "Yo! Champ in"
-	line "making!"
+	text "よっ！　みらいの"
+	line "チャンピオン！"
 
-	para "Here's my advice!"
+	para "アドバイス　するぜ！"
 
-	para "The LEADER, MISTY,"
-	line "is offensively"
-	cont "focused!"
+	para "リーダーの　カスミは"
+	line "こうげき　ちゅうしん！"
 
-	para "Not only do"
-	line "her water moves"
-	cont "hit hard, she"
-	cont "is very smart!"
+	para "みずの　わざが"
+	line "つよいだけじゃなく"
+	cont "とても　あたまが　いい！"
 
-	para "Her lead and ace"
-	line "know psychic-"
-	cont "type moves!"
+	para "さいしょの　ポケモンと"
+	line "エースは　エスパーの"
+	cont "わざを　おぼえてる！"
 
-	para "This helps cover"
-	line "her weaknesses"
-	cont "from many dual"
-	cont "poison-types."
+	para "それで　どくタイプを"
+	line "もつ　ポケモンへの"
+	cont "よわみを"
+	cont "おぎなってるんだ。"
 
-	para "Electric-types"
-	line "seem to be the"
-	cont "best counter to"
-	cont "this team of 3!"
+	para "この　3びきには"
+	line "でんきタイプが"
+	cont "いちばん　ききそうだぜ！"
 	done
 
 _CeruleanGymGymGuideBeatMistyText::
-	text "You beat MISTY!"
-	line "What'd I tell ya?"
+	text "カスミに　かったな！"
+	line "いった　とおりだろ？"
 
-	para "You and me, kid,"
-	line "we make a pretty"
-	cont "darn good team!"
+	para "おれたち"
+	line "なかなか　いい"
+	cont "コンビだぜ！"
 	done

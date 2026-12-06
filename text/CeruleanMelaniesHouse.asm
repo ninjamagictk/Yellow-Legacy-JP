@@ -1,46 +1,48 @@
 MelanieText1::
-	text "I take care of"
-	line "injured #MON."
+	text "わたしは　けがを　した"
+	line "ポケモンの"
+	cont "せわを　しているの。"
 
-	para "I nursed this"
-	line "BULBASAUR back to"
-	cont "health."
+	para "この　フシギダネも"
+	line "わたしが　かんびょうして"
+	cont "げんきに　なったの。"
 
-	para "It needs a good"
-	line "trainer to take"
-	cont "care of it now.@"
+	para "これからは　いい"
+	line "トレーナーに"
+	cont "そだてて　ほしいの。@"
 	text_end
 
 MelanieText2::
-	text "I know! Would you"
-	line "take care of this"
-	cont "BULBASAUR?"
+	text "そうだわ！"
+	line "あなたが　この"
+	cont "フシギダネを"
+	cont "そだてて　くれない？"
 	done
 
 MelanieText3::
-	text "Please take care"
-	line "of BULBASAUR!@"
+	text "フシギダネを"
+	line "よろしくね！@"
 	text_end
 
 MelanieText4::
-	text "Is BULBASAUR"
-	line "doing well?@"
+	text "フシギダネは"
+	line "げんきに　してる？@"
 	text_end
 
 MelanieText5::
-	text "Oh..."
-	line "That's too bad...@"
+	text "そう⋯"
+	line "ざんねんだわ⋯@"
 	text_end
 
 MelanieBulbasaurText::
-	text "BULBASAUR: Bubba!"
-	line "Zoar!@"
+	text "フシギダネ『ダネダネ！"
+	line "ダネフッシャー！』@"
 	text_end
 
 MelanieOddishText::
-	text "ODDISH: Orddissh!@"
+	text "ナゾノクサ『ナゾー！』@"
 	text_end
 
 MelanieSandshrewText::
-	text "SANDSHREW: Pikii!@"
+	text "サンド『キュキュッ！』@"
 	text_end

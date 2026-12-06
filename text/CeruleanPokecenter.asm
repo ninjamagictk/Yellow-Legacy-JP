@@ -1,24 +1,24 @@
 _CeruleanPokecenterSuperNerdText::
-	text "That BILL!"
+	text "あの　マサキって！"
 
-	para "I heard that"
-	line "he'll do whatever"
-	cont "it takes to get"
-	cont "rare #MON!"
+	para "めずらしい　ポケモンの"
+	line "ためなら　なんでも"
+	cont "するらしいよ！"
 	done
 
 _CeruleanPokecenterGentlemanText::
-	text "Have you heard"
-	line "about BILL?"
+	text "マサキの　はなしを"
+	line "きいたかね？"
 
-	para "Everyone calls"
-	line "him a #MANIAC!"
+	para "みんな　かれを"
+	line "ポケモンマニアと"
+	cont "よんでいる！"
 
-	para "I think people"
-	line "are just jealous"
-	cont "of BILL, though."
+	para "でも　みんな"
+	line "やいてるだけ"
+	cont "だと　おもうがね。"
 
-	para "Who wouldn't want"
-	line "to boast about"
-	cont "their #MON?"
+	para "じぶんの　ポケモンを"
+	line "じまん　したくない"
+	cont "ひとなんて　いないさ。"
 	done

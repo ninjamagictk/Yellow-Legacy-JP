@@ -1,243 +1,237 @@
 _CeruleanCityRivalPreBattleText::
-	text "<RIVAL>: Yo!"
-	line "<PLAYER>!"
+	text "<RIVAL>『よう！"
+	line "<PLAYER>！"
 
-	para "You're still"
-	line "struggling along"
-	cont "back here?"
+	para "まだ　こんな　ところで"
+	line "もたもた　してるのか？"
 
-	para "I'm doing great!"
-	line "I caught a bunch"
-	cont "of strong and"
-	cont "smart #MON!"
+	para "おれは　ばっちりだぜ！"
+	line "つよくて　かしこい"
+	cont "ポケモンを"
+	cont "たくさん　つかまえた！"
 
-	para "Here, let me see"
-	line "what you caught,"
-	cont "<PLAYER>!"
+	para "どれ　おまえが"
+	line "なにを　つかまえたか"
+	cont "みせてみろよ　<PLAYER>！』"
 	done
 
 _CeruleanCityRivalDefeatedText::
-	text "Hey!"
-	line "Take it easy!"
-	cont "You won already!"
+	text "おいおい！"
+	line "てかげん　しろよ！"
+	cont "もう　おまえの　かちだ！"
 	prompt
 
 _CeruleanCityRivalVictoryText::
-	text "Heh!"
-	line "You're no match"
-	cont "for my genius!"
+	text "へっ！"
+	line "おれの　てんさいぶりには"
+	cont "かなわないな！"
 	prompt
 
 _CeruleanCityRivalIWentToBillsText::
-	text "<RIVAL>: Hey,"
-	line "guess what?"
+	text "<RIVAL>『そうだ"
+	line "きいてくれよ！"
 
-	para "I went to BILL's"
-	line "and got him to"
-	cont "show me his rare"
-	cont "#MON!"
+	para "マサキの　ところへ"
+	line "いって　めずらしい"
+	cont "ポケモンを"
+	cont "みせて　もらったんだ！"
 
-	para "That added a lot"
-	line "of pages to my"
-	cont "#DEX!"
+	para "おかげで　おれの"
+	line "ずかんも　ずいぶん"
+	cont "うまったぜ！"
 
-	para "After all, BILL's"
-	line "world famous as a"
-	cont "#MANIAC!"
+	para "なにしろ　マサキは"
+	line "せかいで　ゆうめいな"
+	cont "ポケモンマニアだからな！"
 
-	para "He invented the"
-	line "#MON Storage"
-	cont "System on PC!"
+	para "パソコンの　ポケモン"
+	line "あずかりシステムを"
+	cont "つくったのも　あいつさ！"
 
-	para "Since you're using"
-	line "his system, go"
-	cont "thank him!"
+	para "おまえも　つかってるんだから"
+	line "おれいを　いいに"
+	cont "いって　こいよ！"
 
-	para "Well, I better"
-	line "get rolling!"
-	cont "Smell ya later!"
+	para "さて　おれは"
+	line "もう　いくぜ！"
+	cont "あばよ！』"
 	done
 
 _CeruleanCityRocketText::
-	text "Hey! Stay out!"
-	line "It's not your"
-	cont "yard! Huh? Me?"
+	text "おい！　はいってくるな！"
+	line "おまえの　いえじゃ"
+	cont "ないだろ！　え？　おれ？"
 
-	para "I'm an innocent"
-	line "bystander! Don't"
-	cont "you believe me?"
+	para "おれは　ただの"
+	line "とおりすがりだよ！"
+	cont "しんじて　くれないのか？"
 	done
 
 _CeruleanCityRocketReceivedTM28Text::
-	text "<PLAYER> recovered"
-	line "TM28 DIG!@"
+	text "<PLAYER>は"
+	line "わざマシン28を"
+	cont "とりかえした！@"
 	text_end
 
 _CeruleanCityRocketIBetterGetMovingText::
 	text_start
 
-	para "I better get"
-	line "moving! Bye!@"
+	para "さっさと"
+	line "ずらかるぜ！　あばよ！@"
 	text_end
 
 _CeruleanCityRocketTM28NoRoomText::
-	text "Make room for"
-	line "this!"
+	text "にもつを"
+	line "かたづけろよ！"
 
-	para "I can't run until"
-	line "I give it to you!"
+	para "これを　わたすまで"
+	line "にげられないんだ！"
 	done
 
 _CeruleanCityRocketIGiveUpText::
-	text "Stop!"
-	line "I give up! I'll"
-	cont "leave quietly!"
+	text "まった！"
+	line "こうさんだ！"
+	cont "おとなしく　でていくよ！"
 	prompt
 
 _CeruleanCityRocketIllReturnTheTMText::
-	text "OK! I'll return"
-	line "the TM I stole!"
+	text "わかった！　ぬすんだ"
+	line "わざマシンは　かえすよ！"
 	prompt
 
 _CeruleanCityCooltrainerMText::
-	text "You're a trainer"
-	line "too? Collecting,"
-	cont "fighting, it's a"
-	cont "tough life."
+	text "きみも　トレーナー？"
+	line "あつめたり　たたかったり"
+	cont "たいへんだよね。"
 	done
 
 _CeruleanCitySuperNerd1Text::
-	text "That bush in"
-	line "front of the shop"
-	cont "is in the way."
+	text "おみせの　まえの　きが"
+	line "じゃまなんだよね。"
 
-	para "There might be a"
-	line "way around."
+	para "どこか　まわりみちが"
+	line "あるかも　しれない。"
 	done
 
 _CeruleanCitySuperNerd2Text::
-	text "You're making an"
-	line "encyclopedia on"
-	cont "#MON? That"
-	cont "sounds amusing."
+	text "ポケモンの　ずかんを"
+	line "つくってるの？"
+	cont "おもしろそうだね。"
 	done
 
 _CeruleanCityGuardText::
-	text "These poor people"
-	line "here were robbed."
+	text "ここの　ひとたちは"
+	line "どろぼうに　あったんだ。"
 
-	para "We're positive"
-	line "that TEAM ROCKET"
-	cont "is behind this"
-	cont "terrible deed."
+	para "この　ひどい"
+	line "はんこうは"
+	cont "ロケットだんの　しわざに"
+	cont "まちがいない。"
 
-	para "Even our POLICE"
-	line "FORCE has trouble"
-	cont "with the ROCKETs!"
+	para "けいさつも"
+	line "ロケットだんには"
+	cont "てを　やいているんだ！"
 	done
 
 _CeruleanCityCooltrainerF1ElectrodeUseSonicboomText::
-	text "OK! ELECTRODE!"
-	line "Use SONICBOOM!"
-	cont "Please ELECTRODE,"
-	cont "pay attention!"
+	text "いくわよ！　マルマイン！"
+	line "ソニックブーム！"
+	cont "ねえ　マルマイン"
+	cont "ちゃんと　きいてよ！"
 	done
 
 _CeruleanCityCooltrainerF1ElectrodePunchText::
-	text "ELECTRODE, TACKLE!"
-	line "No! You blew it"
-	cont "again!"
+	text "マルマイン　たいあたり！"
+	line "ああ！　また"
+	cont "しっぱい！"
 	done
 
 _CeruleanCityCooltrainerF1ElectrodeWithdrawText::
-	text "ELECTRODE, SWIFT!"
-	line "No! That's wrong!"
+	text "マルマイン　スピードスター！"
+	line "ちがう！　そうじゃない！"
 
-	para "Training #MON"
-	line "is difficult!"
+	para "ポケモンを　そだてるのって"
+	line "むずかしいわ！"
 
-	para "Your #MON's"
-	line "obedience depends"
-	cont "on your abilities"
-	cont "as a trainer!"
+	para "ポケモンが　いうことを"
+	line "きくかどうかは"
+	cont "トレーナーの"
+	cont "うでしだい　なのよ！"
 	done
 
 _CeruleanCityElectrodeTookASnoozeText::
-	text "ELECTRODE took a"
-	line "snooze..."
+	text "マルマインは"
+	line "いねむりを　はじめた⋯"
 	done
 
 _CeruleanCityElectrodeIsLoafingAroundText::
-	text "ELECTRODE is"
-	line "loafing around..."
+	text "マルマインは"
+	line "なまけている⋯"
 	done
 
 _CeruleanCityElectrodeTurnedAwayText::
-	text "ELECTRODE turned"
-	line "away..."
+	text "マルマインは"
+	line "そっぽを　むいた⋯"
 	done
 
 _CeruleanCityElectrodeIgnoredOrdersText::
-	text "ELECTRODE"
-	line "ignored orders..."
+	text "マルマインは"
+	line "めいれいを　むしした⋯"
 	done
 
 _CeruleanCityCooltrainerF2Text::
-	text "I want a bright"
-	line "red BICYCLE!"
+	text "まっかな　じてんしゃが"
+	line "ほしいの！"
 
-	para "I'll keep it at"
-	line "home, so it won't"
-	cont "get dirty!"
+	para "よごれないように"
+	line "いえに　かざって"
+	cont "おくわ！"
 	done
 
 _CeruleanCitySuperNerd3Text::
-	text "This is CERULEAN"
-	line "CAVE! Horribly"
-	cont "strong #MON"
-	cont "live in there!"
+	text "ここは　ハナダの"
+	line "どうくつ！　なかには"
+	cont "おそろしく　つよい"
+	cont "ポケモンが　いるんだ！"
 
-	para "The #MON LEAGUE"
-	line "champion is the"
-	cont "only person who"
-	cont "is allowed in!"
+	para "はいれるのは"
+	line "ポケモンリーグの"
+	cont "チャンピオン　だけ"
+	cont "なんだって！"
 	done
 
 _CeruleanCitySignText::
-	text "CERULEAN CITY"
-	line "A Mysterious,"
-	cont "Blue Aura"
-	cont "Surrounds It"
+	text "ここは　ハナダシティ"
+	line "ハナダは　みずいろ"
+	cont "しんぴの　いろ"
 	done
 
 _CeruleanCityTrainerTipsText::
-	text "TRAINER TIPS"
+	text "トレーナー　こころえ"
 
-	para "Critical Hits"
-	line "are easier to"
-	cont "land if a"
-	cont "#MON"
-	cont "is fast."
+	para "すばやい　ポケモンほど"
+	line "きゅうしょに"
+	cont "あたりやすい。"
 
-	para "#MON with"
-	line "high base SPEED"
+	para "すばやさの"
+	line "しゅぞくちが　たかい"
+	cont "ポケモンは"
 
-	para "can land crits"
-	line "20 percent of "
-	cont "the time."
+	para "20パーセントの"
+	line "かくりつで"
+	cont "きゅうしょに　あてられる。"
 	done
 
 _CeruleanCityBikeShopSign::
-	text "Grass and caves"
-	line "handled easily!"
-	cont "BIKE SHOP"
+	text "くさむらも　どうくつも"
+	line "らくらく　すすめる！"
+	cont "じてんしゃや"
 	done
 
 _CeruleanCityGymSign::
-	text "CERULEAN CITY"
-	line "#MON GYM"
-	cont "LEADER: MISTY"
+	text "ハナダシティ"
+	line "ポケモンジム"
+	cont "リーダー　カスミ"
 
-	para "The Tomboyish"
-	line "Mermaid!"
+	para "おてんば　にんぎょ！"
 	done
