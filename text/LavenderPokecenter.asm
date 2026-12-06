@@ -1,12 +1,14 @@
 _LavenderPokecenterGentlemanText::
-	text "TEAM ROCKET will"
-	line "do anything for"
-	cont "the sake of gold!"
+	text "ロケットだんは"
+	line "おかねの　ためなら"
+	cont "なんでも　する！"
 	done
 
 _LavenderPokecenterLittleGirlText::
-	text "I saw CUBONE's"
-	line "mother die trying"
-	cont "to escape from"
-	cont "TEAM ROCKET!"
+	text "カラカラの"
+	line "おかあさんが"
+	cont "ロケットだんから"
+	cont "にげようとして"
+	cont "しんじゃうのを"
+	cont "みたの！"
 	done

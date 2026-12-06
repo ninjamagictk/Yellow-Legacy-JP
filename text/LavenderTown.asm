@@ -1,64 +1,67 @@
 _LavenderTownLittleGirlDoYouBelieveInGhostsText::
-	text "Do you believe in"
-	line "GHOSTs?"
+	text "ねえ　ゆうれいって"
+	line "しんじる？"
 	done
 
 _LavenderTownLittleGirlSoThereAreBelieversText::
-	text "Really? So there"
-	line "are believers..."
+	text "ほんと？"
+	line "しんじる　ひとも"
+	cont "いるのね⋯"
 	done
 
 _LavenderTownLittleGirlHaHaGuessNotText::
-	text "Hahaha, I guess"
-	line "not."
+	text "ふふふ"
+	line "そうよね。"
 
-	para "That white hand"
-	line "on your shoulder,"
-	cont "it's not real."
+	para "じゃあ　あなたの"
+	line "かたの　しろい　ても"
+	cont "きっと　きのせいね。"
 	done
 
 _LavenderTownCooltrainerMText::
-	text "This town is known"
-	line "as the grave site"
-	cont "of #MON."
+	text "この　まちは"
+	line "ポケモンの　おはかが"
+	cont "ある　ことで"
+	cont "しられているんだ。"
 
-	para "Memorial services"
-	line "are held in"
-	cont "#MON TOWER."
+	para "ポケモンタワーで"
+	line "くようが"
+	cont "おこなわれている。"
 	done
 
 _LavenderTownSuperNerdText::
-	text "GHOSTs appeared"
-	line "in #MON TOWER."
+	text "ポケモンタワーに"
+	line "ゆうれいが　でたんだ。"
 
-	para "I think they're"
-	line "the spirits of"
-	cont "#MON that the"
-	cont "ROCKETs killed."
+	para "ロケットだんに"
+	line "ころされた　ポケモンの"
+	cont "たましい　だと"
+	cont "おもうんだ。"
 	done
 
 _LavenderTownSignText::
-	text "LAVENDER TOWN"
-	line "The Noble Purple"
-	cont "Town"
+	text "シオンタウン"
+	line "とうとい　むらさきいろの"
+	cont "まち"
 	done
 
 _LavenderTownSilphScopeSignText::
-	text "New SILPH SCOPE!"
+	text "あたらしい"
+	line "シルフスコープ！"
 
-	para "Make the Invisible"
-	line "Plain to See!"
+	para "みえない　ものが"
+	line "みえるように　なる！"
 
-	para "SILPH CO."
+	para "シルフカンパニー"
 	done
 
 _LavenderTownPokemonHouseSignText::
-	text "LAVENDER VOLUNTEER"
-	line "#MON HOUSE"
+	text "シオン"
+	line "ボランティアハウス"
 	done
 
 _LavenderTownPokemonTowerSignText::
-	text "May the Souls of"
-	line "#MON Rest Easy"
-	cont "#MON TOWER"
+	text "ポケモンの　たましいが"
+	line "やすらかに　ねむるよう"
+	cont "ポケモンタワー"
 	done

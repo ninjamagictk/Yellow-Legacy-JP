@@ -1,89 +1,93 @@
 _MrFujisHouseSuperNerdMrFujiIsntHereText::
-	text "That's odd, MR.FUJI"
-	line "isn't here."
-	cont "Where'd he go?"
+	text "へんだな"
+	line "フジろうじんが　いない。"
+	cont "どこへ　いったんだろう？"
 	done
 
 _MrFujisHouseSuperNerdMrFujiHadBeenPrayingText::
-	text "MR.FUJI had been"
-	line "praying alone for"
-	cont "CUBONE's mother."
+	text "フジろうじんは"
+	line "カラカラの　おかあさんの"
+	cont "ために　ひとりで"
+	cont "いのって　いたんだ。"
 	done
 
 _MrFujisHouseLittleGirlThisIsMrFujisHouseText::
-	text "This is really"
-	line "MR.FUJI's house."
+	text "ここは"
+	line "フジろうじんの　いえよ。"
 
-	para "He's really kind!"
+	para "とっても"
+	line "やさしいの！"
 
-	para "He looks after"
-	line "abandoned and"
-	cont "orphaned #MON!"
+	para "すてられたり"
+	line "おやを　なくした"
+	cont "ポケモンの"
+	cont "せわを　してるの！"
 	done
 
 _MrFujisHouseLittleGirlPokemonAreNiceToHugText::
-	text "It's so warm!"
-	line "#MON are so"
-	cont "nice to hug!"
+	text "あったかい！"
+	line "ポケモンを　だっこすると"
+	cont "きもち　いいの！"
 	done
 
 _MrFujisHousePsyduckText::
-	text "PSYDUCK: Gwappa!@"
+	text "コダック『グワッパ！』@"
 	text_end
 
 _MrFujisHouseNidorinoText::
-	text "NIDORINO: Gaoo!@"
+	text "ニドリーノ『ガオー！』@"
 	text_end
 
 _MrFujisHouseMrFujiIThinkThisMayHelpYourQuestText::
-	text "MR.FUJI: <PLAYER>."
+	text "フジ『<PLAYER>。"
 
-	para "Your #DEX quest"
-	line "may fail without"
-	cont "love for your"
-	cont "#MON."
+	para "ポケモンへの"
+	line "あいが　なければ"
+	cont "ずかんは"
+	cont "かんせい　しない"
+	cont "かもしれん。"
 
-	para "I think this may"
-	line "help your quest."
+	para "これが　きみの"
+	line "やくに　たつだろう。』"
 	prompt
 
 _MrFujisHouseMrFujiReceivedPokeFluteText::
-	text "<PLAYER> received"
-	line "a @"
+	text "<PLAYER>は"
+	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _MrFujisHouseMrFujiPokeFluteExplanationText::
 	text_start
 
-	para "Upon hearing #"
-	line "FLUTE, sleeping"
-	cont "#MON will"
-	cont "spring awake."
+	para "ポケモンのふえを"
+	line "きくと　ねむっている"
+	cont "ポケモンは"
+	cont "めを　さます。"
 
-	para "It works on all"
-	line "sleeping #MON."
+	para "どんな　ねむっている"
+	line "ポケモンにも"
+	cont "きくのだよ。"
 	done
 
 _MrFujisHouseMrFujiPokeFluteNoRoomText::
-	text "You must make"
-	line "room for this!"
+	text "にもつを"
+	line "かたづけて　おいで。"
 	done
 
 _MrFujisHouseMrFujiHasMyFluteHelpedYouText::
-	text "MR.FUJI: Has my"
-	line "FLUTE helped you?"
+	text "フジ『わたしの　ふえは"
+	line "やくに　たったかね？』"
 	done
 
 _MrFujisHouseMrFujiPokedexText::
-	text "#MON Monthly"
-	line "Grand Prize"
-	cont "Drawing!"
+	text "げっかん　ポケモン"
+	line "だいけんしょう！"
 
-	para "The application"
-	line "form is..."
+	para "おうぼ　ようしは⋯"
 
-	para "Gone! It's been"
-	line "clipped out!"
+	para "ない！"
+	line "きりとられている！"
 	done

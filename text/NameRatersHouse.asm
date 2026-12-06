@@ -1,60 +1,60 @@
 _NameRatersHouseNameRaterWantMeToRateText::
-	text "Hello, hello!"
-	line "I am the official"
-	cont "NAME RATER!"
+	text "はいはい！"
+	line "わたしは"
+	cont "せいめいはんだんしです！"
 
-	para "Want me to rate"
-	line "the nicknames of"
-	cont "your #MON?"
+	para "あなたの　ポケモンの"
+	line "ニックネームを"
+	cont "うらなって　あげよう！"
 	done
 
 _NameRatersHouseNameRaterWhichPokemonText::
-	text "Which #MON"
-	line "should I look at?"
+	text "どの　ポケモンを"
+	line "みようかね？"
 	prompt
 
 _NameRatersHouseNameRaterGiveItANiceNameText::
 	text_ram wcd6d
-	text ", is it?"
-	line "That is a decent"
-	cont "nickname!"
+	text "　か！"
+	line "なかなか　いい"
+	cont "ニックネームですね！"
 
-	para "But, would you"
-	line "like me to give"
-	cont "it a nicer name?"
+	para "でも　もっと"
+	line "いい　なまえを"
+	cont "つけて　あげようか？"
 
-	para "How about it?"
+	para "どうします？"
 	done
 
 _NameRatersHouseNameRaterWhatShouldWeNameItText::
-	text "Fine! What should"
-	line "we name it?"
+	text "よし！"
+	line "なんと　なづけようか？"
 	prompt
 
 _NameRatersHouseNameRaterPokemonHasBeenRenamedText::
-	text "OK! This #MON"
-	line "has been renamed"
+	text "よし！　この"
+	line "ポケモンの　なまえは"
 	cont "@"
 	text_ram wBuffer
-	text "!"
+	text "に　なった！"
 
-	para "That's a better"
-	line "name than before!"
+	para "まえより"
+	line "いい　なまえですね！"
 	done
 
 _NameRatersHouseNameRaterComeAnyTimeYouLikeText::
-	text "Fine! Come any-"
-	line "time you like!"
+	text "わかりました！"
+	line "いつでも　おいで！"
 	done
 
 _NameRatersHouseNameRaterATrulyImpeccableNameText::
 	text_ram wcd6d
-	text ", is it?"
-	line "That is a truly"
-	cont "impeccable name!"
+	text "　か！"
+	line "これは　もう"
+	cont "かんぺきな　なまえです！"
 
-	para "Take good care of"
-	line "@"
+	para "@"
 	text_ram wcd6d
-	text "!"
+	text "を"
+	line "だいじに　してね！"
 	done

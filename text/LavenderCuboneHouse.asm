@@ -1,25 +1,26 @@
 _LavenderCuboneHouseCuboneText::
-	text "CUBONE: Kyarugoo!@"
+	text "カラカラ『キャルゴー！』@"
 	text_end
 
 _LavenderCuboneHouseBrunetteGirlPoorCubonesMotherText::
-	text "I hate those"
-	line "horrible ROCKETs!"
+	text "ロケットだんなんて"
+	line "だいきらい！"
 
-	para "That poor CUBONE's"
-	line "mother..."
+	para "かわいそうな"
+	line "カラカラの"
+	cont "おかあさん⋯"
 
-	para "It was killed"
-	line "trying to escape"
-	cont "from TEAM ROCKET!"
+	para "ロケットだんから"
+	line "にげようとして"
+	cont "ころされたの！"
 	done
 
 _LavenderCuboneHouseBrunetteGirlGhostIsGoneText::
-	text "The GHOST of"
-	line "#MON TOWER is"
-	cont "gone!"
+	text "ポケモンタワーの"
+	line "ゆうれいが"
+	cont "いなくなったわ！"
 
-	para "Someone must have"
-	line "soothed its"
-	cont "restless soul!"
+	para "だれかが"
+	line "あの　たましいを"
+	cont "しずめて　くれたのね！"
 	done

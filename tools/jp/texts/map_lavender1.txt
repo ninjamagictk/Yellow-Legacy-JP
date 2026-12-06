@@ -1,0 +1,304 @@
+# シオンタウン
+@@ text/LavenderTown.asm
+_LavenderTownLittleGirlDoYouBelieveInGhostsText::
+	text "ねえ　ゆうれいって"
+	line "しんじる？"
+	done
+
+_LavenderTownLittleGirlSoThereAreBelieversText::
+	text "ほんと？"
+	line "しんじる　ひとも"
+	cont "いるのね⋯"
+	done
+
+_LavenderTownLittleGirlHaHaGuessNotText::
+	text "ふふふ"
+	line "そうよね。"
+
+	para "じゃあ　あなたの"
+	line "かたの　しろい　ても"
+	cont "きっと　きのせいね。"
+	done
+
+_LavenderTownCooltrainerMText::
+	text "この　まちは"
+	line "ポケモンの　おはかが"
+	cont "ある　ことで"
+	cont "しられているんだ。"
+
+	para "ポケモンタワーで"
+	line "くようが"
+	cont "おこなわれている。"
+	done
+
+_LavenderTownSuperNerdText::
+	text "ポケモンタワーに"
+	line "ゆうれいが　でたんだ。"
+
+	para "ロケットだんに"
+	line "ころされた　ポケモンの"
+	cont "たましい　だと"
+	cont "おもうんだ。"
+	done
+
+_LavenderTownSignText::
+	text "シオンタウン"
+	line "とうとい　むらさきいろの"
+	cont "まち"
+	done
+
+_LavenderTownSilphScopeSignText::
+	text "あたらしい"
+	line "シルフスコープ！"
+
+	para "みえない　ものが"
+	line "みえるように　なる！"
+
+	para "シルフカンパニー"
+	done
+
+_LavenderTownPokemonHouseSignText::
+	text "シオン"
+	line "ボランティアハウス"
+	done
+
+_LavenderTownPokemonTowerSignText::
+	text "ポケモンの　たましいが"
+	line "やすらかに　ねむるよう"
+	cont "ポケモンタワー"
+	done
+
+@@ text/LavenderMart.asm
+_LavenderMartBaldingGuyText::
+	text "1かいの　しょうぶの"
+	line "あいだだけ　ポケモンの"
+	cont "のうりょくを　あげる"
+	cont "どうぐを　さがしてる。"
+
+	para "プラスパワー"
+	line "ディフェンダー"
+	cont "スピーダー"
+	cont "スペシャルアップ"
+	cont "が　ほしいんだ。"
+
+	para "どこで　てに　はいるか"
+	line "しらないかい？"
+	done
+
+_LavenderMartCooltrainerMReviveText::
+	text "げんきのかけらって"
+	line "しってる？"
+	cont "ひんしの　ポケモンを"
+	cont "げんきに　するんだ！"
+	done
+
+_LavenderMartCooltrainerMNuggetText::
+	text "やまで"
+	line "きんのたまを"
+	cont "みつけたんだ。"
+
+	para "やくに　たたないと"
+	line "おもったけど"
+	cont "5000円で　うれたよ！"
+	done
+
+@@ text/LavenderPokecenter.asm
+_LavenderPokecenterGentlemanText::
+	text "ロケットだんは"
+	line "おかねの　ためなら"
+	cont "なんでも　する！"
+	done
+
+_LavenderPokecenterLittleGirlText::
+	text "カラカラの"
+	line "おかあさんが"
+	cont "ロケットだんから"
+	cont "にげようとして"
+	cont "しんじゃうのを"
+	cont "みたの！"
+	done
+
+@@ text/LavenderCuboneHouse.asm
+_LavenderCuboneHouseCuboneText::
+	text "カラカラ『キャルゴー！』@"
+	text_end
+
+_LavenderCuboneHouseBrunetteGirlPoorCubonesMotherText::
+	text "ロケットだんなんて"
+	line "だいきらい！"
+
+	para "かわいそうな"
+	line "カラカラの"
+	cont "おかあさん⋯"
+
+	para "ロケットだんから"
+	line "にげようとして"
+	cont "ころされたの！"
+	done
+
+_LavenderCuboneHouseBrunetteGirlGhostIsGoneText::
+	text "ポケモンタワーの"
+	line "ゆうれいが"
+	cont "いなくなったわ！"
+
+	para "だれかが"
+	line "あの　たましいを"
+	cont "しずめて　くれたのね！"
+	done
+
+@@ text/NameRatersHouse.asm
+_NameRatersHouseNameRaterWantMeToRateText::
+	text "はいはい！"
+	line "わたしは"
+	cont "せいめいはんだんしです！"
+
+	para "あなたの　ポケモンの"
+	line "ニックネームを"
+	cont "うらなって　あげよう！"
+	done
+
+_NameRatersHouseNameRaterWhichPokemonText::
+	text "どの　ポケモンを"
+	line "みようかね？"
+	prompt
+
+_NameRatersHouseNameRaterGiveItANiceNameText::
+	text_ram wcd6d
+	text "　か！"
+	line "なかなか　いい"
+	cont "ニックネームですね！"
+
+	para "でも　もっと"
+	line "いい　なまえを"
+	cont "つけて　あげようか？"
+
+	para "どうします？"
+	done
+
+_NameRatersHouseNameRaterWhatShouldWeNameItText::
+	text "よし！"
+	line "なんと　なづけようか？"
+	prompt
+
+_NameRatersHouseNameRaterPokemonHasBeenRenamedText::
+	text "よし！　この"
+	line "ポケモンの　なまえは"
+	cont "@"
+	text_ram wBuffer
+	text "に　なった！"
+
+	para "まえより"
+	line "いい　なまえですね！"
+	done
+
+_NameRatersHouseNameRaterComeAnyTimeYouLikeText::
+	text "わかりました！"
+	line "いつでも　おいで！"
+	done
+
+_NameRatersHouseNameRaterATrulyImpeccableNameText::
+	text_ram wcd6d
+	text "　か！"
+	line "これは　もう"
+	cont "かんぺきな　なまえです！"
+
+	para "@"
+	text_ram wcd6d
+	text "を"
+	line "だいじに　してね！"
+	done
+
+@@ text/MrFujisHouse.asm
+_MrFujisHouseSuperNerdMrFujiIsntHereText::
+	text "へんだな"
+	line "フジろうじんが　いない。"
+	cont "どこへ　いったんだろう？"
+	done
+
+_MrFujisHouseSuperNerdMrFujiHadBeenPrayingText::
+	text "フジろうじんは"
+	line "カラカラの　おかあさんの"
+	cont "ために　ひとりで"
+	cont "いのって　いたんだ。"
+	done
+
+_MrFujisHouseLittleGirlThisIsMrFujisHouseText::
+	text "ここは"
+	line "フジろうじんの　いえよ。"
+
+	para "とっても"
+	line "やさしいの！"
+
+	para "すてられたり"
+	line "おやを　なくした"
+	cont "ポケモンの"
+	cont "せわを　してるの！"
+	done
+
+_MrFujisHouseLittleGirlPokemonAreNiceToHugText::
+	text "あったかい！"
+	line "ポケモンを　だっこすると"
+	cont "きもち　いいの！"
+	done
+
+_MrFujisHousePsyduckText::
+	text "コダック『グワッパ！』@"
+	text_end
+
+_MrFujisHouseNidorinoText::
+	text "ニドリーノ『ガオー！』@"
+	text_end
+
+_MrFujisHouseMrFujiIThinkThisMayHelpYourQuestText::
+	text "フジ『<PLAYER>。"
+
+	para "ポケモンへの"
+	line "あいが　なければ"
+	cont "ずかんは"
+	cont "かんせい　しない"
+	cont "かもしれん。"
+
+	para "これが　きみの"
+	line "やくに　たつだろう。』"
+	prompt
+
+_MrFujisHouseMrFujiReceivedPokeFluteText::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_MrFujisHouseMrFujiPokeFluteExplanationText::
+	text_start
+
+	para "ポケモンのふえを"
+	line "きくと　ねむっている"
+	cont "ポケモンは"
+	cont "めを　さます。"
+
+	para "どんな　ねむっている"
+	line "ポケモンにも"
+	cont "きくのだよ。"
+	done
+
+_MrFujisHouseMrFujiPokeFluteNoRoomText::
+	text "にもつを"
+	line "かたづけて　おいで。"
+	done
+
+_MrFujisHouseMrFujiHasMyFluteHelpedYouText::
+	text "フジ『わたしの　ふえは"
+	line "やくに　たったかね？』"
+	done
+
+_MrFujisHouseMrFujiPokedexText::
+	text "げっかん　ポケモン"
+	line "だいけんしょう！"
+
+	para "おうぼ　ようしは⋯"
+
+	para "ない！"
+	line "きりとられている！"
+	done
