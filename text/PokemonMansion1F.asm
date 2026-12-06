@@ -1,29 +1,29 @@
 _PokemonMansion1FScientistBattleText::
-	text "Who are you? There"
-	line "shouldn't be"
-	cont "anyone here."
+	text "だれだ！"
+	line "ここに　ひとが"
+	cont "いるはず　ないのに。"
 	done
 
 _PokemonMansion1FScientistEndBattleText::
-	text "Ouch!"
+	text "いてっ！"
 	prompt
 
 _PokemonMansion1FScientistAfterBattleText::
-	text "A key? I don't"
-	line "know what you're"
-	cont "talking about."
+	text "カギ？"
+	line "なんの　ことだか"
+	cont "わからんな。"
 	done
 
 _PokemonMansion1FSwitchText::
-	text "A secret switch!"
+	text "ひみつの　スイッチだ！"
 
-	para "Press it?"
+	para "おしてみる？"
 	done
 
 _PokemonMansion1FSwitchPressedText::
-	text "Who wouldn't?"
+	text "ポチッとな！"
 	prompt
 
 _PokemonMansion1FSwitchNotPressedText::
-	text "Not quite yet!"
+	text "まだ　やめておこう！"
 	done

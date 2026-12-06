@@ -1,43 +1,44 @@
 _PokemonMansionB1FBurglarBattleText::
-	text "Uh-oh. Where am"
-	line "I now?"
+	text "あれ？"
+	line "ここ　どこだ？"
 	done
 
 _PokemonMansionB1FBurglarEndBattleText::
-	text "Awooh!"
+	text "うわおっ！"
 	prompt
 
 _PokemonMansionB1FBurglarAfterBattleText::
-	text "You can find stuff"
-	line "lying around."
+	text "いろんな　ものが"
+	line "おちてるぜ。"
 	done
 
 _PokemonMansionB1FScientistBattleText::
-	text "This place is"
-	line "ideal for a lab."
+	text "ここは　けんきゅうに"
+	line "うってつけだ。"
 	done
 
 _PokemonMansionB1FScientistEndBattleText::
-	text "What"
-	line "was that for?"
+	text "なにを"
+	line "するんだ！"
 	prompt
 
 _PokemonMansionB1FScientistAfterBattleText::
-	text "I like it here!"
-	line "It's conducive to"
-	cont "my studies!"
+	text "ここは　いいね！"
+	line "けんきゅうが"
+	cont "はかどるよ！"
 	done
 
 _PokemonMansionB1FDiaryText::
-	text "Diary: Sept. 1"
-	line "MEWTWO is far too"
-	cont "powerful."
+	text "にっし　9がつ1か"
+	line "ミュウツーの"
+	cont "ちからは　つよすぎる。"
 
-	para "We have failed to"
-	line "curb its vicious"
-	cont "tendencies..."
+	para "きょうぼうな"
+	line "せいしつを"
+	cont "おさえる　ことは"
+	cont "できなかった⋯"
 	done
 
 _MewBattleText::
-	text "Mew!@"
+	text "ミュウ！@"
 	text_end

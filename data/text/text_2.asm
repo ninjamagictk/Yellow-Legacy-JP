@@ -328,96 +328,97 @@ _GameOverText::
 	done
 
 _CinnabarGymQuizDummyIntroText::
-	text "#MON Quiz!"
+	text "ポケモン　クイズ！"
 
-	para "Get it right and"
-	line "the door opens to"
-	cont "the next room!"
+	para "せいかい　すれば"
+	line "つぎの　へやへの"
+	cont "とびらが　ひらく！"
 
-	para "Get it wrong and"
-	line "face a trainer!"
+	para "まちがえたら"
+	line "トレーナーと"
+	cont "しょうぶだ！"
 
-	para "If you want to"
-	line "conserve your"
-	cont "#MON for the"
-	cont "GYM LEADER..."
+	para "ジムリーダー　まで"
+	line "ポケモンの　ちからを"
+	cont "とっておきたいなら⋯"
 
-	para "Then get it right!"
-	line "Here we go!"
+	para "せいかい　しろ！"
+	line "では　いくぞ！"
 	prompt
 
 _CinnabarGymQuizIntroText::
-	text "#MON Quiz!"
+	text "ポケモン　クイズ！"
 
-	para "Get it right and"
-	line "the door opens to"
-	cont "the next room!"
+	para "せいかい　すれば"
+	line "つぎの　へやへの"
+	cont "とびらが　ひらく！"
 
-	para "Get it wrong and"
-	line "face the trainer"
-	cont "blocking the way!"
+	para "まちがえたら"
+	line "みちを　ふさぐ"
+	cont "トレーナーと"
+	cont "しょうぶだ！"
 
-	para "If you want to"
-	line "conserve your"
-	cont "#MON for the"
-	cont "GYM LEADER..."
+	para "ジムリーダー　まで"
+	line "ポケモンの　ちからを"
+	cont "とっておきたいなら⋯"
 
-	para "Then get it right!"
-	line "Here we go!"
+	para "せいかい　しろ！"
+	line "では　いくぞ！"
 	para ""
 	done
 
 _CinnabarGymQuizShortIntroText::
-	text "#MON Quiz!"
+	text "ポケモン　クイズ！"
 
-	line "Test your skill!"
+	line "うでだめしだ！"
 	para ""
 	done
 
 _CinnabarQuizQuestionsText1::
-	text "CATERPIE evolves"
-	line "into BUTTERFREE?"
+	text "キャタピーは"
+	line "バタフリーに"
+	cont "しんか　する？"
 	done
 
 _CinnabarQuizQuestionsText2::
-	text "There are 9"
-	line "certified #MON"
-	cont "LEAGUE BADGEs?"
+	text "ポケモンリーグ"
+	line "こうにんの　バッジは"
+	cont "ぜんぶで　9こ？"
 	done
 
 _CinnabarQuizQuestionsText3::
-	text "POLIWAG evolves 3"
-	line "times?"
+	text "ニョロモは"
+	line "3かい　しんか　する？"
 	done
 
 _CinnabarQuizQuestionsText4::
-	text "Are thunder moves"
-	line "effective against"
-	cont "ground element-"
-	cont "type #MON?"
+	text "でんきの　わざは"
+	line "じめんタイプの"
+	cont "ポケモンに"
+	cont "こうかが　ある？"
 	done
 
 _CinnabarQuizQuestionsText5::
-	text "#MON of the"
-	line "same kind and"
-	cont "level are not"
-	cont "identical?"
+	text "おなじ　しゅるいで"
+	line "おなじ　レベルでも"
+	cont "ポケモンの"
+	cont "のうりょくは　ちがう？"
 	done
 
 _CinnabarQuizQuestionsText6::
-	text "TM28 contains"
-	line "TOMBSTONER?"
+	text "わざマシン28は"
+	line "はかあらし？"
 	done
 
 _CinnabarGymQuizCorrectText::
-	text "You're absolutely"
-	line "correct!"
+	text "だいせいかい！"
 
-	para "Go on through!@"
+	para "さあ　とおれ！@"
 	text_end
 
 _CinnabarGymQuizIncorrectText::
-	text "Sorry! Bad call!"
+	text "ざんねん！"
+	line "ふせいかい！"
 	prompt
 
 _MagazinesText::

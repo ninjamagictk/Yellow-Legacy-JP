@@ -1,295 +1,306 @@
 _CinnabarGymBlainePreBattleText::
-	text "Hah!"
+	text "うおーす！"
 
-	para "I am BLAINE! I"
-	line "am the LEADER of"
-	cont "CINNABAR GYM!"
+	para "わしは　カツラ！"
+	line "グレンジムの"
+	cont "リーダーだ！"
 
-	para "My fiery #MON"
-	line "will incinerate"
-	cont "all challengers!"
+	para "わしの　ほのおの"
+	line "ポケモンが"
+	cont "ちょうせんしゃを"
+	cont "やきつくす！"
 
-	para "Hah! You better"
-	line "have BURN HEAL!"
+	para "やけどなおしの"
+	line "ようい　は　いいか！"
 	done
 
 _CinnabarGymBlaineReceivedVolcanoBadgeText::
-	text "I have"
-	line "burnt out!"
+	text "もえつきた⋯"
 
-	para "You have earned"
-	line "the VOLCANOBADGE!@"
+	para "クリムゾンバッジを"
+	line "うけとるが　いい！@"
 	text_end
 
 _CinnabarGymBlainePostBattleAdviceText::
-	text "FIRE BLAST is the"
-	line "ultimate fire"
-	cont "technique!"
+	text "だいもんじは"
+	line "ほのおの"
+	cont "さいきょうわざだ！"
 
-	para "Don't waste it on"
-	line "water #MON!"
+	para "みずタイプに"
+	line "つかうのは"
+	cont "もったいないぞ！"
 	done
 
 _CinnabarGymRematchPreBattle1Text::
-	text "Ah! The CHAMP!"
-    
-    para "I've stoked my"
-    line "flames hotter"
-    cont "than ever before!"
-    
-    para "Let's see if you"
-    line "can withstand"
-    cont "my inferno now!"
-    
-    para "Ready for a"
-    line "rematch, CHAMP?"
+	text "おお！"
+	line "チャンピオンか！"
+
+	para "わしの　ほのおは"
+	line "いままで　いじょうに"
+	cont "もえさかって　おる！"
+
+	para "この　ごうかに"
+	line "たえられるかな？"
+
+	para "もういちど"
+	line "しょうぶ　するか？"
 	done
 
 _CinnabarGymPreRematchBattle2Text::
-	text "Hah! Fired up!"
-    
-    para "This battle will"
-    line "be scorching!"
-    done
+	text "うおーす！"
+	line "もえてきたぞ！"
+
+	para "あつい　しょうぶに"
+	line "なりそうだ！"
+	done
 
 _CinnabarGymRematchPostBattleText::
-	text "Incredible!"
-    
-    para "Your strength"
-    line "exceeds even the"
-    cont "wildest flames!"
-    
-    para "Truly, you are a"
-    line "worthy CHAMPION."
+	text "みごとだ！"
+
+	para "おまえの　ちからは"
+	line "どんな　ほのおよりも"
+	cont "はげしい！"
+
+	para "まさに"
+	line "チャンピオンに"
+	cont "ふさわしい！"
 	done
 
 _CinnabarGymBlaineVolcanoBadgeInfoText::
-	text "Hah!"
+	text "うおーす！"
 
-	para "The VOLCANOBADGE"
-	line "heightens the"
-	cont "SPECIAL abilities"
-	cont "of your #MON!"
+	para "クリムゾンバッジは"
+	line "ポケモンの"
+	cont "とくしゅのうりょくを"
+	cont "あげるのだ！"
 
-	para "Here, you can"
-	line "have this too!"
+	para "これも"
+	line "もっていけ！"
 	done
 
 _CinnabarGymBlaineReceivedTM38Text::
-	text "<PLAYER> received"
+	text "<PLAYER>は"
 	line "@"
 	text_ram wStringBuffer
-	text "!@"
+	text "を"
+	cont "もらった！@"
 	text_end
 
 _CinnabarGymBlaineTM38ExplanationText::
 	text_start
 
-	para "TM38 contains"
-	line "FIRE BLAST!"
+	para "わざマシン38は"
+	line "だいもんじ！"
 
-	para "Teach it to fire-"
-	line "type #MON!"
+	para "ほのおタイプに"
+	line "おぼえさせろ！"
 
-	para "CHARMELEON or"
-	line "PONYTA would be"
-	cont "good bets!"
+	para "リザードや"
+	line "ポニータに"
+	cont "ぴったりだ！"
 	done
 
 _CinnabarGymBlaineTM38NoRoomText::
-	text "Make room for my"
-	line "gift!"
+	text "わしの　プレゼントを"
+	line "いれる　ばしょを"
+	cont "あけてこい！"
 	done
 
 _CinnabarGymSuperNerd1BattleText::
-	text "Do you know how"
-	line "hot #MON fire"
-	cont "breath can get?"
+	text "ポケモンの　ほのおが"
+	line "どれだけ　あついか"
+	cont "しってるか？"
 	done
 
 _CinnabarGymSuperNerd1EndBattleText::
-	text "Yow!"
-	line "Hot, hot, hot!"
+	text "あちちち！"
 	prompt
 
 _CinnabarGymSuperNerd1AfterBattleText::
-	text "Fire, or to be"
-	line "more precise,"
-	cont "combustion..."
+	text "ほのお　つまり"
+	line "せいかくに　いうと"
+	cont "ねんしょう　とは⋯"
 
-	para "Blah, blah, blah,"
-	line "blah..."
+	para "うんぬん"
+	line "かんぬん⋯"
 	done
 
 _CinnabarGymSuperNerd2BattleText::
-	text "I was a thief, but"
-	line "I became straight"
-	cont "as a trainer!"
+	text "むかしは"
+	line "どろぼう　だったが"
+	cont "トレーナーになって"
+	cont "あしを　あらった！"
 	done
 
 _CinnabarGymSuperNerd2EndBattleText::
-	text "I"
-	line "surrender!"
+	text "こうさん"
+	line "だ！"
 	prompt
 
 _CinnabarGymSuperNerd2AfterBattleText::
-	text "I can't help"
-	line "stealing other"
-	cont "people's #MON!"
+	text "ひとの　ポケモンを"
+	line "ぬすみたく　なるのは"
+	cont "やめられない！"
 	done
 
 _CinnabarGymSuperNerd3BattleText::
-	text "You can't win!"
-	line "I have studied"
-	cont "#MON totally!"
+	text "かてないよ！"
+	line "ぼくは　ポケモンを"
+	cont "けんきゅう　しつくした！"
 	done
 
 _CinnabarGymSuperNerd3EndBattleText::
-	text "Waah!"
-	line "My studies!"
+	text "うわーん！"
+	line "ぼくの　けんきゅうが！"
 	prompt
 
 _CinnabarGymSuperNerd3AfterBattleText::
-	text "My theories are"
-	line "too complicated"
-	cont "for you!"
+	text "ぼくの　りろんは"
+	line "きみには"
+	cont "むずかしすぎるよ！"
 	done
 
 _CinnabarGymSuperNerd4BattleText::
-	text "I just like using"
-	line "fire #MON!"
+	text "ほのおの　ポケモンを"
+	line "つかうのが　すきなんだ！"
 	done
 
 _CinnabarGymSuperNerd4EndBattleText::
-	text "Too hot"
-	line "to handle!"
+	text "あつくて"
+	line "てに　おえない！"
 	prompt
 
 _CinnabarGymSuperNerd4AfterBattleText::
-	text "I wish there was"
-	line "a thief #MON!"
-	cont "I'd use that!"
+	text "どろぼう　ポケモンが"
+	line "いたらなあ！"
+	cont "つかって　みたいよ！"
 	done
 
 _CinnabarGymSuperNerd5BattleText::
-	text "I know why BLAINE"
-	line "became a trainer!"
-	
-	para "I'll tell you if"
-	line "you beat me!"
+	text "カツラさんが"
+	line "トレーナーに　なった"
+	cont "わけを　しってるぞ！"
+
+	para "おれに　かったら"
+	line "おしえて　やる！"
 	done
 
 _CinnabarGymSuperNerd5EndBattleText::
-	text "Ow!"
+	text "いてっ！"
 	prompt
 
 _CinnabarGymSuperNerd5AfterBattleText::
-	text "BLAINE was lost"
-	line "in the mountains"
-	cont "when a fiery bird"
-	cont "#MON appeared."
+	text "カツラさんが"
+	line "やまで　まよった"
+	cont "とき　ほのおの"
+	cont "とりポケモンが"
+	cont "あらわれたんだ。"
 
-	para "Its light enabled"
-	line "BLAINE to find"
-	cont "his way down!"
+	para "その　ひかりの"
+	line "おかげで　カツラさんは"
+	cont "やまを　おりられたのさ！"
 	done
 
 _CinnabarGymSuperNerd6BattleText::
-	text "I've been to many"
-	line "GYMs, but this is"
-	cont "my favorite!"
+	text "いろんな　ジムに"
+	line "いったけど"
+	cont "ここが　いちばん"
+	cont "すきなんだ！"
 	done
 
 _CinnabarGymSuperNerd6EndBattleText::
-	text "Yowza!"
-	line "Too hot!"
+	text "うひゃ！"
+	line "あつすぎる！"
 	prompt
 
 _CinnabarGymSuperNerd6AfterBattleText::
-	text "Us fire #MON"
-	line "fans like PONYTA"
-	cont "and NINETALES!"
+	text "ほのおポケモン"
+	line "ファンは　ポニータや"
+	cont "キュウコンが"
+	cont "すきなんだ！"
 	done
 
 _CinnabarGymSuperNerd7BattleText::
-	text "Fire is weak"
-	line "against H2O!"
+	text "ほのおは"
+	line "みずに　よわい！"
 	done
 
 _CinnabarGymSuperNerd7EndBattleText::
-	text "Oh!"
-	line "Snuffed out!"
+	text "ああ！"
+	line "けされちゃった！"
 	prompt
 
 _CinnabarGymSuperNerd7AfterBattleText::
-	text "Water beats fire!"
-	line "But, fire melts"
-	cont "ice #MON!"
+	text "みずは　ほのおに"
+	line "つよい！　でも"
+	cont "ほのおは　こおりの"
+	cont "ポケモンを　とかすぞ！"
 	done
 
 _CinnabarGymGymGuideChampInMakingText::
-	text "Yo! Champ in"
-	line "making!"
+	text "よっ！　みらいの"
+	line "チャンピオン！"
 
-	para "The hot-headed"
-	line "BLAINE is a fire"
-	cont "#MON pro!"
+	para "あつくるしい"
+	line "カツラは　ほのおの"
+	cont "ポケモンの　プロだ！"
 
-	para "Douse his spirits"
-	line "with water but"
-	cont "be careful of"
-	cont "his counters!"
+	para "みずで　ひを"
+	line "けすのも　いいが"
+	cont "はんげきに"
+	cont "きを　つけろ！"
 
-	para "He's got a lot"
-	line "of coverage moves"
-	cont "to check your"
-	cont "effective #MON."
+	para "こうかが　ある"
+	line "ポケモンに　そなえて"
+	cont "いろんな　タイプの"
+	cont "わざを　もってるぞ。"
 	done
 
 _CinnabarGymGymGuideBeatBlaineText::
-	text "<PLAYER>! You beat"
-	line "that fire brand!"
+	text "<PLAYER>！"
+	line "あの　ねっけつおやじに"
+	cont "かったな！"
 	done
 
 _CinnabarGymText_1::
-	text "This GYM is also"
-	line "known as the QUIZ"
-	cont "GYM."
+	text "この　ジムは"
+	line "クイズジムとも"
+	cont "よばれている。"
 
-	para "You have to take a"
-	line "quiz if you want"
-	cont "to see BLAINE."
+	para "カツラさんに"
+	line "あうには"
+	cont "クイズに　こたえるんだ。"
 
-	para "You don't have to"
-	line "fight us if you"
-	cont "get it right."
+	para "せいかい　すれば"
+	line "おれたちと"
+	cont "たたかわなくて　いい。"
 	done
 
 _CinnabarGymText_2::
-	text "Think you can do"
-	line "it?"
+	text "こたえられるかな？"
 	done
 
 _CinnabarGymText_3::
-	text "This one's tricky!"
+	text "この　もんだいは"
+	line "むずかしいぞ！"
 	done
 
 _CinnabarGymText_4::
-	text "#MON enjoy"
-	line "quizzes too!"
+	text "ポケモンも"
+	line "クイズが　すきなんだ！"
 	done
 
 _CinnabarGymText_5::
-	text "I like it here at"
-	line "QUIZ GYM."
+	text "クイズジムが"
+	line "きにいってるんだ。"
 	done
 
 _CinnabarGymText_6::
-	text "This is the last"
-	line "question."
+	text "これが　さいごの"
+	line "もんだいだ。"
 	done
 
 _CinnabarGymText_7::
-	text "Come on, answer"
-	line "the question!"
+	text "ほら！"
+	line "はやく　こたえて！"
 	done

@@ -1,0 +1,710 @@
+# グレンジム・ポケモンやしき・グレンジムのクイズ
+@@ text/CinnabarGym.asm
+_CinnabarGymBlainePreBattleText::
+	text "うおーす！"
+
+	para "わしは　カツラ！"
+	line "グレンジムの"
+	cont "リーダーだ！"
+
+	para "わしの　ほのおの"
+	line "ポケモンが"
+	cont "ちょうせんしゃを"
+	cont "やきつくす！"
+
+	para "やけどなおしの"
+	line "ようい　は　いいか！"
+	done
+
+_CinnabarGymBlaineReceivedVolcanoBadgeText::
+	text "もえつきた⋯"
+
+	para "クリムゾンバッジを"
+	line "うけとるが　いい！@"
+	text_end
+
+_CinnabarGymBlainePostBattleAdviceText::
+	text "だいもんじは"
+	line "ほのおの"
+	cont "さいきょうわざだ！"
+
+	para "みずタイプに"
+	line "つかうのは"
+	cont "もったいないぞ！"
+	done
+
+_CinnabarGymRematchPreBattle1Text::
+	text "おお！"
+	line "チャンピオンか！"
+
+	para "わしの　ほのおは"
+	line "いままで　いじょうに"
+	cont "もえさかって　おる！"
+
+	para "この　ごうかに"
+	line "たえられるかな？"
+
+	para "もういちど"
+	line "しょうぶ　するか？"
+	done
+
+_CinnabarGymPreRematchBattle2Text::
+	text "うおーす！"
+	line "もえてきたぞ！"
+
+	para "あつい　しょうぶに"
+	line "なりそうだ！"
+	done
+
+_CinnabarGymRematchPostBattleText::
+	text "みごとだ！"
+
+	para "おまえの　ちからは"
+	line "どんな　ほのおよりも"
+	cont "はげしい！"
+
+	para "まさに"
+	line "チャンピオンに"
+	cont "ふさわしい！"
+	done
+
+_CinnabarGymBlaineVolcanoBadgeInfoText::
+	text "うおーす！"
+
+	para "クリムゾンバッジは"
+	line "ポケモンの"
+	cont "とくしゅのうりょくを"
+	cont "あげるのだ！"
+
+	para "これも"
+	line "もっていけ！"
+	done
+
+_CinnabarGymBlaineReceivedTM38Text::
+	text "<PLAYER>は"
+	line "@"
+	text_ram wStringBuffer
+	text "を"
+	cont "もらった！@"
+	text_end
+
+_CinnabarGymBlaineTM38ExplanationText::
+	text_start
+
+	para "わざマシン38は"
+	line "だいもんじ！"
+
+	para "ほのおタイプに"
+	line "おぼえさせろ！"
+
+	para "リザードや"
+	line "ポニータに"
+	cont "ぴったりだ！"
+	done
+
+_CinnabarGymBlaineTM38NoRoomText::
+	text "わしの　プレゼントを"
+	line "いれる　ばしょを"
+	cont "あけてこい！"
+	done
+
+_CinnabarGymSuperNerd1BattleText::
+	text "ポケモンの　ほのおが"
+	line "どれだけ　あついか"
+	cont "しってるか？"
+	done
+
+_CinnabarGymSuperNerd1EndBattleText::
+	text "あちちち！"
+	prompt
+
+_CinnabarGymSuperNerd1AfterBattleText::
+	text "ほのお　つまり"
+	line "せいかくに　いうと"
+	cont "ねんしょう　とは⋯"
+
+	para "うんぬん"
+	line "かんぬん⋯"
+	done
+
+_CinnabarGymSuperNerd2BattleText::
+	text "むかしは"
+	line "どろぼう　だったが"
+	cont "トレーナーになって"
+	cont "あしを　あらった！"
+	done
+
+_CinnabarGymSuperNerd2EndBattleText::
+	text "こうさん"
+	line "だ！"
+	prompt
+
+_CinnabarGymSuperNerd2AfterBattleText::
+	text "ひとの　ポケモンを"
+	line "ぬすみたく　なるのは"
+	cont "やめられない！"
+	done
+
+_CinnabarGymSuperNerd3BattleText::
+	text "かてないよ！"
+	line "ぼくは　ポケモンを"
+	cont "けんきゅう　しつくした！"
+	done
+
+_CinnabarGymSuperNerd3EndBattleText::
+	text "うわーん！"
+	line "ぼくの　けんきゅうが！"
+	prompt
+
+_CinnabarGymSuperNerd3AfterBattleText::
+	text "ぼくの　りろんは"
+	line "きみには"
+	cont "むずかしすぎるよ！"
+	done
+
+_CinnabarGymSuperNerd4BattleText::
+	text "ほのおの　ポケモンを"
+	line "つかうのが　すきなんだ！"
+	done
+
+_CinnabarGymSuperNerd4EndBattleText::
+	text "あつくて"
+	line "てに　おえない！"
+	prompt
+
+_CinnabarGymSuperNerd4AfterBattleText::
+	text "どろぼう　ポケモンが"
+	line "いたらなあ！"
+	cont "つかって　みたいよ！"
+	done
+
+_CinnabarGymSuperNerd5BattleText::
+	text "カツラさんが"
+	line "トレーナーに　なった"
+	cont "わけを　しってるぞ！"
+
+	para "おれに　かったら"
+	line "おしえて　やる！"
+	done
+
+_CinnabarGymSuperNerd5EndBattleText::
+	text "いてっ！"
+	prompt
+
+_CinnabarGymSuperNerd5AfterBattleText::
+	text "カツラさんが"
+	line "やまで　まよった"
+	cont "とき　ほのおの"
+	cont "とりポケモンが"
+	cont "あらわれたんだ。"
+
+	para "その　ひかりの"
+	line "おかげで　カツラさんは"
+	cont "やまを　おりられたのさ！"
+	done
+
+_CinnabarGymSuperNerd6BattleText::
+	text "いろんな　ジムに"
+	line "いったけど"
+	cont "ここが　いちばん"
+	cont "すきなんだ！"
+	done
+
+_CinnabarGymSuperNerd6EndBattleText::
+	text "うひゃ！"
+	line "あつすぎる！"
+	prompt
+
+_CinnabarGymSuperNerd6AfterBattleText::
+	text "ほのおポケモン"
+	line "ファンは　ポニータや"
+	cont "キュウコンが"
+	cont "すきなんだ！"
+	done
+
+_CinnabarGymSuperNerd7BattleText::
+	text "ほのおは"
+	line "みずに　よわい！"
+	done
+
+_CinnabarGymSuperNerd7EndBattleText::
+	text "ああ！"
+	line "けされちゃった！"
+	prompt
+
+_CinnabarGymSuperNerd7AfterBattleText::
+	text "みずは　ほのおに"
+	line "つよい！　でも"
+	cont "ほのおは　こおりの"
+	cont "ポケモンを　とかすぞ！"
+	done
+
+_CinnabarGymGymGuideChampInMakingText::
+	text "よっ！　みらいの"
+	line "チャンピオン！"
+
+	para "あつくるしい"
+	line "カツラは　ほのおの"
+	cont "ポケモンの　プロだ！"
+
+	para "みずで　ひを"
+	line "けすのも　いいが"
+	cont "はんげきに"
+	cont "きを　つけろ！"
+
+	para "こうかが　ある"
+	line "ポケモンに　そなえて"
+	cont "いろんな　タイプの"
+	cont "わざを　もってるぞ。"
+	done
+
+_CinnabarGymGymGuideBeatBlaineText::
+	text "<PLAYER>！"
+	line "あの　ねっけつおやじに"
+	cont "かったな！"
+	done
+
+_CinnabarGymText_1::
+	text "この　ジムは"
+	line "クイズジムとも"
+	cont "よばれている。"
+
+	para "カツラさんに"
+	line "あうには"
+	cont "クイズに　こたえるんだ。"
+
+	para "せいかい　すれば"
+	line "おれたちと"
+	cont "たたかわなくて　いい。"
+	done
+
+_CinnabarGymText_2::
+	text "こたえられるかな？"
+	done
+
+_CinnabarGymText_3::
+	text "この　もんだいは"
+	line "むずかしいぞ！"
+	done
+
+_CinnabarGymText_4::
+	text "ポケモンも"
+	line "クイズが　すきなんだ！"
+	done
+
+_CinnabarGymText_5::
+	text "クイズジムが"
+	line "きにいってるんだ。"
+	done
+
+_CinnabarGymText_6::
+	text "これが　さいごの"
+	line "もんだいだ。"
+	done
+
+_CinnabarGymText_7::
+	text "ほら！"
+	line "はやく　こたえて！"
+	done
+
+@@ data/text/text_2.asm
+_CinnabarGymQuizDummyIntroText::
+	text "ポケモン　クイズ！"
+
+	para "せいかい　すれば"
+	line "つぎの　へやへの"
+	cont "とびらが　ひらく！"
+
+	para "まちがえたら"
+	line "トレーナーと"
+	cont "しょうぶだ！"
+
+	para "ジムリーダー　まで"
+	line "ポケモンの　ちからを"
+	cont "とっておきたいなら⋯"
+
+	para "せいかい　しろ！"
+	line "では　いくぞ！"
+	prompt
+
+_CinnabarGymQuizIntroText::
+	text "ポケモン　クイズ！"
+
+	para "せいかい　すれば"
+	line "つぎの　へやへの"
+	cont "とびらが　ひらく！"
+
+	para "まちがえたら"
+	line "みちを　ふさぐ"
+	cont "トレーナーと"
+	cont "しょうぶだ！"
+
+	para "ジムリーダー　まで"
+	line "ポケモンの　ちからを"
+	cont "とっておきたいなら⋯"
+
+	para "せいかい　しろ！"
+	line "では　いくぞ！"
+	para ""
+	done
+
+_CinnabarGymQuizShortIntroText::
+	text "ポケモン　クイズ！"
+
+	line "うでだめしだ！"
+	para ""
+	done
+
+_CinnabarQuizQuestionsText1::
+	text "キャタピーは"
+	line "バタフリーに"
+	cont "しんか　する？"
+	done
+
+_CinnabarQuizQuestionsText2::
+	text "ポケモンリーグ"
+	line "こうにんの　バッジは"
+	cont "ぜんぶで　9こ？"
+	done
+
+_CinnabarQuizQuestionsText3::
+	text "ニョロモは"
+	line "3かい　しんか　する？"
+	done
+
+_CinnabarQuizQuestionsText4::
+	text "でんきの　わざは"
+	line "じめんタイプの"
+	cont "ポケモンに"
+	cont "こうかが　ある？"
+	done
+
+_CinnabarQuizQuestionsText5::
+	text "おなじ　しゅるいで"
+	line "おなじ　レベルでも"
+	cont "ポケモンの"
+	cont "のうりょくは　ちがう？"
+	done
+
+_CinnabarQuizQuestionsText6::
+	text "わざマシン28は"
+	line "はかあらし？"
+	done
+
+_CinnabarGymQuizCorrectText::
+	text "だいせいかい！"
+
+	para "さあ　とおれ！@"
+	text_end
+
+_CinnabarGymQuizIncorrectText::
+	text "ざんねん！"
+	line "ふせいかい！"
+	prompt
+
+@@ text/PokemonMansion1F.asm
+_PokemonMansion1FScientistBattleText::
+	text "だれだ！"
+	line "ここに　ひとが"
+	cont "いるはず　ないのに。"
+	done
+
+_PokemonMansion1FScientistEndBattleText::
+	text "いてっ！"
+	prompt
+
+_PokemonMansion1FScientistAfterBattleText::
+	text "カギ？"
+	line "なんの　ことだか"
+	cont "わからんな。"
+	done
+
+_PokemonMansion1FSwitchText::
+	text "ひみつの　スイッチだ！"
+
+	para "おしてみる？"
+	done
+
+_PokemonMansion1FSwitchPressedText::
+	text "ポチッとな！"
+	prompt
+
+_PokemonMansion1FSwitchNotPressedText::
+	text "まだ　やめておこう！"
+	done
+
+@@ text/PokemonMansion2F.asm
+_PokemonMansion2FSuperNerdBattleText::
+	text "でられないんだ！"
+	line "この　ふるい　やしきは"
+	cont "まるで　めいろだ！"
+	done
+
+_PokemonMansion2FSuperNerdEndBattleText::
+	text "ああ！"
+	line "おたからが！"
+	prompt
+
+_PokemonMansion2FSuperNerdAfterBattleText::
+	text "スイッチを　おすと"
+	line "あく　とびらと"
+	cont "しまる　とびらが"
+	cont "いれかわるんだ！"
+	done
+
+_PokemonMansion2FDiary1Text::
+	text "にっし　7がつ5か"
+	line "みなみアメリカ"
+	cont "ギアナ"
+
+	para "ジャングルの　おくちで"
+	line "しんしゅの　ポケモンを"
+	cont "はっけん。"
+	done
+
+_PokemonMansion2FDiary2Text::
+	text "にっし　7がつ10か"
+	line "しんしゅの"
+	cont "ポケモンを"
+	cont "ミュウと　なづける。"
+	done
+
+_PokemonMansion2FSwitchText::
+	text "ひみつの　スイッチだ！"
+
+	para "おしてみる？"
+	done
+
+_PokemonMansion2FSwitchPressedText::
+	text "ポチッとな！"
+	prompt
+
+_PokemonMansion2FSwitchNotPressedText::
+	text "まだ　やめておこう！"
+	done
+
+_PokemonMansion2F_OakBeforeBattleText1::
+	text "おお　ちょうど"
+	line "けんきゅうに"
+	cont "ふけって　いた"
+	cont "ところじゃ。"
+
+	para "この　やしきには"
+	line "ふるい　ぶんしょに"
+	cont "わずかに　のこる"
+	cont "ポケモンの　ひみつが"
+	cont "ねむって　おる。"
+	prompt
+
+_PokemonMansion2F_OakBeforeBattleText2::
+	text "ミュウツーの"
+	line "ことを　しらべると"
+
+	para "その　うまれに"
+	line "おもいを　はせて"
+	cont "しまうのう⋯"
+	prompt
+
+_PokemonMansion2F_OakBeforeBattleText3::
+	text "わしは　ながい"
+	line "としつき　この"
+	cont "ちほうを　めぐり"
+	cont "あらゆる　ポケモンを"
+	cont "しらべて　きた。"
+
+	para "じゃが　すこしだけ"
+	line "れいがいが　あった。"
+	prompt
+
+_PokemonMansion2F_OakBeforeBattleText4::
+	text "あまりにも"
+	line "つよく"
+
+	para "あまりにも"
+	line "めずらしいので"
+
+	para "つかまえた　ことを"
+	line "ひみつに　せねば"
+	cont "ならなかったのじゃ。"
+	prompt
+
+_PokemonMansion2F_OakBeforeBattleText5::
+	text "ミュウツーが"
+	line "つくられた　いきさつを"
+	cont "しると"
+
+	para "わしの　しんぱいは"
+	line "あたっていた　ようじゃ。"
+
+	para "あれほどの　ちからを"
+	line "あつかえる　ものは"
+	cont "そう　おらん。"
+	prompt
+
+_PokemonMansion2F_OakBeforeBattleText6::
+	text "まあ　いまの"
+	line "はなしを　しよう。"
+
+	para "<PLAYER>！"
+
+	para "きみは　だれよりも"
+	line "すぐれた　ポケモン"
+	cont "マスターに　なった。"
+
+	para "きみとの　しょうぶで"
+	line "わしは　つよさを"
+	cont "もとめる　みちを"
+	cont "おもいだした。"
+
+	para "こんどは　わしの"
+	line "ちからの　すべてを"
+
+	para "えんりょなく"
+	line "ぶつけさせて　もらう。"
+
+	para "もういちど"
+	line "きみの　うでを"
+	cont "ためさせて　くれるか？"
+	done
+
+_PokemonMansion2F_OakRealChallengeBattleText::
+	text "われらの　しょうぶを"
+	line "この　やしきに"
+	cont "ひびかせようぞ！"
+
+	para "かくご　せい！"
+	done
+
+_PokemonMansion2F_OakRefusedBattleText::
+	text "ときが　みちるまで"
+	line "まつのも"
+	cont "よいかも　しれんな。"
+	done
+
+_PokemonMansion2F_OakDefeatedText::
+	text "この　はいぼくは"
+	line "どんな　しょうりより"
+	cont "おしえて　くれる。"
+	prompt
+
+_PokemonMansion2F_OakWonText::
+	text "わしにも　まだ"
+	line "おくのては"
+	cont "あるんじゃよ！"
+	prompt
+
+_PokemonMansion2F_OakPostBattleText::
+	text "きょうの　しょうぶは"
+	line "まわりの　くうきさえ"
+	cont "ゆるがした。"
+
+	para "この　ばしょには"
+	line "かのうせいに　みちた"
+	cont "ふしぎな　ちからが"
+	cont "ある。"
+
+	para "かんかくを"
+	line "とぎすませて　おけ。"
+	cont "せかいは　ふしぎに"
+	cont "みちている。"
+
+	para "それは　ふさわしい"
+	line "ものの　まえに"
+	cont "すがたを　あらわす。"
+
+	para "つぎは　どんな"
+	line "なぞが　まって"
+	cont "いるかのう？"
+	done
+
+_PokemonMansion2F_MewText::
+	text "ミュウ⋯"
+	done
+
+@@ text/PokemonMansion3F.asm
+_PokemonMansion3FSuperNerdBattleText::
+	text "ここって"
+	line "めっちゃ　ひろいね！"
+	done
+
+_PokemonMansion3FSuperNerdEndBattleText::
+	text "あいやー！"
+	prompt
+
+_PokemonMansion3FSuperNerdAfterBattleText::
+	text "あいぼうは"
+	line "どこに　いったんだろ。"
+	done
+
+_PokemonMansion3FScientistBattleText::
+	text "ここには　むかし"
+	line "わたしの　せんせいが"
+	cont "すんでいた。"
+	done
+
+_PokemonMansion3FScientistEndBattleText::
+	text "ふう！"
+	line "あっとうされた！"
+	prompt
+
+_PokemonMansion3FScientistAfterBattleText::
+	text "すすめないのか？"
+	line "あそこから"
+	cont "とびおりて　みな！"
+	done
+
+_PokemonMansion3FDiaryText::
+	text "にっし　2がつ6か"
+	line "ミュウが"
+	cont "こどもを　うむ。"
+
+	para "うまれた　こを"
+	line "ミュウツーと"
+	cont "なづける。"
+	done
+
+@@ text/PokemonMansionB1F.asm
+_PokemonMansionB1FBurglarBattleText::
+	text "あれ？"
+	line "ここ　どこだ？"
+	done
+
+_PokemonMansionB1FBurglarEndBattleText::
+	text "うわおっ！"
+	prompt
+
+_PokemonMansionB1FBurglarAfterBattleText::
+	text "いろんな　ものが"
+	line "おちてるぜ。"
+	done
+
+_PokemonMansionB1FScientistBattleText::
+	text "ここは　けんきゅうに"
+	line "うってつけだ。"
+	done
+
+_PokemonMansionB1FScientistEndBattleText::
+	text "なにを"
+	line "するんだ！"
+	prompt
+
+_PokemonMansionB1FScientistAfterBattleText::
+	text "ここは　いいね！"
+	line "けんきゅうが"
+	cont "はかどるよ！"
+	done
+
+_PokemonMansionB1FDiaryText::
+	text "にっし　9がつ1か"
+	line "ミュウツーの"
+	cont "ちからは　つよすぎる。"
+
+	para "きょうぼうな"
+	line "せいしつを"
+	cont "おさえる　ことは"
+	cont "できなかった⋯"
+	done
+
+_MewBattleText::
+	text "ミュウ！@"
+	text_end

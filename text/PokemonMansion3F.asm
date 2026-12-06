@@ -1,37 +1,40 @@
 _PokemonMansion3FSuperNerdBattleText::
-	text "This place is"
-	line "like, huge!"
+	text "ここって"
+	line "めっちゃ　ひろいね！"
 	done
 
 _PokemonMansion3FSuperNerdEndBattleText::
-	text "Ayah!"
+	text "あいやー！"
 	prompt
 
 _PokemonMansion3FSuperNerdAfterBattleText::
-	text "I wonder where"
-	line "my partner went."
+	text "あいぼうは"
+	line "どこに　いったんだろ。"
 	done
 
 _PokemonMansion3FScientistBattleText::
-	text "My mentor once"
-	line "lived here."
+	text "ここには　むかし"
+	line "わたしの　せんせいが"
+	cont "すんでいた。"
 	done
 
 _PokemonMansion3FScientistEndBattleText::
-	text "Whew!"
-	line "Overwhelming!"
+	text "ふう！"
+	line "あっとうされた！"
 	prompt
 
 _PokemonMansion3FScientistAfterBattleText::
-	text "So, you're stuck?"
-	line "Try jumping off"
-	cont "over there!"
+	text "すすめないのか？"
+	line "あそこから"
+	cont "とびおりて　みな！"
 	done
 
 _PokemonMansion3FDiaryText::
-	text "Diary: Feb. 6"
-	line "MEW gave birth."
+	text "にっし　2がつ6か"
+	line "ミュウが"
+	cont "こどもを　うむ。"
 
-	para "We named the"
-	line "newborn MEWTWO."
+	para "うまれた　こを"
+	line "ミュウツーと"
+	cont "なづける。"
 	done

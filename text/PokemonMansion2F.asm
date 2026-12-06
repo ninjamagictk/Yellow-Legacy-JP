@@ -1,183 +1,186 @@
 _PokemonMansion2FSuperNerdBattleText::
-	text "I can't get out!"
-	line "This old place is"
-	cont "one big puzzle!"
+	text "でられないんだ！"
+	line "この　ふるい　やしきは"
+	cont "まるで　めいろだ！"
 	done
 
 _PokemonMansion2FSuperNerdEndBattleText::
-	text "Oh no!"
-	line "My bag of loot!"
+	text "ああ！"
+	line "おたからが！"
 	prompt
 
 _PokemonMansion2FSuperNerdAfterBattleText::
-	text "Switches open and"
-	line "close alternating"
-	cont "sets of doors!"
+	text "スイッチを　おすと"
+	line "あく　とびらと"
+	cont "しまる　とびらが"
+	cont "いれかわるんだ！"
 	done
 
 _PokemonMansion2FDiary1Text::
-	text "Diary: July 5"
-	line "Guyana,"
-	cont "South America"
+	text "にっし　7がつ5か"
+	line "みなみアメリカ"
+	cont "ギアナ"
 
-	para "A new #MON was"
-	line "discovered deep"
-	cont "in the jungle."
+	para "ジャングルの　おくちで"
+	line "しんしゅの　ポケモンを"
+	cont "はっけん。"
 	done
 
 _PokemonMansion2FDiary2Text::
-	text "Diary: July 10"
-	line "We christened the"
-	cont "newly discovered"
-	cont "#MON, MEW."
+	text "にっし　7がつ10か"
+	line "しんしゅの"
+	cont "ポケモンを"
+	cont "ミュウと　なづける。"
 	done
 
 _PokemonMansion2FSwitchText::
-	text "A secret switch!"
+	text "ひみつの　スイッチだ！"
 
-	para "Press it?"
+	para "おしてみる？"
 	done
 
 _PokemonMansion2FSwitchPressedText::
-	text "Who wouldn't?"
+	text "ポチッとな！"
 	prompt
 
 _PokemonMansion2FSwitchNotPressedText::
-	text "Not quite yet!"
+	text "まだ　やめておこう！"
 	done
 
 _PokemonMansion2F_OakBeforeBattleText1::
-	text "You've caught me"
-	line "in a moment of"
-	cont "deep research."
-	
-	para "This mansion"
-	line "holds secrets of"
-	cont "a #MON barely"
-	cont "more than a"
-	cont "whisper in"
-	cont "ancient texts."
+	text "おお　ちょうど"
+	line "けんきゅうに"
+	cont "ふけって　いた"
+	cont "ところじゃ。"
+
+	para "この　やしきには"
+	line "ふるい　ぶんしょに"
+	cont "わずかに　のこる"
+	cont "ポケモンの　ひみつが"
+	cont "ねむって　おる。"
 	prompt
 
-_PokemonMansion2F_OakBeforeBattleText2::	
-	text "Looking at the"
-	line "story of MEWTWO,"
-	
-	para "one ponders its"
-	line "origins..."
+_PokemonMansion2F_OakBeforeBattleText2::
+	text "ミュウツーの"
+	line "ことを　しらべると"
+
+	para "その　うまれに"
+	line "おもいを　はせて"
+	cont "しまうのう⋯"
 	prompt
 
 _PokemonMansion2F_OakBeforeBattleText3::
-	text "I spent many"
-	line "years exploring"
-	cont "the region to"
-	cont "discover every"
-	cont "species."
+	text "わしは　ながい"
+	line "としつき　この"
+	cont "ちほうを　めぐり"
+	cont "あらゆる　ポケモンを"
+	cont "しらべて　きた。"
 
-	para "There were"
-	line "a few, however."
+	para "じゃが　すこしだけ"
+	line "れいがいが　あった。"
 	prompt
 
 _PokemonMansion2F_OakBeforeBattleText4::
-	text "They were"
-	line "so powerful,"
+	text "あまりにも"
+	line "つよく"
 
-	para "so rare,"
+	para "あまりにも"
+	line "めずらしいので"
 
-	para "I had to keep"
-	line "their capture"
-	cont "hidden."
+	para "つかまえた　ことを"
+	line "ひみつに　せねば"
+	cont "ならなかったのじゃ。"
 	prompt
 
 _PokemonMansion2F_OakBeforeBattleText5::
-	text "In learning of"
-	line "MEWTWO's creation,"
+	text "ミュウツーが"
+	line "つくられた　いきさつを"
+	cont "しると"
 
-	para "it seems my fears"
-	line "were well placed."
+	para "わしの　しんぱいは"
+	line "あたっていた　ようじゃ。"
 
-	para "Not all are"
-	line "capable of"
-	cont "wielding such"
-	cont "power."
+	para "あれほどの　ちからを"
+	line "あつかえる　ものは"
+	cont "そう　おらん。"
 	prompt
 
 _PokemonMansion2F_OakBeforeBattleText6::
-	text "But let's focus"
-	line "on the present."
+	text "まあ　いまの"
+	line "はなしを　しよう。"
 
-	para "<PLAYER>!"
-	
-	para "You have become"
-	line "a #MON master"
-	cont "above all others."
+	para "<PLAYER>！"
 
-	para "Our battle has"
-	line "showed me back"
-	cont "to the path of"
-	cont "strength."
-	
-	para "Now, I challenge"
-	line "you with my full,"
+	para "きみは　だれよりも"
+	line "すぐれた　ポケモン"
+	cont "マスターに　なった。"
 
-	para "unrestrained"
-	line "power."
+	para "きみとの　しょうぶで"
+	line "わしは　つよさを"
+	cont "もとめる　みちを"
+	cont "おもいだした。"
 
-	para "Might I test"
-	line "your might" 
-	cont "once more?"
+	para "こんどは　わしの"
+	line "ちからの　すべてを"
+
+	para "えんりょなく"
+	line "ぶつけさせて　もらう。"
+
+	para "もういちど"
+	line "きみの　うでを"
+	cont "ためさせて　くれるか？"
 	done
 
 _PokemonMansion2F_OakRealChallengeBattleText::
-	text "May our battle"
-	line "echo through"
-	cont "these halls."
-	
-	para "Prepare yourself!"
+	text "われらの　しょうぶを"
+	line "この　やしきに"
+	cont "ひびかせようぞ！"
+
+	para "かくご　せい！"
 	done
 
 _PokemonMansion2F_OakRefusedBattleText::
-	text "Perhaps it's best"
-	line "to wait until the"
-	cont "time feels right."
+	text "ときが　みちるまで"
+	line "まつのも"
+	cont "よいかも　しれんな。"
 	done
 
 _PokemonMansion2F_OakDefeatedText::
-	text "This"
-	line "defeat teaches"
-	cont "me more than"
-	cont "any victory."
+	text "この　はいぼくは"
+	line "どんな　しょうりより"
+	cont "おしえて　くれる。"
 	prompt
 
 _PokemonMansion2F_OakWonText::
-	text "I've still got"
-	line "a trick or two"
-	cont "up my sleeve!"
+	text "わしにも　まだ"
+	line "おくのては"
+	cont "あるんじゃよ！"
 	prompt
 
 _PokemonMansion2F_OakPostBattleText::
-	text "Our clash today"
-	line "stirred the very"
-	cont "air itself."
+	text "きょうの　しょうぶは"
+	line "まわりの　くうきさえ"
+	cont "ゆるがした。"
 
-	para "There's a certain"
-	line "energy in this"
-	cont "place, ripe with"
-	cont "possibility."
+	para "この　ばしょには"
+	line "かのうせいに　みちた"
+	cont "ふしぎな　ちからが"
+	cont "ある。"
 
-	para "Keep your senses"
-	line "sharp. The world"
-	cont "is full of wonders"
-	
-	para "waiting to reveal"
-	line "themselves to the"
-	cont "worthy."
+	para "かんかくを"
+	line "とぎすませて　おけ。"
+	cont "せかいは　ふしぎに"
+	cont "みちている。"
 
-	para "Who knows what"
-	line "mysteries may"
-	cont "unfold next?"
+	para "それは　ふさわしい"
+	line "ものの　まえに"
+	cont "すがたを　あらわす。"
+
+	para "つぎは　どんな"
+	line "なぞが　まって"
+	cont "いるかのう？"
 	done
 
 _PokemonMansion2F_MewText::
-	text "MEW..."
+	text "ミュウ⋯"
 	done
